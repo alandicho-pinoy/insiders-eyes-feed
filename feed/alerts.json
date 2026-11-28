@@ -1,69 +1,21 @@
 {
- "generatedAt": "2026-11-28T02:45:58.391569+00:00",
+ "generatedAt": "2026-11-28T15:15:07.044934+00:00",
  "count": 8,
  "alerts": [
   {
    "key": "PRE:buy",
-   "headline": "PRE: 3 insiders bought $1.3M \u2014 0.65% of the company",
+   "headline": "PRE: 2 insiders bought $860,240 \u2014 0.44% of the company",
    "reasons": [
-    "3 insiders bought within days",
+    "2 insiders bought within days",
     "0.38% of the whole company",
-    "3 insiders buying",
     "grew their own stake 67%"
    ],
    "insiders": [
     "Lo Hoi Chun",
-    "Rosin Brian J",
     "Yeung Danny Sheng Wu"
    ],
-   "totalValue": 1264440.0,
+   "totalValue": 860240.0,
    "ticker": "PRE",
-   "side": "buy"
-  },
-  {
-   "key": "VANI:buy",
-   "headline": "VANI: Williams Gregg (director) bought $5.5M \u2014 4.27% of the whole company",
-   "reasons": [
-    "4.27% of the whole company",
-    "now owns 44.5% of the company"
-   ],
-   "insiders": [
-    "Williams Gregg"
-   ],
-   "totalValue": 5455410.012,
-   "ticker": "VANI",
-   "side": "buy"
-  },
-  {
-   "key": "PCYO:buy",
-   "headline": "PCYO: 2 insiders bought $29,775 \u2014 0.01% of the company",
-   "reasons": [
-    "2 insiders bought within days",
-    "grew their own stake 223%"
-   ],
-   "insiders": [
-    "Fink Christopher",
-    "Spezialy Marc Stephen"
-   ],
-   "totalValue": 29775.0,
-   "ticker": "PCYO",
-   "side": "buy"
-  },
-  {
-   "key": "MNR:buy",
-   "headline": "MNR: 2 insiders bought $2.2M \u2014 0.17% of the company",
-   "reasons": [
-    "2 insiders bought within days",
-    "0.15% of the whole company",
-    "now owns 8.1% of the company",
-    "grew their own stake 112%"
-   ],
-   "insiders": [
-    "McMullen William Wallace",
-    "WARD TOM L."
-   ],
-   "totalValue": 2170109.12,
-   "ticker": "MNR",
    "side": "buy"
   },
   {
@@ -79,21 +31,6 @@
    ],
    "totalValue": 159193.75,
    "ticker": "TROX",
-   "side": "buy"
-  },
-  {
-   "key": "SNEX:buy",
-   "headline": "SNEX: 2 insiders bought $497,468 \u2014 0.01% of the company",
-   "reasons": [
-    "2 insiders bought within days",
-    "grew their own stake 43%"
-   ],
-   "insiders": [
-    "Lyon Charles M",
-    "Thamodaran Dhamu R."
-   ],
-   "totalValue": 497468.08,
-   "ticker": "SNEX",
    "side": "buy"
   },
   {
@@ -125,6 +62,61 @@
    ],
    "totalValue": 838400.0,
    "ticker": "TMC",
+   "side": "buy"
+  },
+  {
+   "key": "QTRX:buy",
+   "headline": "QTRX: Donnelly William P (director) bought $542,500 \u2014 0.61% of the whole company",
+   "reasons": [
+    "0.61% of the whole company",
+    "grew their own stake 252%"
+   ],
+   "insiders": [
+    "DONNELLY WILLIAM P"
+   ],
+   "totalValue": 542500.0,
+   "ticker": "QTRX",
+   "side": "buy"
+  },
+  {
+   "key": "COHR:buy",
+   "headline": "COHR: Pagliuca Stephen G (director) bought $34.7M \u2014 grew their own stake 207%",
+   "reasons": [
+    "grew their own stake 207%"
+   ],
+   "insiders": [
+    "PAGLIUCA STEPHEN G"
+   ],
+   "totalValue": 34652890.207,
+   "ticker": "COHR",
+   "side": "buy"
+  },
+  {
+   "key": "PLBY:buy",
+   "headline": "PLBY: Docler Holding S.a r.l. (director) bought $1.7M \u2014 1.26% of the whole company",
+   "reasons": [
+    "1.26% of the whole company",
+    "now owns 18.8% of the company"
+   ],
+   "insiders": [
+    "Docler Holding S.a r.l."
+   ],
+   "totalValue": 1702156.8,
+   "ticker": "PLBY",
+   "side": "buy"
+  },
+  {
+   "key": "SHMD:buy",
+   "headline": "SHMD: Schuetz Arthur Josef Hermann (CFO Schmid Group N.V.) bought $103885.7M \u2014 grew their own stake 142%",
+   "reasons": [
+    "grew their own stake 142%",
+    "$103885.7M from the CFO Schmid Group N.V."
+   ],
+   "insiders": [
+    "Schuetz Arthur Josef Hermann"
+   ],
+   "totalValue": 103885740000.0,
+   "ticker": "SHMD",
    "side": "buy"
   }
  ]
