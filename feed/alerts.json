@@ -1,38 +1,7 @@
 {
- "generatedAt": "2026-11-29T02:45:07.184235+00:00",
+ "generatedAt": "2026-11-29T15:15:05.115385+00:00",
  "count": 8,
  "alerts": [
-  {
-   "key": "PRE:buy",
-   "headline": "PRE: 2 insiders bought $860,240 \u2014 0.44% of the company",
-   "reasons": [
-    "2 insiders bought within days",
-    "0.38% of the whole company",
-    "grew their own stake 67%"
-   ],
-   "insiders": [
-    "Lo Hoi Chun",
-    "Yeung Danny Sheng Wu"
-   ],
-   "totalValue": 860240.0,
-   "ticker": "PRE",
-   "side": "buy"
-  },
-  {
-   "key": "TROX:buy",
-   "headline": "TROX: 2 insiders bought $159,194 \u2014 0.05% of the company",
-   "reasons": [
-    "2 insiders bought within days",
-    "grew their own stake 75%"
-   ],
-   "insiders": [
-    "Engle Jeffrey A.",
-    "Romano John D"
-   ],
-   "totalValue": 159193.75,
-   "ticker": "TROX",
-   "side": "buy"
-  },
   {
    "key": "IESC:buy",
    "headline": "IESC: 2 insiders bought $694,150 \u2014 0.01% of the company",
@@ -46,22 +15,6 @@
    ],
    "totalValue": 694150.2,
    "ticker": "IESC",
-   "side": "buy"
-  },
-  {
-   "key": "TMC:buy",
-   "headline": "TMC: 2 insiders bought $838,400 \u2014 0.10% of the company",
-   "reasons": [
-    "2 insiders bought within days",
-    "now owns 9.5% of the company",
-    "now owns 13.9% of the company"
-   ],
-   "insiders": [
-    "Barron Gerard",
-    "Karkar Andrei"
-   ],
-   "totalValue": 838400.0,
-   "ticker": "TMC",
    "side": "buy"
   },
   {
@@ -79,44 +32,83 @@
    "side": "buy"
   },
   {
-   "key": "COHR:buy",
-   "headline": "COHR: Pagliuca Stephen G (director) bought $34.7M \u2014 grew their own stake 207%",
+   "key": "PCYO:buy",
+   "headline": "PCYO: Fink Christopher (director) bought $25,025 \u2014 grew their own stake 223%",
    "reasons": [
-    "grew their own stake 207%"
+    "grew their own stake 223%"
    ],
    "insiders": [
-    "PAGLIUCA STEPHEN G"
+    "Fink Christopher"
    ],
-   "totalValue": 34652890.207,
-   "ticker": "COHR",
+   "totalValue": 25025.0,
+   "ticker": "PCYO",
    "side": "buy"
   },
   {
-   "key": "PLBY:buy",
-   "headline": "PLBY: Docler Holding S.a r.l. (director) bought $1.7M \u2014 1.26% of the whole company",
+   "key": "WRD:buy",
+   "headline": "WRD: Han Tony Xu (Chairman and CEO) bought $593,912 \u2014 grew their own stake 121%",
    "reasons": [
-    "1.26% of the whole company",
-    "now owns 18.8% of the company"
+    "grew their own stake 121%"
    ],
    "insiders": [
-    "Docler Holding S.a r.l."
+    "Han Tony Xu"
    ],
-   "totalValue": 1702156.8,
-   "ticker": "PLBY",
+   "totalValue": 593911.9494,
+   "ticker": "WRD",
    "side": "buy"
   },
   {
-   "key": "SHMD:buy",
-   "headline": "SHMD: Schuetz Arthur Josef Hermann (CFO Schmid Group N.V.) bought $103885.7M \u2014 grew their own stake 142%",
+   "key": "LENZ:buy",
+   "headline": "LENZ: Leonard Braden Michael (10% owner) bought $395,577 \u2014 0.45% of the whole company",
    "reasons": [
-    "grew their own stake 142%",
-    "$103885.7M from the CFO Schmid Group N.V."
+    "0.45% of the whole company",
+    "now owns 10.3% of the company"
    ],
    "insiders": [
-    "Schuetz Arthur Josef Hermann"
+    "Leonard Braden Michael"
    ],
-   "totalValue": 103885740000.0,
-   "ticker": "SHMD",
+   "totalValue": 395576.948,
+   "ticker": "LENZ",
+   "side": "buy"
+  },
+  {
+   "key": "GLBS:buy",
+   "headline": "GLBS: Feidakis Georgios (director) bought $220,500 \u2014 0.39% of the whole company",
+   "reasons": [
+    "0.39% of the whole company",
+    "now owns 30.9% of the company"
+   ],
+   "insiders": [
+    "Feidakis Georgios"
+   ],
+   "totalValue": 220500.0,
+   "ticker": "GLBS",
+   "side": "buy"
+  },
+  {
+   "key": "LAB:buy",
+   "headline": "LAB: Casdin Partners Master Fund, L.P. (director) bought $2.1M \u2014 0.87% of the whole company (institution)",
+   "reasons": [
+    "0.87% of the whole company (institution)"
+   ],
+   "insiders": [
+    "Casdin Partners Master Fund, L.P."
+   ],
+   "totalValue": 2102438.4844,
+   "ticker": "LAB",
+   "side": "buy"
+  },
+  {
+   "key": "MXF:buy",
+   "headline": "MXF: Saba Capital Management, L.P. (10% owner) bought $2.3M \u2014 0.77% of the whole company (institution)",
+   "reasons": [
+    "0.77% of the whole company (institution)"
+   ],
+   "insiders": [
+    "Saba Capital Management, L.P."
+   ],
+   "totalValue": 2271239.48,
+   "ticker": "MXF",
    "side": "buy"
   }
  ]
