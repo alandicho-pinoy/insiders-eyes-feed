@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T02:45:03.712724+00:00",
+ "generatedAt": "2026-11-30T15:15:19.496979+00:00",
  "count": 8,
  "alerts": [
   {
@@ -58,10 +58,24 @@
    "side": "buy"
   },
   {
-   "key": "LENZ:buy",
-   "headline": "LENZ: Leonard Braden Michael (10% owner) bought $395,577 \u2014 0.45% of the whole company",
+   "key": "BFC:buy",
+   "headline": "BFC: Kantamneni SriRaj (director) bought $147,474 \u2014 0.01% of the company",
    "reasons": [
-    "0.45% of the whole company",
+    "$147,474 accumulated since Nov 6",
+    "grew their own stake 116%"
+   ],
+   "insiders": [
+    "Kantamneni SriRaj"
+   ],
+   "totalValue": 147474.48,
+   "ticker": "BFC",
+   "side": "buy"
+  },
+  {
+   "key": "LENZ:buy",
+   "headline": "LENZ: Leonard Braden Michael (10% owner) bought $395,577 \u2014 0.40% of the whole company",
+   "reasons": [
+    "0.40% of the whole company",
     "now owns 10.3% of the company"
    ],
    "insiders": [
@@ -87,28 +101,15 @@
   },
   {
    "key": "LAB:buy",
-   "headline": "LAB: Casdin Partners Master Fund, L.P. (director) bought $2.1M \u2014 0.87% of the whole company (institution)",
+   "headline": "LAB: Casdin Partners Master Fund, L.P. (director) bought $2.1M \u2014 0.81% of the whole company (institution)",
    "reasons": [
-    "0.87% of the whole company (institution)"
+    "0.81% of the whole company (institution)"
    ],
    "insiders": [
     "Casdin Partners Master Fund, L.P."
    ],
    "totalValue": 2102438.4844,
    "ticker": "LAB",
-   "side": "buy"
-  },
-  {
-   "key": "MXF:buy",
-   "headline": "MXF: Saba Capital Management, L.P. (10% owner) bought $2.3M \u2014 0.77% of the whole company (institution)",
-   "reasons": [
-    "0.77% of the whole company (institution)"
-   ],
-   "insiders": [
-    "Saba Capital Management, L.P."
-   ],
-   "totalValue": 2271239.48,
-   "ticker": "MXF",
    "side": "buy"
   }
  ]
