@@ -1,7 +1,22 @@
 {
- "generatedAt": "2026-11-30T22:17:12.847789+00:00",
+ "generatedAt": "2026-12-01T02:45:55.267907+00:00",
  "count": 8,
  "alerts": [
+  {
+   "key": "IESC:buy",
+   "headline": "IESC: 2 insiders bought $1.4M \u2014 0.02% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "grew their own stake 100%"
+   ],
+   "insiders": [
+    "Gendell David B.",
+    "Simmes Matthew J"
+   ],
+   "totalValue": 1388300.4,
+   "ticker": "IESC",
+   "side": "buy"
+  },
   {
    "key": "INR:buy",
    "headline": "INR: 2 insiders bought $363,388 \u2014 0.05% of the company",
@@ -32,16 +47,28 @@
   },
   {
    "key": "QTRX:buy",
-   "headline": "QTRX: Donnelly William P (director) bought $542,500 \u2014 0.61% of the whole company",
+   "headline": "QTRX: Donnelly William P (director) bought $1.1M \u2014 1.22% of the whole company",
    "reasons": [
-    "0.61% of the whole company",
-    "grew their own stake 252%"
+    "1.22% of the whole company"
    ],
    "insiders": [
     "DONNELLY WILLIAM P"
    ],
-   "totalValue": 542500.0,
+   "totalValue": 1085000.0,
    "ticker": "QTRX",
+   "side": "buy"
+  },
+  {
+   "key": "MOBI:buy",
+   "headline": "MOBI: Ellison Douglas T (Chief Commercial Officer) bought $139,440 \u2014 grew their own stake 763%",
+   "reasons": [
+    "grew their own stake 763%"
+   ],
+   "insiders": [
+    "Ellison Douglas T"
+   ],
+   "totalValue": 139440.0,
+   "ticker": "MOBI",
    "side": "buy"
   },
   {
@@ -58,58 +85,30 @@
    "side": "buy"
   },
   {
-   "key": "WRD:buy",
-   "headline": "WRD: Han Tony Xu (Chairman and CEO) bought $593,912 \u2014 grew their own stake 121%",
-   "reasons": [
-    "grew their own stake 121%"
-   ],
-   "insiders": [
-    "Han Tony Xu"
-   ],
-   "totalValue": 593911.9494,
-   "ticker": "WRD",
-   "side": "buy"
-  },
-  {
-   "key": "BFC:buy",
-   "headline": "BFC: Kantamneni SriRaj (director) bought $147,474 \u2014 0.01% of the company",
-   "reasons": [
-    "$147,474 accumulated since Nov 6",
-    "grew their own stake 116%"
-   ],
-   "insiders": [
-    "Kantamneni SriRaj"
-   ],
-   "totalValue": 147474.48,
-   "ticker": "BFC",
-   "side": "buy"
-  },
-  {
-   "key": "LENZ:buy",
-   "headline": "LENZ: Leonard Braden Michael (10% owner) bought $395,577 \u2014 0.40% of the whole company",
-   "reasons": [
-    "0.40% of the whole company",
-    "now owns 10.3% of the company"
-   ],
-   "insiders": [
-    "Leonard Braden Michael"
-   ],
-   "totalValue": 395576.948,
-   "ticker": "LENZ",
-   "side": "buy"
-  },
-  {
    "key": "GLBS:buy",
-   "headline": "GLBS: Feidakis Georgios (director) bought $220,500 \u2014 0.39% of the whole company",
+   "headline": "GLBS: Feidakis Georgios (director) bought $441,000 \u2014 0.79% of the whole company",
    "reasons": [
-    "0.39% of the whole company",
+    "0.79% of the whole company",
     "now owns 30.9% of the company"
    ],
    "insiders": [
     "Feidakis Georgios"
    ],
-   "totalValue": 220500.0,
+   "totalValue": 441000.0,
    "ticker": "GLBS",
+   "side": "buy"
+  },
+  {
+   "key": "LAB:buy",
+   "headline": "LAB: Casdin Partners Master Fund, L.P. (director) bought $4.2M \u2014 1.62% of the whole company (institution)",
+   "reasons": [
+    "1.62% of the whole company (institution)"
+   ],
+   "insiders": [
+    "Casdin Partners Master Fund, L.P."
+   ],
+   "totalValue": 4204876.9688,
+   "ticker": "LAB",
    "side": "buy"
   }
  ]
