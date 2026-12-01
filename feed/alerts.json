@@ -1,20 +1,21 @@
 {
- "generatedAt": "2026-12-01T02:45:55.267907+00:00",
+ "generatedAt": "2026-12-01T15:15:47.387504+00:00",
  "count": 8,
  "alerts": [
   {
-   "key": "IESC:buy",
-   "headline": "IESC: 2 insiders bought $1.4M \u2014 0.02% of the company",
+   "key": "SRTA:buy",
+   "headline": "SRTA: 3 insiders bought $148,547 \u2014 0.03% of the company",
    "reasons": [
-    "2 insiders bought within days",
-    "grew their own stake 100%"
+    "3 insiders bought within days",
+    "3 insiders buying"
    ],
    "insiders": [
-    "Gendell David B.",
-    "Simmes Matthew J"
+    "Heyburn William A.",
+    "LAUCK ANDREW",
+    "Tomkiel Melissa M."
    ],
-   "totalValue": 1388300.4,
-   "ticker": "IESC",
+   "totalValue": 148547.0447,
+   "ticker": "SRTA",
    "side": "buy"
   },
   {
@@ -46,69 +47,72 @@
    "side": "buy"
   },
   {
-   "key": "QTRX:buy",
-   "headline": "QTRX: Donnelly William P (director) bought $1.1M \u2014 1.22% of the whole company",
+   "key": "MLP:buy",
+   "headline": "MLP: Case Stephen M (director) bought $122,820 \u2014 grew their own stake 301%",
    "reasons": [
-    "1.22% of the whole company"
+    "grew their own stake 301%"
    ],
    "insiders": [
-    "DONNELLY WILLIAM P"
+    "CASE STEPHEN M"
    ],
-   "totalValue": 1085000.0,
-   "ticker": "QTRX",
+   "totalValue": 122820.0,
+   "ticker": "MLP",
    "side": "buy"
   },
   {
-   "key": "MOBI:buy",
-   "headline": "MOBI: Ellison Douglas T (Chief Commercial Officer) bought $139,440 \u2014 grew their own stake 763%",
+   "key": "BH:buy",
+   "headline": "BH: Biglari, Sardar (Chairman and CEO) bought $4.3M \u2014 0.35% of the whole company",
    "reasons": [
-    "grew their own stake 763%"
+    "0.35% of the whole company",
+    "now owns 43.9% of the company",
+    "$4.3M from the Chairman and CEO"
    ],
    "insiders": [
-    "Ellison Douglas T"
+    "BIGLARI, SARDAR"
    ],
-   "totalValue": 139440.0,
-   "ticker": "MOBI",
+   "totalValue": 4289274.4,
+   "ticker": "BH",
    "side": "buy"
   },
   {
-   "key": "PCYO:buy",
-   "headline": "PCYO: Fink Christopher (director) bought $25,025 \u2014 grew their own stake 223%",
+   "key": "CUE:buy",
+   "headline": "CUE: Sarraf Pasha (director) bought $99,015 \u2014 0.15% of the whole company",
    "reasons": [
-    "grew their own stake 223%"
+    "0.15% of the whole company",
+    "grew their own stake 47%"
    ],
    "insiders": [
-    "Fink Christopher"
+    "Sarraf Pasha"
    ],
-   "totalValue": 25025.0,
-   "ticker": "PCYO",
+   "totalValue": 99014.85,
+   "ticker": "CUE",
    "side": "buy"
   },
   {
-   "key": "GLBS:buy",
-   "headline": "GLBS: Feidakis Georgios (director) bought $441,000 \u2014 0.79% of the whole company",
+   "key": "BBCI:buy",
+   "headline": "BBCI: Loo See Yuen (Chief Executive Officer) bought $212,173 \u2014 0.24% of the whole company",
    "reasons": [
-    "0.79% of the whole company",
-    "now owns 30.9% of the company"
+    "0.24% of the whole company"
    ],
    "insiders": [
-    "Feidakis Georgios"
+    "LOO SEE YUEN"
    ],
-   "totalValue": 441000.0,
-   "ticker": "GLBS",
+   "totalValue": 212173.05,
+   "ticker": "BBCI",
    "side": "buy"
   },
   {
-   "key": "LAB:buy",
-   "headline": "LAB: Casdin Partners Master Fund, L.P. (director) bought $4.2M \u2014 1.62% of the whole company (institution)",
+   "key": "BORR:buy",
+   "headline": "BORR: Troim Tor Olav (director) bought $2.1M \u2014 0.15% of the whole company",
    "reasons": [
-    "1.62% of the whole company (institution)"
+    "0.15% of the whole company",
+    "now owns 16.3% of the company"
    ],
    "insiders": [
-    "Casdin Partners Master Fund, L.P."
+    "Troim Tor Olav"
    ],
-   "totalValue": 4204876.9688,
-   "ticker": "LAB",
+   "totalValue": 2087850.0,
+   "ticker": "BORR",
    "side": "buy"
   }
  ]
