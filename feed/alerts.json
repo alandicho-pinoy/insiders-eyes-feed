@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-01T15:15:47.387504+00:00",
+ "generatedAt": "2026-12-01T22:16:33.217420+00:00",
  "count": 8,
  "alerts": [
   {
    "key": "SRTA:buy",
-   "headline": "SRTA: 3 insiders bought $148,547 \u2014 0.03% of the company",
+   "headline": "SRTA: 3 insiders bought $297,094 \u2014 0.07% of the company",
    "reasons": [
     "3 insiders bought within days",
     "3 insiders buying"
@@ -14,8 +14,39 @@
     "LAUCK ANDREW",
     "Tomkiel Melissa M."
    ],
-   "totalValue": 148547.0447,
+   "totalValue": 297094.0894,
    "ticker": "SRTA",
+   "side": "buy"
+  },
+  {
+   "key": "BKD:buy",
+   "headline": "BKD: 2 insiders bought $556,310 \u2014 0.03% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "grew their own stake 216%"
+   ],
+   "insiders": [
+    "FIORAVANTI MARK",
+    "Stengle Nikolas W"
+   ],
+   "totalValue": 556310.0,
+   "ticker": "BKD",
+   "side": "buy"
+  },
+  {
+   "key": "BHR:buy",
+   "headline": "BHR: 2 insiders bought $327,789 \u2014 0.28% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "0.19% of the whole company",
+    "grew their own stake 68%"
+   ],
+   "insiders": [
+    "Haiman Robert G.",
+    "Stockton Richard J"
+   ],
+   "totalValue": 327788.7,
+   "ticker": "BHR",
    "side": "buy"
   },
   {
@@ -47,72 +78,45 @@
    "side": "buy"
   },
   {
-   "key": "MLP:buy",
-   "headline": "MLP: Case Stephen M (director) bought $122,820 \u2014 grew their own stake 301%",
+   "key": "LCGMD:buy",
+   "headline": "LCGMD: 2 insiders bought $57,806 \u2014 0.05% of the company",
    "reasons": [
-    "grew their own stake 301%"
+    "2 insiders bought within days",
+    "now owns 20.1% of the company"
    ],
    "insiders": [
-    "CASE STEPHEN M"
+    "Alford Tony L",
+    "SHARMAN MARK BRADY"
    ],
-   "totalValue": 122820.0,
-   "ticker": "MLP",
+   "totalValue": 57806.0,
+   "ticker": "LCGMD",
    "side": "buy"
   },
   {
-   "key": "BH:buy",
-   "headline": "BH: Biglari, Sardar (Chairman and CEO) bought $4.3M \u2014 0.35% of the whole company",
+   "key": "MOBI:buy",
+   "headline": "MOBI: Ellison Douglas T (Chief Commercial Officer) bought $139,440 \u2014 grew their own stake 763%",
    "reasons": [
-    "0.35% of the whole company",
-    "now owns 43.9% of the company",
-    "$4.3M from the Chairman and CEO"
+    "grew their own stake 763%"
    ],
    "insiders": [
-    "BIGLARI, SARDAR"
+    "Ellison Douglas T"
    ],
-   "totalValue": 4289274.4,
-   "ticker": "BH",
+   "totalValue": 139440.0,
+   "ticker": "MOBI",
    "side": "buy"
   },
   {
-   "key": "CUE:buy",
-   "headline": "CUE: Sarraf Pasha (director) bought $99,015 \u2014 0.15% of the whole company",
+   "key": "BFC:buy",
+   "headline": "BFC: Kantamneni SriRaj (director) bought $147,474 \u2014 0.01% of the company",
    "reasons": [
-    "0.15% of the whole company",
-    "grew their own stake 47%"
+    "$147,474 accumulated since Nov 6",
+    "grew their own stake 116%"
    ],
    "insiders": [
-    "Sarraf Pasha"
+    "Kantamneni SriRaj"
    ],
-   "totalValue": 99014.85,
-   "ticker": "CUE",
-   "side": "buy"
-  },
-  {
-   "key": "BBCI:buy",
-   "headline": "BBCI: Loo See Yuen (Chief Executive Officer) bought $212,173 \u2014 0.24% of the whole company",
-   "reasons": [
-    "0.24% of the whole company"
-   ],
-   "insiders": [
-    "LOO SEE YUEN"
-   ],
-   "totalValue": 212173.05,
-   "ticker": "BBCI",
-   "side": "buy"
-  },
-  {
-   "key": "BORR:buy",
-   "headline": "BORR: Troim Tor Olav (director) bought $2.1M \u2014 0.15% of the whole company",
-   "reasons": [
-    "0.15% of the whole company",
-    "now owns 16.3% of the company"
-   ],
-   "insiders": [
-    "Troim Tor Olav"
-   ],
-   "totalValue": 2087850.0,
-   "ticker": "BORR",
+   "totalValue": 147474.48,
+   "ticker": "BFC",
    "side": "buy"
   }
  ]
