@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T02:46:32.968436+00:00",
+ "generatedAt": "2026-12-02T15:15:52.126667+00:00",
  "count": 8,
  "alerts": [
   {
@@ -52,18 +52,18 @@
    "side": "buy"
   },
   {
-   "key": "SEI:buy",
-   "headline": "SEI: 2 insiders bought $64,702 \u2014 0.00% of the company",
+   "key": "BKD:buy",
+   "headline": "BKD: 2 insiders bought $556,310 \u2014 0.03% of the company",
    "reasons": [
     "2 insiders bought within days",
-    "grew their own stake 200%"
+    "grew their own stake 216%"
    ],
    "insiders": [
-    "BURKE JAMES R",
-    "TEAGUE AJ"
+    "FIORAVANTI MARK",
+    "Stengle Nikolas W"
    ],
-   "totalValue": 64702.0,
-   "ticker": "SEI",
+   "totalValue": 556310.0,
+   "ticker": "BKD",
    "side": "buy"
   },
   {
@@ -82,46 +82,43 @@
    "side": "buy"
   },
   {
-   "key": "INR:buy",
-   "headline": "INR: 2 insiders bought $363,388 \u2014 0.05% of the company",
+   "key": "MOBI:buy",
+   "headline": "MOBI: Ellison Douglas T (Chief Commercial Officer) bought $139,440 \u2014 grew their own stake 763%",
    "reasons": [
-    "2 insiders bought within days",
-    "grew their own stake 53%"
+    "grew their own stake 763%"
    ],
    "insiders": [
-    "Cobb Steven Barrow",
-    "GRAY STEVEN D"
+    "Ellison Douglas T"
    ],
-   "totalValue": 363388.174,
-   "ticker": "INR",
+   "totalValue": 139440.0,
+   "ticker": "MOBI",
    "side": "buy"
   },
   {
-   "key": "KYMR:buy",
-   "headline": "KYMR: Baker Bros. Advisors Lp (director) bought $625.0M \u2014 3.61% of the whole company (institution)",
+   "key": "PLBY:buy",
+   "headline": "PLBY: Docler Holding S.a r.l. (director) bought $872,901 \u2014 0.53% of the whole company",
    "reasons": [
-    "3.61% of the whole company (institution)"
+    "0.53% of the whole company",
+    "now owns 19.4% of the company"
    ],
    "insiders": [
-    "BAKER BROS. ADVISORS LP"
+    "Docler Holding S.a r.l."
    ],
-   "totalValue": 624999973.18,
-   "ticker": "KYMR",
+   "totalValue": 872901.4823,
+   "ticker": "PLBY",
    "side": "buy"
   },
   {
-   "key": "LCGMD:buy",
-   "headline": "LCGMD: 2 insiders bought $57,806 \u2014 0.05% of the company",
+   "key": "NLY:buy",
+   "headline": "NLY: Wede Scott (director) bought $875,000 \u2014 grew their own stake 100%",
    "reasons": [
-    "2 insiders bought within days",
-    "now owns 20.1% of the company"
+    "grew their own stake 100%"
    ],
    "insiders": [
-    "Alford Tony L",
-    "SHARMAN MARK BRADY"
+    "Wede Scott"
    ],
-   "totalValue": 57806.0,
-   "ticker": "LCGMD",
+   "totalValue": 875000.0,
+   "ticker": "NLY",
    "side": "buy"
   }
  ]
