@@ -1,10 +1,27 @@
 {
- "generatedAt": "2026-12-01T22:16:33.217420+00:00",
+ "generatedAt": "2026-12-02T02:46:32.968436+00:00",
  "count": 8,
  "alerts": [
   {
+   "key": "BHR:buy",
+   "headline": "BHR: 3 insiders bought $377,813 \u2014 0.32% of the company",
+   "reasons": [
+    "3 insiders bought within days",
+    "0.19% of the whole company",
+    "3 insiders buying"
+   ],
+   "insiders": [
+    "Coe Justin",
+    "Haiman Robert G.",
+    "Stockton Richard J"
+   ],
+   "totalValue": 377813.34,
+   "ticker": "BHR",
+   "side": "buy"
+  },
+  {
    "key": "SRTA:buy",
-   "headline": "SRTA: 3 insiders bought $297,094 \u2014 0.07% of the company",
+   "headline": "SRTA: 3 insiders bought $148,547 \u2014 0.03% of the company",
    "reasons": [
     "3 insiders bought within days",
     "3 insiders buying"
@@ -14,39 +31,54 @@
     "LAUCK ANDREW",
     "Tomkiel Melissa M."
    ],
-   "totalValue": 297094.0894,
+   "totalValue": 148547.0447,
    "ticker": "SRTA",
    "side": "buy"
   },
   {
-   "key": "BKD:buy",
-   "headline": "BKD: 2 insiders bought $556,310 \u2014 0.03% of the company",
+   "key": "CWBC:buy",
+   "headline": "CWBC: 3 insiders bought $77,111 \u2014 0.01% of the company",
    "reasons": [
-    "2 insiders bought within days",
-    "grew their own stake 216%"
+    "3 insiders bought within days",
+    "3 insiders buying"
    ],
    "insiders": [
-    "FIORAVANTI MARK",
-    "Stengle Nikolas W"
+    "BARTLEIN ROBERT",
+    "CAGLE DAWN M",
+    "LIVINGSTON SHANNON R"
    ],
-   "totalValue": 556310.0,
-   "ticker": "BKD",
+   "totalValue": 77111.25,
+   "ticker": "CWBC",
    "side": "buy"
   },
   {
-   "key": "BHR:buy",
-   "headline": "BHR: 2 insiders bought $327,789 \u2014 0.28% of the company",
+   "key": "SEI:buy",
+   "headline": "SEI: 2 insiders bought $64,702 \u2014 0.00% of the company",
    "reasons": [
     "2 insiders bought within days",
-    "0.19% of the whole company",
-    "grew their own stake 68%"
+    "grew their own stake 200%"
    ],
    "insiders": [
-    "Haiman Robert G.",
-    "Stockton Richard J"
+    "BURKE JAMES R",
+    "TEAGUE AJ"
    ],
-   "totalValue": 327788.7,
-   "ticker": "BHR",
+   "totalValue": 64702.0,
+   "ticker": "SEI",
+   "side": "buy"
+  },
+  {
+   "key": "TMS:buy",
+   "headline": "TMS: 2 insiders bought $639,134 \u2014 0.21% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "0.17% of the whole company"
+   ],
+   "insiders": [
+    "Moore Evan Charles",
+    "Shiiba Kevin Rikio"
+   ],
+   "totalValue": 639133.52,
+   "ticker": "TMS",
    "side": "buy"
   },
   {
@@ -90,33 +122,6 @@
    ],
    "totalValue": 57806.0,
    "ticker": "LCGMD",
-   "side": "buy"
-  },
-  {
-   "key": "MOBI:buy",
-   "headline": "MOBI: Ellison Douglas T (Chief Commercial Officer) bought $139,440 \u2014 grew their own stake 763%",
-   "reasons": [
-    "grew their own stake 763%"
-   ],
-   "insiders": [
-    "Ellison Douglas T"
-   ],
-   "totalValue": 139440.0,
-   "ticker": "MOBI",
-   "side": "buy"
-  },
-  {
-   "key": "BFC:buy",
-   "headline": "BFC: Kantamneni SriRaj (director) bought $147,474 \u2014 0.01% of the company",
-   "reasons": [
-    "$147,474 accumulated since Nov 6",
-    "grew their own stake 116%"
-   ],
-   "insiders": [
-    "Kantamneni SriRaj"
-   ],
-   "totalValue": 147474.48,
-   "ticker": "BFC",
    "side": "buy"
   }
  ]
