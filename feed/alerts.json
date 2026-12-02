@@ -1,7 +1,24 @@
 {
- "generatedAt": "2026-12-02T15:15:52.126667+00:00",
+ "generatedAt": "2026-12-02T22:17:38.419090+00:00",
  "count": 8,
  "alerts": [
+  {
+   "key": "CWBC:buy",
+   "headline": "CWBC: 4 insiders bought $232,786 \u2014 0.04% of the company",
+   "reasons": [
+    "4 insiders bought within days",
+    "4 insiders buying"
+   ],
+   "insiders": [
+    "BARTLEIN ROBERT",
+    "CAGLE DAWN M",
+    "GILL JAGROOP",
+    "LIVINGSTON SHANNON R"
+   ],
+   "totalValue": 232786.25,
+   "ticker": "CWBC",
+   "side": "buy"
+  },
   {
    "key": "BHR:buy",
    "headline": "BHR: 3 insiders bought $377,813 \u2014 0.32% of the company",
@@ -20,38 +37,6 @@
    "side": "buy"
   },
   {
-   "key": "SRTA:buy",
-   "headline": "SRTA: 3 insiders bought $148,547 \u2014 0.03% of the company",
-   "reasons": [
-    "3 insiders bought within days",
-    "3 insiders buying"
-   ],
-   "insiders": [
-    "Heyburn William A.",
-    "LAUCK ANDREW",
-    "Tomkiel Melissa M."
-   ],
-   "totalValue": 148547.0447,
-   "ticker": "SRTA",
-   "side": "buy"
-  },
-  {
-   "key": "CWBC:buy",
-   "headline": "CWBC: 3 insiders bought $77,111 \u2014 0.01% of the company",
-   "reasons": [
-    "3 insiders bought within days",
-    "3 insiders buying"
-   ],
-   "insiders": [
-    "BARTLEIN ROBERT",
-    "CAGLE DAWN M",
-    "LIVINGSTON SHANNON R"
-   ],
-   "totalValue": 77111.25,
-   "ticker": "CWBC",
-   "side": "buy"
-  },
-  {
    "key": "BKD:buy",
    "headline": "BKD: 2 insiders bought $556,310 \u2014 0.03% of the company",
    "reasons": [
@@ -64,6 +49,21 @@
    ],
    "totalValue": 556310.0,
    "ticker": "BKD",
+   "side": "buy"
+  },
+  {
+   "key": "SEI:buy",
+   "headline": "SEI: 2 insiders bought $64,702 \u2014 0.00% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "grew their own stake 200%"
+   ],
+   "insiders": [
+    "BURKE JAMES R",
+    "TEAGUE AJ"
+   ],
+   "totalValue": 64702.0,
+   "ticker": "SEI",
    "side": "buy"
   },
   {
@@ -82,43 +82,46 @@
    "side": "buy"
   },
   {
-   "key": "MOBI:buy",
-   "headline": "MOBI: Ellison Douglas T (Chief Commercial Officer) bought $139,440 \u2014 grew their own stake 763%",
+   "key": "UVV:buy",
+   "headline": "UVV: 2 insiders bought $531,483 \u2014 0.06% of the company",
    "reasons": [
-    "grew their own stake 763%"
+    "2 insiders bought within days",
+    "grew their own stake 28%"
    ],
    "insiders": [
-    "Ellison Douglas T"
+    "Diel Steven S.",
+    "Wigner Preston Douglas"
    ],
-   "totalValue": 139440.0,
-   "ticker": "MOBI",
+   "totalValue": 531483.2078,
+   "ticker": "UVV",
    "side": "buy"
   },
   {
-   "key": "PLBY:buy",
-   "headline": "PLBY: Docler Holding S.a r.l. (director) bought $872,901 \u2014 0.53% of the whole company",
+   "key": "BBCI:buy",
+   "headline": "BBCI: Loo See Yuen (Chief Executive Officer) bought $1.0M \u2014 0.80% of the whole company",
    "reasons": [
-    "0.53% of the whole company",
-    "now owns 19.4% of the company"
+    "0.80% of the whole company",
+    "grew their own stake 63%",
+    "$1.0M from the Chief Executive Officer"
    ],
    "insiders": [
-    "Docler Holding S.a r.l."
+    "LOO SEE YUEN"
    ],
-   "totalValue": 872901.4823,
-   "ticker": "PLBY",
+   "totalValue": 1003446.1,
+   "ticker": "BBCI",
    "side": "buy"
   },
   {
-   "key": "NLY:buy",
-   "headline": "NLY: Wede Scott (director) bought $875,000 \u2014 grew their own stake 100%",
+   "key": "STXS:buy",
+   "headline": "STXS: Shamir Nachum (director) bought $100,743 \u2014 grew their own stake 529%",
    "reasons": [
-    "grew their own stake 100%"
+    "grew their own stake 529%"
    ],
    "insiders": [
-    "Wede Scott"
+    "SHAMIR NACHUM"
    ],
-   "totalValue": 875000.0,
-   "ticker": "NLY",
+   "totalValue": 100742.95,
+   "ticker": "STXS",
    "side": "buy"
   }
  ]
