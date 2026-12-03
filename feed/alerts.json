@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T15:16:50.602215+00:00",
+ "generatedAt": "2026-12-03T22:18:50.007227+00:00",
  "count": 8,
  "alerts": [
   {
@@ -23,7 +23,7 @@
   },
   {
    "key": "CWBC:buy",
-   "headline": "CWBC: 4 insiders bought $388,461 \u2014 0.06% of the company",
+   "headline": "CWBC: 4 insiders bought $232,786 \u2014 0.04% of the company",
    "reasons": [
     "4 insiders bought within days",
     "4 insiders buying"
@@ -34,7 +34,7 @@
     "GILL JAGROOP",
     "LIVINGSTON SHANNON R"
    ],
-   "totalValue": 388461.25,
+   "totalValue": 232786.25,
    "ticker": "CWBC",
    "side": "buy"
   },
@@ -87,21 +87,6 @@
    "side": "buy"
   },
   {
-   "key": "SEI:buy",
-   "headline": "SEI: 2 insiders bought $64,702 \u2014 0.00% of the company",
-   "reasons": [
-    "2 insiders bought within days",
-    "grew their own stake 200%"
-   ],
-   "insiders": [
-    "BURKE JAMES R",
-    "TEAGUE AJ"
-   ],
-   "totalValue": 64702.0,
-   "ticker": "SEI",
-   "side": "buy"
-  },
-  {
    "key": "ABTC:buy",
    "headline": "ABTC: Mateen Justin (director) bought $4.0M \u2014 1.21% of the whole company",
    "reasons": [
@@ -128,6 +113,21 @@
    ],
    "totalValue": 639133.52,
    "ticker": "TMS",
+   "side": "buy"
+  },
+  {
+   "key": "UVV:buy",
+   "headline": "UVV: 2 insiders bought $531,483 \u2014 0.06% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "grew their own stake 28%"
+   ],
+   "insiders": [
+    "Diel Steven S.",
+    "Wigner Preston Douglas"
+   ],
+   "totalValue": 531483.2078,
+   "ticker": "UVV",
    "side": "buy"
   }
  ]
