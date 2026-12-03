@@ -1,10 +1,29 @@
 {
- "generatedAt": "2026-12-03T02:46:54.061130+00:00",
+ "generatedAt": "2026-12-03T15:16:50.602215+00:00",
  "count": 8,
  "alerts": [
   {
+   "key": "GPRE:buy",
+   "headline": "GPRE: 6 insiders bought $452,613 \u2014 0.05% of the company",
+   "reasons": [
+    "6 insiders bought within days",
+    "6 insiders buying"
+   ],
+   "insiders": [
+    "Anderson James D",
+    "GRASSI CARL J.",
+    "Havasi Imre",
+    "Osowski Chris",
+    "Reis Ann",
+    "Sweeney Patrick Francis"
+   ],
+   "totalValue": 452613.22,
+   "ticker": "GPRE",
+   "side": "buy"
+  },
+  {
    "key": "CWBC:buy",
-   "headline": "CWBC: 4 insiders bought $309,898 \u2014 0.05% of the company",
+   "headline": "CWBC: 4 insiders bought $388,461 \u2014 0.06% of the company",
    "reasons": [
     "4 insiders bought within days",
     "4 insiders buying"
@@ -15,25 +34,24 @@
     "GILL JAGROOP",
     "LIVINGSTON SHANNON R"
    ],
-   "totalValue": 309897.5,
+   "totalValue": 388461.25,
    "ticker": "CWBC",
    "side": "buy"
   },
   {
    "key": "BHR:buy",
-   "headline": "BHR: 3 insiders bought $755,627 \u2014 0.64% of the company",
+   "headline": "BHR: 3 insiders bought $377,813 \u2014 0.32% of the company",
    "reasons": [
     "3 insiders bought within days",
-    "0.39% of the whole company",
-    "3 insiders buying",
-    "0.17% of the whole company"
+    "0.19% of the whole company",
+    "3 insiders buying"
    ],
    "insiders": [
     "Coe Justin",
     "Haiman Robert G.",
     "Stockton Richard J"
    ],
-   "totalValue": 755626.68,
+   "totalValue": 377813.34,
    "ticker": "BHR",
    "side": "buy"
   },
@@ -69,6 +87,35 @@
    "side": "buy"
   },
   {
+   "key": "SEI:buy",
+   "headline": "SEI: 2 insiders bought $64,702 \u2014 0.00% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "grew their own stake 200%"
+   ],
+   "insiders": [
+    "BURKE JAMES R",
+    "TEAGUE AJ"
+   ],
+   "totalValue": 64702.0,
+   "ticker": "SEI",
+   "side": "buy"
+  },
+  {
+   "key": "ABTC:buy",
+   "headline": "ABTC: Mateen Justin (director) bought $4.0M \u2014 1.21% of the whole company",
+   "reasons": [
+    "1.21% of the whole company",
+    "grew their own stake 137%"
+   ],
+   "insiders": [
+    "Mateen Justin"
+   ],
+   "totalValue": 4038592.5,
+   "ticker": "ABTC",
+   "side": "buy"
+  },
+  {
    "key": "TMS:buy",
    "headline": "TMS: 2 insiders bought $639,134 \u2014 0.21% of the company",
    "reasons": [
@@ -81,47 +128,6 @@
    ],
    "totalValue": 639133.52,
    "ticker": "TMS",
-   "side": "buy"
-  },
-  {
-   "key": "APLD:buy",
-   "headline": "APLD: 2 insiders bought $2.5M \u2014 0.06% of the company",
-   "reasons": [
-    "2 insiders bought within days",
-    "$1.9M from the President"
-   ],
-   "insiders": [
-    "MILLER DOUGLAS S",
-    "Zhang Jason Gechen"
-   ],
-   "totalValue": 2488100.0,
-   "ticker": "APLD",
-   "side": "buy"
-  },
-  {
-   "key": "INR:buy",
-   "headline": "INR: Gray Steven D (director) bought $470,398 \u2014 grew their own stake 223%",
-   "reasons": [
-    "grew their own stake 223%"
-   ],
-   "insiders": [
-    "GRAY STEVEN D"
-   ],
-   "totalValue": 470397.648,
-   "ticker": "INR",
-   "side": "buy"
-  },
-  {
-   "key": "MOBI:buy",
-   "headline": "MOBI: Ellison Douglas T (Chief Commercial Officer) bought $139,440 \u2014 grew their own stake 763%",
-   "reasons": [
-    "grew their own stake 763%"
-   ],
-   "insiders": [
-    "Ellison Douglas T"
-   ],
-   "totalValue": 139440.0,
-   "ticker": "MOBI",
    "side": "buy"
   }
  ]
