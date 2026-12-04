@@ -1,137 +1,122 @@
 {
- "generatedAt": "2026-12-04T15:16:02.972262+00:00",
+ "generatedAt": "2026-12-04T22:17:11.032954+00:00",
  "count": 8,
  "alerts": [
   {
-   "key": "GPRE:buy",
-   "headline": "GPRE: 6 insiders bought $452,613 \u2014 0.05% of the company",
-   "reasons": [
-    "6 insiders bought within days",
-    "6 insiders buying"
-   ],
-   "insiders": [
-    "Anderson James D",
-    "GRASSI CARL J.",
-    "Havasi Imre",
-    "Osowski Chris",
-    "Reis Ann",
-    "Sweeney Patrick Francis"
-   ],
-   "totalValue": 452613.22,
-   "ticker": "GPRE",
-   "side": "buy"
-  },
-  {
-   "key": "BHR:buy",
-   "headline": "BHR: 4 insiders bought $470,263 \u2014 0.40% of the company",
-   "reasons": [
-    "4 insiders bought within days",
-    "4 insiders buying",
-    "0.19% of the whole company"
-   ],
-   "insiders": [
-    "Coe Justin",
-    "Haiman Robert G.",
-    "Hirsch Daniel J.",
-    "Stockton Richard J"
-   ],
-   "totalValue": 470263.34,
-   "ticker": "BHR",
-   "side": "buy"
-  },
-  {
-   "key": "CWBC:buy",
-   "headline": "CWBC: 4 insiders bought $232,786 \u2014 0.04% of the company",
-   "reasons": [
-    "4 insiders bought within days",
-    "4 insiders buying"
-   ],
-   "insiders": [
-    "BARTLEIN ROBERT",
-    "CAGLE DAWN M",
-    "GILL JAGROOP",
-    "LIVINGSTON SHANNON R"
-   ],
-   "totalValue": 232786.25,
-   "ticker": "CWBC",
-   "side": "buy"
-  },
-  {
-   "key": "SRTA:buy",
-   "headline": "SRTA: 3 insiders bought $148,547 \u2014 0.03% of the company",
+   "key": "XRN:buy",
+   "headline": "XRN: 3 insiders bought $1.4M \u2014 0.33% of the company",
    "reasons": [
     "3 insiders bought within days",
-    "3 insiders buying"
+    "0.30% of the whole company",
+    "3 insiders buying",
+    "grew their own stake 37%"
    ],
    "insiders": [
-    "Heyburn William A.",
-    "LAUCK ANDREW",
-    "Tomkiel Melissa M."
+    "Decker Mark Okey Jr",
+    "Fitzgerald Charles",
+    "Whitlock Matthew Fitzsimmons"
    ],
-   "totalValue": 148547.0447,
-   "ticker": "SRTA",
+   "totalValue": 1434521.548,
+   "ticker": "XRN",
    "side": "buy"
   },
   {
    "key": "ABTC:buy",
-   "headline": "ABTC: 2 insiders bought $4.3M \u2014 1.29% of the company",
+   "headline": "ABTC: 2 insiders bought $4.6M \u2014 1.38% of the company",
    "reasons": [
     "2 insiders bought within days",
     "1.21% of the whole company",
     "grew their own stake 137%",
-    "grew their own stake 37%"
+    "0.16% of the whole company"
    ],
    "insiders": [
     "Busch Richard",
     "Mateen Justin"
    ],
-   "totalValue": 4307674.5,
+   "totalValue": 4576756.5,
    "ticker": "ABTC",
    "side": "buy"
   },
   {
-   "key": "BKD:buy",
-   "headline": "BKD: 2 insiders bought $556,310 \u2014 0.03% of the company",
+   "key": "ADEA:buy",
+   "headline": "ADEA: 2 insiders bought $260,971 \u2014 0.01% of the company",
    "reasons": [
     "2 insiders bought within days",
-    "grew their own stake 216%"
+    "grew their own stake 29%"
    ],
    "insiders": [
-    "FIORAVANTI MARK",
-    "Stengle Nikolas W"
+    "MOLONEY DANIEL M",
+    "VIJ SANDEEP"
    ],
-   "totalValue": 556310.0,
-   "ticker": "BKD",
+   "totalValue": 260971.0,
+   "ticker": "ADEA",
    "side": "buy"
   },
   {
-   "key": "TMS:buy",
-   "headline": "TMS: 2 insiders bought $639,134 \u2014 0.20% of the company",
+   "key": "CTEV:buy",
+   "headline": "CTEV: Ares Management Llc (10% owner) bought $8.2M \u2014 2.05% of the whole company (institution)",
    "reasons": [
-    "2 insiders bought within days",
-    "0.16% of the whole company"
+    "2.05% of the whole company (institution)"
    ],
    "insiders": [
-    "Moore Evan Charles",
-    "Shiiba Kevin Rikio"
+    "ARES MANAGEMENT LLC"
    ],
-   "totalValue": 639133.52,
-   "ticker": "TMS",
+   "totalValue": 8200000.0,
+   "ticker": "CTEV",
    "side": "buy"
   },
   {
-   "key": "UVV:buy",
-   "headline": "UVV: 2 insiders bought $531,483 \u2014 0.06% of the company",
+   "key": "FUN:buy",
+   "headline": "FUN: Jaffer Rehan (director) bought $5.9M \u2014 0.49% of the whole company",
    "reasons": [
-    "2 insiders bought within days",
-    "grew their own stake 28%"
+    "0.49% of the whole company",
+    "now owns 8.4% of the company"
    ],
    "insiders": [
-    "Diel Steven S.",
-    "Wigner Preston Douglas"
+    "JAFFER REHAN"
    ],
-   "totalValue": 531483.2078,
-   "ticker": "UVV",
+   "totalValue": 5920450.0,
+   "ticker": "FUN",
+   "side": "buy"
+  },
+  {
+   "key": "API:buy",
+   "headline": "API: Zhao Bin (Chief Executive Officer) bought $800,049 \u2014 0.28% of the whole company",
+   "reasons": [
+    "0.28% of the whole company"
+   ],
+   "insiders": [
+    "Zhao Bin"
+   ],
+   "totalValue": 800048.9786,
+   "ticker": "API",
+   "side": "buy"
+  },
+  {
+   "key": "HSIC:buy",
+   "headline": "HSIC: Daniel William K (director) bought $833,130 \u2014 grew their own stake 50%",
+   "reasons": [
+    "grew their own stake 50%"
+   ],
+   "insiders": [
+    "DANIEL WILLIAM K"
+   ],
+   "totalValue": 833130.0,
+   "ticker": "HSIC",
+   "side": "buy"
+  },
+  {
+   "key": "VANI:buy",
+   "headline": "VANI: Williams Gregg (director) bought $250,158 \u2014 0.21% of the whole company",
+   "reasons": [
+    "0.21% of the whole company",
+    "now owns 45.0% of the company"
+   ],
+   "insiders": [
+    "Williams Gregg"
+   ],
+   "totalValue": 250157.8,
+   "ticker": "VANI",
    "side": "buy"
   }
  ]
