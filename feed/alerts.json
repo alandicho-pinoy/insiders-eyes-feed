@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T22:18:50.007227+00:00",
+ "generatedAt": "2026-12-04T02:47:41.279506+00:00",
  "count": 8,
  "alerts": [
   {
@@ -22,6 +22,24 @@
    "side": "buy"
   },
   {
+   "key": "BHR:buy",
+   "headline": "BHR: 4 insiders bought $470,263 \u2014 0.40% of the company",
+   "reasons": [
+    "4 insiders bought within days",
+    "4 insiders buying",
+    "0.19% of the whole company"
+   ],
+   "insiders": [
+    "Coe Justin",
+    "Haiman Robert G.",
+    "Hirsch Daniel J.",
+    "Stockton Richard J"
+   ],
+   "totalValue": 470263.34,
+   "ticker": "BHR",
+   "side": "buy"
+  },
+  {
    "key": "CWBC:buy",
    "headline": "CWBC: 4 insiders bought $232,786 \u2014 0.04% of the company",
    "reasons": [
@@ -39,20 +57,19 @@
    "side": "buy"
   },
   {
-   "key": "BHR:buy",
-   "headline": "BHR: 3 insiders bought $377,813 \u2014 0.32% of the company",
+   "key": "ABTC:buy",
+   "headline": "ABTC: 2 insiders bought $8.3M \u2014 2.51% of the company",
    "reasons": [
-    "3 insiders bought within days",
-    "0.19% of the whole company",
-    "3 insiders buying"
+    "2 insiders bought within days",
+    "2.43% of the whole company",
+    "grew their own stake 37%"
    ],
    "insiders": [
-    "Coe Justin",
-    "Haiman Robert G.",
-    "Stockton Richard J"
+    "Busch Richard",
+    "Mateen Justin"
    ],
-   "totalValue": 377813.34,
-   "ticker": "BHR",
+   "totalValue": 8346267.0,
+   "ticker": "ABTC",
    "side": "buy"
   },
   {
@@ -87,17 +104,18 @@
    "side": "buy"
   },
   {
-   "key": "ABTC:buy",
-   "headline": "ABTC: Mateen Justin (director) bought $4.0M \u2014 1.21% of the whole company",
+   "key": "ADEA:buy",
+   "headline": "ADEA: 2 insiders bought $521,942 \u2014 0.03% of the company",
    "reasons": [
-    "1.21% of the whole company",
-    "grew their own stake 137%"
+    "2 insiders bought within days",
+    "grew their own stake 82%"
    ],
    "insiders": [
-    "Mateen Justin"
+    "MOLONEY DANIEL M",
+    "VIJ SANDEEP"
    ],
-   "totalValue": 4038592.5,
-   "ticker": "ABTC",
+   "totalValue": 521942.0,
+   "ticker": "ADEA",
    "side": "buy"
   },
   {
@@ -113,21 +131,6 @@
    ],
    "totalValue": 639133.52,
    "ticker": "TMS",
-   "side": "buy"
-  },
-  {
-   "key": "UVV:buy",
-   "headline": "UVV: 2 insiders bought $531,483 \u2014 0.06% of the company",
-   "reasons": [
-    "2 insiders bought within days",
-    "grew their own stake 28%"
-   ],
-   "insiders": [
-    "Diel Steven S.",
-    "Wigner Preston Douglas"
-   ],
-   "totalValue": 531483.2078,
-   "ticker": "UVV",
    "side": "buy"
   }
  ]
