@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T02:47:41.279506+00:00",
+ "generatedAt": "2026-12-04T15:16:02.972262+00:00",
  "count": 8,
  "alerts": [
   {
@@ -57,22 +57,6 @@
    "side": "buy"
   },
   {
-   "key": "ABTC:buy",
-   "headline": "ABTC: 2 insiders bought $8.3M \u2014 2.51% of the company",
-   "reasons": [
-    "2 insiders bought within days",
-    "2.43% of the whole company",
-    "grew their own stake 37%"
-   ],
-   "insiders": [
-    "Busch Richard",
-    "Mateen Justin"
-   ],
-   "totalValue": 8346267.0,
-   "ticker": "ABTC",
-   "side": "buy"
-  },
-  {
    "key": "SRTA:buy",
    "headline": "SRTA: 3 insiders bought $148,547 \u2014 0.03% of the company",
    "reasons": [
@@ -86,6 +70,23 @@
    ],
    "totalValue": 148547.0447,
    "ticker": "SRTA",
+   "side": "buy"
+  },
+  {
+   "key": "ABTC:buy",
+   "headline": "ABTC: 2 insiders bought $4.3M \u2014 1.29% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "1.21% of the whole company",
+    "grew their own stake 137%",
+    "grew their own stake 37%"
+   ],
+   "insiders": [
+    "Busch Richard",
+    "Mateen Justin"
+   ],
+   "totalValue": 4307674.5,
+   "ticker": "ABTC",
    "side": "buy"
   },
   {
@@ -104,26 +105,11 @@
    "side": "buy"
   },
   {
-   "key": "ADEA:buy",
-   "headline": "ADEA: 2 insiders bought $521,942 \u2014 0.03% of the company",
-   "reasons": [
-    "2 insiders bought within days",
-    "grew their own stake 82%"
-   ],
-   "insiders": [
-    "MOLONEY DANIEL M",
-    "VIJ SANDEEP"
-   ],
-   "totalValue": 521942.0,
-   "ticker": "ADEA",
-   "side": "buy"
-  },
-  {
    "key": "TMS:buy",
-   "headline": "TMS: 2 insiders bought $639,134 \u2014 0.21% of the company",
+   "headline": "TMS: 2 insiders bought $639,134 \u2014 0.20% of the company",
    "reasons": [
     "2 insiders bought within days",
-    "0.17% of the whole company"
+    "0.16% of the whole company"
    ],
    "insiders": [
     "Moore Evan Charles",
@@ -131,6 +117,21 @@
    ],
    "totalValue": 639133.52,
    "ticker": "TMS",
+   "side": "buy"
+  },
+  {
+   "key": "UVV:buy",
+   "headline": "UVV: 2 insiders bought $531,483 \u2014 0.06% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "grew their own stake 28%"
+   ],
+   "insiders": [
+    "Diel Steven S.",
+    "Wigner Preston Douglas"
+   ],
+   "totalValue": 531483.2078,
+   "ticker": "UVV",
    "side": "buy"
   }
  ]
