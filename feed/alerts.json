@@ -1,61 +1,7 @@
 {
- "generatedAt": "2026-12-05T02:46:17.395286+00:00",
+ "generatedAt": "2026-12-05T15:15:03.717953+00:00",
  "count": 8,
  "alerts": [
-  {
-   "key": "GPRE:buy",
-   "headline": "GPRE: 6 insiders bought $452,613 \u2014 0.05% of the company",
-   "reasons": [
-    "6 insiders bought within days",
-    "6 insiders buying"
-   ],
-   "insiders": [
-    "Anderson James D",
-    "GRASSI CARL J.",
-    "Havasi Imre",
-    "Osowski Chris",
-    "Reis Ann",
-    "Sweeney Patrick Francis"
-   ],
-   "totalValue": 452613.22,
-   "ticker": "GPRE",
-   "side": "buy"
-  },
-  {
-   "key": "BHR:buy",
-   "headline": "BHR: 4 insiders bought $470,263 \u2014 0.40% of the company",
-   "reasons": [
-    "4 insiders bought within days",
-    "4 insiders buying",
-    "0.19% of the whole company"
-   ],
-   "insiders": [
-    "Coe Justin",
-    "Haiman Robert G.",
-    "Hirsch Daniel J.",
-    "Stockton Richard J"
-   ],
-   "totalValue": 470263.34,
-   "ticker": "BHR",
-   "side": "buy"
-  },
-  {
-   "key": "CWBC:buy",
-   "headline": "CWBC: 4 insiders bought $481,911 \u2014 0.07% of the company",
-   "reasons": [
-    "4 insiders bought within days",
-    "4 insiders buying"
-   ],
-   "insiders": [
-    "BARTLEIN ROBERT",
-    "CAGLE DAWN M",
-    "GILL JAGROOP",
-    "LIVINGSTON SHANNON R"
-   ],
-   "totalValue": 481911.25,
-   "ticker": "CWBC",
-   "side": "buy"
-  },
   {
    "key": "XRN:buy",
    "headline": "XRN: 3 insiders bought $1.4M \u2014 0.33% of the company",
@@ -75,39 +21,6 @@
    "side": "buy"
   },
   {
-   "key": "SRTA:buy",
-   "headline": "SRTA: 3 insiders bought $148,547 \u2014 0.03% of the company",
-   "reasons": [
-    "3 insiders bought within days",
-    "3 insiders buying"
-   ],
-   "insiders": [
-    "Heyburn William A.",
-    "LAUCK ANDREW",
-    "Tomkiel Melissa M."
-   ],
-   "totalValue": 148547.0447,
-   "ticker": "SRTA",
-   "side": "buy"
-  },
-  {
-   "key": "ABTC:buy",
-   "headline": "ABTC: 2 insiders bought $4.3M \u2014 1.29% of the company",
-   "reasons": [
-    "2 insiders bought within days",
-    "1.21% of the whole company",
-    "grew their own stake 137%",
-    "grew their own stake 37%"
-   ],
-   "insiders": [
-    "Busch Richard",
-    "Mateen Justin"
-   ],
-   "totalValue": 4307674.5,
-   "ticker": "ABTC",
-   "side": "buy"
-  },
-  {
    "key": "LOMA:buy",
    "headline": "LOMA: Mindlin Marcos Marcelo (director) bought $31.4M \u2014 2.83% of the whole company",
    "reasons": [
@@ -121,18 +34,84 @@
    "side": "buy"
   },
   {
-   "key": "BKD:buy",
-   "headline": "BKD: 2 insiders bought $556,310 \u2014 0.03% of the company",
+   "key": "FUN:buy",
+   "headline": "FUN: Jaffer Rehan (director) bought $1.8M \u2014 0.15% of the whole company",
    "reasons": [
-    "2 insiders bought within days",
-    "grew their own stake 216%"
+    "0.15% of the whole company",
+    "now owns 8.4% of the company"
    ],
    "insiders": [
-    "FIORAVANTI MARK",
-    "Stengle Nikolas W"
+    "JAFFER REHAN"
    ],
-   "totalValue": 556310.0,
-   "ticker": "BKD",
+   "totalValue": 1841400.0,
+   "ticker": "FUN",
+   "side": "buy"
+  },
+  {
+   "key": "VANI:buy",
+   "headline": "VANI: Williams Gregg (director) bought $250,158 \u2014 0.21% of the whole company",
+   "reasons": [
+    "0.21% of the whole company",
+    "now owns 45.0% of the company"
+   ],
+   "insiders": [
+    "Williams Gregg"
+   ],
+   "totalValue": 250157.8,
+   "ticker": "VANI",
+   "side": "buy"
+  },
+  {
+   "key": "DXYZ:buy",
+   "headline": "DXYZ: Saba Capital Management, L.P. (10% owner) bought $3.5M \u2014 0.28% of the whole company (institution)",
+   "reasons": [
+    "0.28% of the whole company (institution)"
+   ],
+   "insiders": [
+    "Saba Capital Management, L.P."
+   ],
+   "totalValue": 3505293.75,
+   "ticker": "DXYZ",
+   "side": "buy"
+  },
+  {
+   "key": "NTHI:buy",
+   "headline": "NTHI: Heshmatpour Amir F (CEO, President) bought $106,608 \u2014 0.11% of the whole company",
+   "reasons": [
+    "0.11% of the whole company",
+    "now owns 11.9% of the company"
+   ],
+   "insiders": [
+    "Heshmatpour Amir F"
+   ],
+   "totalValue": 106608.368,
+   "ticker": "NTHI",
+   "side": "buy"
+  },
+  {
+   "key": "TEAM:buy",
+   "headline": "TEAM: Cannon-Brookes Michael (CEO, Co-Founder) bought $1.9M \u2014 $1.9M from the CEO, Co-Founder",
+   "reasons": [
+    "$1.9M from the CEO, Co-Founder"
+   ],
+   "insiders": [
+    "Cannon-Brookes Michael"
+   ],
+   "totalValue": 1874025.03,
+   "ticker": "TEAM",
+   "side": "buy"
+  },
+  {
+   "key": "MXF:buy",
+   "headline": "MXF: Saba Capital Management, L.P. (10% owner) bought $419,055 \u2014 0.14% of the whole company (institution)",
+   "reasons": [
+    "0.14% of the whole company (institution)"
+   ],
+   "insiders": [
+    "Saba Capital Management, L.P."
+   ],
+   "totalValue": 419055.26,
+   "ticker": "MXF",
    "side": "buy"
   }
  ]
