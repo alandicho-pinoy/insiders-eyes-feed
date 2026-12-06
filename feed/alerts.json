@@ -1,23 +1,22 @@
 {
- "generatedAt": "2026-12-06T02:45:18.370935+00:00",
+ "generatedAt": "2026-12-06T15:15:15.793718+00:00",
  "count": 8,
  "alerts": [
   {
    "key": "GPRE:buy",
-   "headline": "GPRE: 6 insiders bought $452,613 \u2014 0.05% of the company",
+   "headline": "GPRE: 5 insiders bought $346,773 \u2014 0.04% of the company",
    "reasons": [
-    "6 insiders bought within days",
-    "6 insiders buying"
+    "5 insiders bought within days",
+    "5 insiders buying"
    ],
    "insiders": [
     "Anderson James D",
     "GRASSI CARL J.",
     "Havasi Imre",
     "Osowski Chris",
-    "Reis Ann",
-    "Sweeney Patrick Francis"
+    "Reis Ann"
    ],
-   "totalValue": 452613.22,
+   "totalValue": 346773.22,
    "ticker": "GPRE",
    "side": "buy"
   },
