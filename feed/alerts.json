@@ -1,25 +1,7 @@
 {
- "generatedAt": "2026-12-07T15:15:31.238536+00:00",
+ "generatedAt": "2026-12-07T22:16:24.242788+00:00",
  "count": 8,
  "alerts": [
-  {
-   "key": "BWFG:buy",
-   "headline": "BWFG: 5 insiders bought $107,502 \u2014 0.02% of the company",
-   "reasons": [
-    "5 insiders bought within days",
-    "5 insiders buying"
-   ],
-   "insiders": [
-    "Dale Eric J",
-    "Drexler Blake S",
-    "Dunne Jeffrey R",
-    "Porto Carl M",
-    "SEIDMAN LAWRENCE B"
-   ],
-   "totalValue": 107501.79,
-   "ticker": "BWFG",
-   "side": "buy"
-  },
   {
    "key": "XRN:buy",
    "headline": "XRN: 3 insiders bought $1.4M \u2014 0.33% of the company",
@@ -39,70 +21,32 @@
    "side": "buy"
   },
   {
-   "key": "LOMA:buy",
-   "headline": "LOMA: Mindlin Marcos Marcelo (director) bought $31.4M \u2014 2.83% of the whole company",
+   "key": "TISI:buy",
+   "headline": "TISI: Roeder Clinton William (Chief Financial Officer) bought $840,697 \u2014 0.68% of the company",
    "reasons": [
-    "2.83% of the whole company"
+    "0.41% of the whole company",
+    "grew their own stake 122%",
+    "0.26% of the whole company"
    ],
    "insiders": [
-    "Mindlin Marcos Marcelo"
+    "Roeder Clinton William"
    ],
-   "totalValue": 31441166.7,
-   "ticker": "LOMA",
+   "totalValue": 840697.4,
+   "ticker": "TISI",
    "side": "buy"
   },
   {
-   "key": "PLBY:buy",
-   "headline": "PLBY: Docler Holding S.a r.l. (director) bought $1.6M \u2014 0.98% of the whole company",
+   "key": "TXO:buy",
+   "headline": "TXO: Simpson Bob R (director) bought $1.7M \u2014 0.25% of the whole company",
    "reasons": [
-    "0.98% of the whole company",
-    "now owns 20.4% of the company"
+    "0.25% of the whole company",
+    "now owns 18.0% of the company"
    ],
    "insiders": [
-    "Docler Holding S.a r.l."
+    "SIMPSON BOB R"
    ],
-   "totalValue": 1604338.5,
-   "ticker": "PLBY",
-   "side": "buy"
-  },
-  {
-   "key": "CTEV:buy",
-   "headline": "CTEV: Ares Management Llc (10% owner) bought $8.2M \u2014 2.05% of the whole company (institution)",
-   "reasons": [
-    "2.05% of the whole company (institution)"
-   ],
-   "insiders": [
-    "ARES MANAGEMENT LLC"
-   ],
-   "totalValue": 8200000.0,
-   "ticker": "CTEV",
-   "side": "buy"
-  },
-  {
-   "key": "NTHI:buy",
-   "headline": "NTHI: Heshmatpour Amir F (CEO, President) bought $294,138 \u2014 0.30% of the whole company",
-   "reasons": [
-    "0.30% of the whole company",
-    "now owns 11.9% of the company"
-   ],
-   "insiders": [
-    "Heshmatpour Amir F"
-   ],
-   "totalValue": 294137.536,
-   "ticker": "NTHI",
-   "side": "buy"
-  },
-  {
-   "key": "HSIC:buy",
-   "headline": "HSIC: Daniel William K (director) bought $833,130 \u2014 grew their own stake 50%",
-   "reasons": [
-    "grew their own stake 50%"
-   ],
-   "insiders": [
-    "DANIEL WILLIAM K"
-   ],
-   "totalValue": 833130.0,
-   "ticker": "HSIC",
+   "totalValue": 1743381.3064,
+   "ticker": "TXO",
    "side": "buy"
   },
   {
@@ -116,6 +60,59 @@
    ],
    "totalValue": 2844897.0336,
    "ticker": "BHVN",
+   "side": "buy"
+  },
+  {
+   "key": "SPE:buy",
+   "headline": "SPE: Goldstein Phillip (Chairman and Secretary) bought $136,332 \u2014 0.11% of the whole company",
+   "reasons": [
+    "0.11% of the whole company",
+    "grew their own stake 33%"
+   ],
+   "insiders": [
+    "GOLDSTEIN PHILLIP"
+   ],
+   "totalValue": 136331.75,
+   "ticker": "SPE",
+   "side": "buy"
+  },
+  {
+   "key": "TMC:buy",
+   "headline": "TMC: Mallon Liam M (director) bought $115,475 \u2014 grew their own stake 48%",
+   "reasons": [
+    "grew their own stake 48%"
+   ],
+   "insiders": [
+    "Mallon Liam M"
+   ],
+   "totalValue": 115475.0,
+   "ticker": "TMC",
+   "side": "buy"
+  },
+  {
+   "key": "OTF:buy",
+   "headline": "OTF: Weiler Melissa (director) bought $44,850 \u2014 grew their own stake 50%",
+   "reasons": [
+    "grew their own stake 50%"
+   ],
+   "insiders": [
+    "Weiler Melissa"
+   ],
+   "totalValue": 44849.5,
+   "ticker": "OTF",
+   "side": "buy"
+  },
+  {
+   "key": "BPRE:buy",
+   "headline": "BPRE: Kamfar Ramin (director) bought $1.9M \u2014 0.12% of the whole company",
+   "reasons": [
+    "0.12% of the whole company"
+   ],
+   "insiders": [
+    "KAMFAR RAMIN"
+   ],
+   "totalValue": 1940495.6345,
+   "ticker": "BPRE",
    "side": "buy"
   }
  ]
