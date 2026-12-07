@@ -1,23 +1,23 @@
 {
- "generatedAt": "2026-12-07T02:45:12.283726+00:00",
+ "generatedAt": "2026-12-07T15:15:31.238536+00:00",
  "count": 8,
  "alerts": [
   {
-   "key": "GPRE:buy",
-   "headline": "GPRE: 5 insiders bought $346,773 \u2014 0.04% of the company",
+   "key": "BWFG:buy",
+   "headline": "BWFG: 5 insiders bought $107,502 \u2014 0.02% of the company",
    "reasons": [
     "5 insiders bought within days",
     "5 insiders buying"
    ],
    "insiders": [
-    "Anderson James D",
-    "GRASSI CARL J.",
-    "Havasi Imre",
-    "Osowski Chris",
-    "Reis Ann"
+    "Dale Eric J",
+    "Drexler Blake S",
+    "Dunne Jeffrey R",
+    "Porto Carl M",
+    "SEIDMAN LAWRENCE B"
    ],
-   "totalValue": 346773.22,
-   "ticker": "GPRE",
+   "totalValue": 107501.79,
+   "ticker": "BWFG",
    "side": "buy"
   },
   {
@@ -39,23 +39,6 @@
    "side": "buy"
   },
   {
-   "key": "ABTC:buy",
-   "headline": "ABTC: 2 insiders bought $4.3M \u2014 1.29% of the company",
-   "reasons": [
-    "2 insiders bought within days",
-    "1.21% of the whole company",
-    "grew their own stake 137%",
-    "grew their own stake 37%"
-   ],
-   "insiders": [
-    "Busch Richard",
-    "Mateen Justin"
-   ],
-   "totalValue": 4307674.5,
-   "ticker": "ABTC",
-   "side": "buy"
-  },
-  {
    "key": "LOMA:buy",
    "headline": "LOMA: Mindlin Marcos Marcelo (director) bought $31.4M \u2014 2.83% of the whole company",
    "reasons": [
@@ -66,36 +49,6 @@
    ],
    "totalValue": 31441166.7,
    "ticker": "LOMA",
-   "side": "buy"
-  },
-  {
-   "key": "FRST:buy",
-   "headline": "FRST: 2 insiders bought $41,105 \u2014 0.01% of the company",
-   "reasons": [
-    "2 insiders bought within days",
-    "grew their own stake 500%"
-   ],
-   "insiders": [
-    "Saunders Jason Brock",
-    "Weichert Margaret M"
-   ],
-   "totalValue": 41105.0,
-   "ticker": "FRST",
-   "side": "buy"
-  },
-  {
-   "key": "ADEA:buy",
-   "headline": "ADEA: 2 insiders bought $260,971 \u2014 0.01% of the company",
-   "reasons": [
-    "2 insiders bought within days",
-    "grew their own stake 29%"
-   ],
-   "insiders": [
-    "MOLONEY DANIEL M",
-    "VIJ SANDEEP"
-   ],
-   "totalValue": 260971.0,
-   "ticker": "ADEA",
    "side": "buy"
   },
   {
@@ -123,6 +76,46 @@
    ],
    "totalValue": 8200000.0,
    "ticker": "CTEV",
+   "side": "buy"
+  },
+  {
+   "key": "NTHI:buy",
+   "headline": "NTHI: Heshmatpour Amir F (CEO, President) bought $294,138 \u2014 0.30% of the whole company",
+   "reasons": [
+    "0.30% of the whole company",
+    "now owns 11.9% of the company"
+   ],
+   "insiders": [
+    "Heshmatpour Amir F"
+   ],
+   "totalValue": 294137.536,
+   "ticker": "NTHI",
+   "side": "buy"
+  },
+  {
+   "key": "HSIC:buy",
+   "headline": "HSIC: Daniel William K (director) bought $833,130 \u2014 grew their own stake 50%",
+   "reasons": [
+    "grew their own stake 50%"
+   ],
+   "insiders": [
+    "DANIEL WILLIAM K"
+   ],
+   "totalValue": 833130.0,
+   "ticker": "HSIC",
+   "side": "buy"
+  },
+  {
+   "key": "BHVN:buy",
+   "headline": "BHVN: Yetimoglu John (director) bought $2.8M \u2014 0.12% of the whole company",
+   "reasons": [
+    "0.12% of the whole company"
+   ],
+   "insiders": [
+    "Yetimoglu John"
+   ],
+   "totalValue": 2844897.0336,
+   "ticker": "BHVN",
    "side": "buy"
   }
  ]
