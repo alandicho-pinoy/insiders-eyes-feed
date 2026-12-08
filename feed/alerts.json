@@ -1,23 +1,36 @@
 {
- "generatedAt": "2026-12-07T22:16:24.242788+00:00",
+ "generatedAt": "2026-12-08T02:46:39.065055+00:00",
  "count": 8,
  "alerts": [
   {
-   "key": "XRN:buy",
-   "headline": "XRN: 3 insiders bought $1.4M \u2014 0.33% of the company",
+   "key": "BWFG:buy",
+   "headline": "BWFG: 5 insiders bought $107,502 \u2014 0.02% of the company",
    "reasons": [
-    "3 insiders bought within days",
-    "0.30% of the whole company",
-    "3 insiders buying",
-    "grew their own stake 37%"
+    "5 insiders bought within days",
+    "5 insiders buying"
    ],
    "insiders": [
-    "Decker Mark Okey Jr",
-    "Fitzgerald Charles",
-    "Whitlock Matthew Fitzsimmons"
+    "Dale Eric J",
+    "Drexler Blake S",
+    "Dunne Jeffrey R",
+    "Porto Carl M",
+    "SEIDMAN LAWRENCE B"
    ],
-   "totalValue": 1434521.548,
-   "ticker": "XRN",
+   "totalValue": 107501.79,
+   "ticker": "BWFG",
+   "side": "buy"
+  },
+  {
+   "key": "LOMA:buy",
+   "headline": "LOMA: Mindlin Marcos Marcelo (director) bought $31.4M \u2014 2.83% of the whole company",
+   "reasons": [
+    "2.83% of the whole company"
+   ],
+   "insiders": [
+    "Mindlin Marcos Marcelo"
+   ],
+   "totalValue": 31441166.7,
+   "ticker": "LOMA",
    "side": "buy"
   },
   {
@@ -36,83 +49,70 @@
    "side": "buy"
   },
   {
-   "key": "TXO:buy",
-   "headline": "TXO: Simpson Bob R (director) bought $1.7M \u2014 0.25% of the whole company",
+   "key": "HSIC:buy",
+   "headline": "HSIC: Daniel William K (director) bought $1.7M \u2014 grew their own stake 200%",
    "reasons": [
-    "0.25% of the whole company",
-    "now owns 18.0% of the company"
+    "grew their own stake 200%"
    ],
    "insiders": [
-    "SIMPSON BOB R"
+    "DANIEL WILLIAM K"
    ],
-   "totalValue": 1743381.3064,
-   "ticker": "TXO",
+   "totalValue": 1666260.0,
+   "ticker": "HSIC",
    "side": "buy"
   },
   {
-   "key": "BHVN:buy",
-   "headline": "BHVN: Yetimoglu John (director) bought $2.8M \u2014 0.12% of the whole company",
+   "key": "PLBY:buy",
+   "headline": "PLBY: Docler Holding S.a r.l. (director) bought $1.6M \u2014 0.98% of the whole company",
    "reasons": [
-    "0.12% of the whole company"
+    "0.98% of the whole company",
+    "now owns 20.4% of the company"
    ],
    "insiders": [
-    "Yetimoglu John"
+    "Docler Holding S.a r.l."
    ],
-   "totalValue": 2844897.0336,
-   "ticker": "BHVN",
+   "totalValue": 1604338.5,
+   "ticker": "PLBY",
    "side": "buy"
   },
   {
-   "key": "SPE:buy",
-   "headline": "SPE: Goldstein Phillip (Chairman and Secretary) bought $136,332 \u2014 0.11% of the whole company",
+   "key": "CTEV:buy",
+   "headline": "CTEV: Ares Management Llc (10% owner) bought $8.2M \u2014 2.05% of the whole company (institution)",
    "reasons": [
-    "0.11% of the whole company",
-    "grew their own stake 33%"
+    "2.05% of the whole company (institution)"
    ],
    "insiders": [
-    "GOLDSTEIN PHILLIP"
+    "ARES MANAGEMENT LLC"
    ],
-   "totalValue": 136331.75,
-   "ticker": "SPE",
+   "totalValue": 8200000.0,
+   "ticker": "CTEV",
    "side": "buy"
   },
   {
-   "key": "TMC:buy",
-   "headline": "TMC: Mallon Liam M (director) bought $115,475 \u2014 grew their own stake 48%",
+   "key": "FRST:buy",
+   "headline": "FRST: Saunders Jason Brock (director) bought $33,670 \u2014 grew their own stake 250%",
    "reasons": [
-    "grew their own stake 48%"
+    "grew their own stake 250%"
    ],
    "insiders": [
-    "Mallon Liam M"
+    "Saunders Jason Brock"
    ],
-   "totalValue": 115475.0,
-   "ticker": "TMC",
+   "totalValue": 33670.0,
+   "ticker": "FRST",
    "side": "buy"
   },
   {
-   "key": "OTF:buy",
-   "headline": "OTF: Weiler Melissa (director) bought $44,850 \u2014 grew their own stake 50%",
+   "key": "ABTC:buy",
+   "headline": "ABTC: Mateen Justin (director) bought $2.1M \u2014 0.64% of the whole company",
    "reasons": [
-    "grew their own stake 50%"
+    "0.64% of the whole company",
+    "grew their own stake 36%"
    ],
    "insiders": [
-    "Weiler Melissa"
+    "Mateen Justin"
    ],
-   "totalValue": 44849.5,
-   "ticker": "OTF",
-   "side": "buy"
-  },
-  {
-   "key": "BPRE:buy",
-   "headline": "BPRE: Kamfar Ramin (director) bought $1.9M \u2014 0.12% of the whole company",
-   "reasons": [
-    "0.12% of the whole company"
-   ],
-   "insiders": [
-    "KAMFAR RAMIN"
-   ],
-   "totalValue": 1940495.6345,
-   "ticker": "BPRE",
+   "totalValue": 2119018.5,
+   "ticker": "ABTC",
    "side": "buy"
   }
  ]
