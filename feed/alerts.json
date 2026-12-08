@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T02:46:39.065055+00:00",
+ "generatedAt": "2026-12-08T15:15:37.064793+00:00",
  "count": 8,
  "alerts": [
   {
@@ -21,19 +21,6 @@
    "side": "buy"
   },
   {
-   "key": "LOMA:buy",
-   "headline": "LOMA: Mindlin Marcos Marcelo (director) bought $31.4M \u2014 2.83% of the whole company",
-   "reasons": [
-    "2.83% of the whole company"
-   ],
-   "insiders": [
-    "Mindlin Marcos Marcelo"
-   ],
-   "totalValue": 31441166.7,
-   "ticker": "LOMA",
-   "side": "buy"
-  },
-  {
    "key": "TISI:buy",
    "headline": "TISI: Roeder Clinton William (Chief Financial Officer) bought $840,697 \u2014 0.68% of the company",
    "reasons": [
@@ -49,59 +36,6 @@
    "side": "buy"
   },
   {
-   "key": "HSIC:buy",
-   "headline": "HSIC: Daniel William K (director) bought $1.7M \u2014 grew their own stake 200%",
-   "reasons": [
-    "grew their own stake 200%"
-   ],
-   "insiders": [
-    "DANIEL WILLIAM K"
-   ],
-   "totalValue": 1666260.0,
-   "ticker": "HSIC",
-   "side": "buy"
-  },
-  {
-   "key": "PLBY:buy",
-   "headline": "PLBY: Docler Holding S.a r.l. (director) bought $1.6M \u2014 0.98% of the whole company",
-   "reasons": [
-    "0.98% of the whole company",
-    "now owns 20.4% of the company"
-   ],
-   "insiders": [
-    "Docler Holding S.a r.l."
-   ],
-   "totalValue": 1604338.5,
-   "ticker": "PLBY",
-   "side": "buy"
-  },
-  {
-   "key": "CTEV:buy",
-   "headline": "CTEV: Ares Management Llc (10% owner) bought $8.2M \u2014 2.05% of the whole company (institution)",
-   "reasons": [
-    "2.05% of the whole company (institution)"
-   ],
-   "insiders": [
-    "ARES MANAGEMENT LLC"
-   ],
-   "totalValue": 8200000.0,
-   "ticker": "CTEV",
-   "side": "buy"
-  },
-  {
-   "key": "FRST:buy",
-   "headline": "FRST: Saunders Jason Brock (director) bought $33,670 \u2014 grew their own stake 250%",
-   "reasons": [
-    "grew their own stake 250%"
-   ],
-   "insiders": [
-    "Saunders Jason Brock"
-   ],
-   "totalValue": 33670.0,
-   "ticker": "FRST",
-   "side": "buy"
-  },
-  {
    "key": "ABTC:buy",
    "headline": "ABTC: Mateen Justin (director) bought $2.1M \u2014 0.64% of the whole company",
    "reasons": [
@@ -113,6 +47,72 @@
    ],
    "totalValue": 2119018.5,
    "ticker": "ABTC",
+   "side": "buy"
+  },
+  {
+   "key": "BHVN:buy",
+   "headline": "BHVN: Yetimoglu John (director) bought $7.3M \u2014 0.32% of the whole company",
+   "reasons": [
+    "0.32% of the whole company"
+   ],
+   "insiders": [
+    "Yetimoglu John"
+   ],
+   "totalValue": 7320086.2387,
+   "ticker": "BHVN",
+   "side": "buy"
+  },
+  {
+   "key": "FRME:buy",
+   "headline": "FRME: Stewart Michael J (President) bought $400,550 \u2014 grew their own stake 123%",
+   "reasons": [
+    "grew their own stake 123%"
+   ],
+   "insiders": [
+    "Stewart Michael J"
+   ],
+   "totalValue": 400550.3733,
+   "ticker": "FRME",
+   "side": "buy"
+  },
+  {
+   "key": "OFIX:buy",
+   "headline": "OFIX: Juniper Investment Company, LLC (10% owner) bought $2.0M \u2014 0.81% of the whole company (institution)",
+   "reasons": [
+    "0.81% of the whole company (institution)"
+   ],
+   "insiders": [
+    "Juniper Investment Company, LLC"
+   ],
+   "totalValue": 2014498.5,
+   "ticker": "OFIX",
+   "side": "buy"
+  },
+  {
+   "key": "TXO:buy",
+   "headline": "TXO: Simpson Bob R (director) bought $1.7M \u2014 0.25% of the whole company",
+   "reasons": [
+    "0.25% of the whole company",
+    "now owns 18.0% of the company"
+   ],
+   "insiders": [
+    "SIMPSON BOB R"
+   ],
+   "totalValue": 1743381.3064,
+   "ticker": "TXO",
+   "side": "buy"
+  },
+  {
+   "key": "LAB:buy",
+   "headline": "LAB: Casdin Partners Master Fund, L.P. (director) bought $1.6M \u2014 0.70% of the whole company (institution)",
+   "reasons": [
+    "0.70% of the whole company (institution)"
+   ],
+   "insiders": [
+    "Casdin Partners Master Fund, L.P."
+   ],
+   "totalValue": 1597920.8664,
+   "ticker": "LAB",
    "side": "buy"
   }
  ]
