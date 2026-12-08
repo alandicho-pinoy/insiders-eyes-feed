@@ -1,23 +1,22 @@
 {
- "generatedAt": "2026-12-08T15:15:37.064793+00:00",
+ "generatedAt": "2026-12-08T22:16:49.689017+00:00",
  "count": 8,
  "alerts": [
   {
-   "key": "BWFG:buy",
-   "headline": "BWFG: 5 insiders bought $107,502 \u2014 0.02% of the company",
+   "key": "FRST:buy",
+   "headline": "FRST: 3 insiders bought $54,113 \u2014 0.02% of the company",
    "reasons": [
-    "5 insiders bought within days",
-    "5 insiders buying"
+    "3 insiders bought within days",
+    "3 insiders buying",
+    "grew their own stake 100%"
    ],
    "insiders": [
-    "Dale Eric J",
-    "Drexler Blake S",
-    "Dunne Jeffrey R",
-    "Porto Carl M",
-    "SEIDMAN LAWRENCE B"
+    "Diaz Deborah",
+    "Saunders Jason Brock",
+    "Weichert Margaret M"
    ],
-   "totalValue": 107501.79,
-   "ticker": "BWFG",
+   "totalValue": 54112.5505,
+   "ticker": "FRST",
    "side": "buy"
   },
   {
@@ -36,6 +35,19 @@
    "side": "buy"
   },
   {
+   "key": "WHD:buy",
+   "headline": "WHD: Rosenthal Gary L (director) bought $821,612 \u2014 grew their own stake 527%",
+   "reasons": [
+    "grew their own stake 527%"
+   ],
+   "insiders": [
+    "Rosenthal Gary L"
+   ],
+   "totalValue": 821612.22,
+   "ticker": "WHD",
+   "side": "buy"
+  },
+  {
    "key": "ABTC:buy",
    "headline": "ABTC: Mateen Justin (director) bought $2.1M \u2014 0.64% of the whole company",
    "reasons": [
@@ -47,6 +59,19 @@
    ],
    "totalValue": 2119018.5,
    "ticker": "ABTC",
+   "side": "buy"
+  },
+  {
+   "key": "GAM:buy",
+   "headline": "GAM: Stark Eugene S (VP Administration) bought $649,500 \u2014 grew their own stake 150%",
+   "reasons": [
+    "grew their own stake 150%"
+   ],
+   "insiders": [
+    "Stark Eugene S"
+   ],
+   "totalValue": 649500.0,
+   "ticker": "GAM",
    "side": "buy"
   },
   {
@@ -63,55 +88,30 @@
    "side": "buy"
   },
   {
-   "key": "FRME:buy",
-   "headline": "FRME: Stewart Michael J (President) bought $400,550 \u2014 grew their own stake 123%",
+   "key": "GLXY:buy",
+   "headline": "GLXY: Novogratz Michael (Chief Executive Officer) bought $6.0M \u2014 0.16% of the whole company",
    "reasons": [
-    "grew their own stake 123%"
+    "0.16% of the whole company",
+    "grew their own stake 48%",
+    "$6.0M from the Chief Executive Officer"
    ],
    "insiders": [
-    "Stewart Michael J"
+    "Novogratz Michael"
    ],
-   "totalValue": 400550.3733,
-   "ticker": "FRME",
-   "side": "buy"
-  },
-  {
-   "key": "OFIX:buy",
-   "headline": "OFIX: Juniper Investment Company, LLC (10% owner) bought $2.0M \u2014 0.81% of the whole company (institution)",
-   "reasons": [
-    "0.81% of the whole company (institution)"
-   ],
-   "insiders": [
-    "Juniper Investment Company, LLC"
-   ],
-   "totalValue": 2014498.5,
-   "ticker": "OFIX",
-   "side": "buy"
-  },
-  {
-   "key": "TXO:buy",
-   "headline": "TXO: Simpson Bob R (director) bought $1.7M \u2014 0.25% of the whole company",
-   "reasons": [
-    "0.25% of the whole company",
-    "now owns 18.0% of the company"
-   ],
-   "insiders": [
-    "SIMPSON BOB R"
-   ],
-   "totalValue": 1743381.3064,
-   "ticker": "TXO",
+   "totalValue": 6020852.604,
+   "ticker": "GLXY",
    "side": "buy"
   },
   {
    "key": "LAB:buy",
-   "headline": "LAB: Casdin Partners Master Fund, L.P. (director) bought $1.6M \u2014 0.70% of the whole company (institution)",
+   "headline": "LAB: Casdin Partners Master Fund, L.P. (director) bought $3.2M \u2014 1.40% of the whole company (institution)",
    "reasons": [
-    "0.70% of the whole company (institution)"
+    "1.40% of the whole company (institution)"
    ],
    "insiders": [
     "Casdin Partners Master Fund, L.P."
    ],
-   "totalValue": 1597920.8664,
+   "totalValue": 3195841.7328,
    "ticker": "LAB",
    "side": "buy"
   }
