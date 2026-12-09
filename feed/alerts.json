@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T02:46:42.405985+00:00",
+ "generatedAt": "2026-12-09T15:15:43.053690+00:00",
  "count": 8,
  "alerts": [
   {
@@ -37,21 +37,6 @@
    "side": "buy"
   },
   {
-   "key": "TMS:buy",
-   "headline": "TMS: 2 insiders bought $327,631 \u2014 0.10% of the company",
-   "reasons": [
-    "2 insiders bought within days",
-    "grew their own stake 33%"
-   ],
-   "insiders": [
-    "Brown Michael Ashby Sutherland",
-    "Shiiba Kevin Rikio"
-   ],
-   "totalValue": 327631.14,
-   "ticker": "TMS",
-   "side": "buy"
-  },
-  {
    "key": "TISI:buy",
    "headline": "TISI: Roeder Clinton William (Chief Financial Officer) bought $840,697 \u2014 0.68% of the company",
    "reasons": [
@@ -64,6 +49,34 @@
    ],
    "totalValue": 840697.4,
    "ticker": "TISI",
+   "side": "buy"
+  },
+  {
+   "key": "BHVN:buy",
+   "headline": "BHVN: Yetimoglu John (director) bought $18.3M \u2014 0.80% of the whole company",
+   "reasons": [
+    "0.80% of the whole company"
+   ],
+   "insiders": [
+    "Yetimoglu John"
+   ],
+   "totalValue": 18287711.2387,
+   "ticker": "BHVN",
+   "side": "buy"
+  },
+  {
+   "key": "GLXY:buy",
+   "headline": "GLXY: Novogratz Michael (Chief Executive Officer) bought $10.0M \u2014 0.26% of the whole company",
+   "reasons": [
+    "0.26% of the whole company",
+    "grew their own stake 119%",
+    "$10.0M from the Chief Executive Officer"
+   ],
+   "insiders": [
+    "Novogratz Michael"
+   ],
+   "totalValue": 10037865.208,
+   "ticker": "GLXY",
    "side": "buy"
   },
   {
@@ -94,31 +107,16 @@
    "side": "buy"
   },
   {
-   "key": "BHVN:buy",
-   "headline": "BHVN: Yetimoglu John (director) bought $7.3M \u2014 0.32% of the whole company",
+   "key": "FRME:buy",
+   "headline": "FRME: Stewart Michael J (President) bought $400,550 \u2014 grew their own stake 123%",
    "reasons": [
-    "0.32% of the whole company"
+    "grew their own stake 123%"
    ],
    "insiders": [
-    "Yetimoglu John"
+    "Stewart Michael J"
    ],
-   "totalValue": 7320086.2387,
-   "ticker": "BHVN",
-   "side": "buy"
-  },
-  {
-   "key": "GLXY:buy",
-   "headline": "GLXY: Novogratz Michael (Chief Executive Officer) bought $6.0M \u2014 0.16% of the whole company",
-   "reasons": [
-    "0.16% of the whole company",
-    "grew their own stake 48%",
-    "$6.0M from the Chief Executive Officer"
-   ],
-   "insiders": [
-    "Novogratz Michael"
-   ],
-   "totalValue": 6020852.604,
-   "ticker": "GLXY",
+   "totalValue": 400550.3733,
+   "ticker": "FRME",
    "side": "buy"
   }
  ]
