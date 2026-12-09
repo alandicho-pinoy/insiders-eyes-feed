@@ -1,23 +1,53 @@
 {
- "generatedAt": "2026-12-09T15:15:43.053690+00:00",
+ "generatedAt": "2026-12-09T22:16:54.412512+00:00",
  "count": 8,
  "alerts": [
   {
    "key": "BWFG:buy",
-   "headline": "BWFG: 5 insiders bought $107,502 \u2014 0.02% of the company",
+   "headline": "BWFG: 4 insiders bought $83,084 \u2014 0.02% of the company",
    "reasons": [
-    "5 insiders bought within days",
-    "5 insiders buying"
+    "4 insiders bought within days",
+    "4 insiders buying"
    ],
    "insiders": [
     "Dale Eric J",
     "Drexler Blake S",
     "Dunne Jeffrey R",
-    "Porto Carl M",
-    "SEIDMAN LAWRENCE B"
+    "Porto Carl M"
    ],
-   "totalValue": 107501.79,
+   "totalValue": 83083.78,
    "ticker": "BWFG",
+   "side": "buy"
+  },
+  {
+   "key": "REI:buy",
+   "headline": "REI: 3 insiders bought $209,613 \u2014 0.08% of the company",
+   "reasons": [
+    "3 insiders bought within days",
+    "3 insiders buying"
+   ],
+   "insiders": [
+    "Dyes Alexander",
+    "McKinney Paul D.",
+    "Petrelli Anthony Benedict"
+   ],
+   "totalValue": 209612.5616,
+   "ticker": "REI",
+   "side": "buy"
+  },
+  {
+   "key": "AVTR:buy",
+   "headline": "AVTR: 2 insiders bought $3.0M \u2014 0.03% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "grew their own stake 42%"
+   ],
+   "insiders": [
+    "LUCIER GREGORY T",
+    "MEHRA SANJEEV K"
+   ],
+   "totalValue": 2964093.63,
+   "ticker": "AVTR",
    "side": "buy"
   },
   {
@@ -37,6 +67,52 @@
    "side": "buy"
   },
   {
+   "key": "TMS:buy",
+   "headline": "TMS: 2 insiders bought $327,631 \u2014 0.10% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "grew their own stake 33%"
+   ],
+   "insiders": [
+    "Brown Michael Ashby Sutherland",
+    "Shiiba Kevin Rikio"
+   ],
+   "totalValue": 327631.14,
+   "ticker": "TMS",
+   "side": "buy"
+  },
+  {
+   "key": "ETD:buy",
+   "headline": "ETD: 2 insiders bought $194,105 \u2014 0.05% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "grew their own stake 31%"
+   ],
+   "insiders": [
+    "OReilly Lindsay",
+    "Treanor Adam"
+   ],
+   "totalValue": 194104.825,
+   "ticker": "ETD",
+   "side": "buy"
+  },
+  {
+   "key": "CWGL:buy",
+   "headline": "CWGL: 2 insiders bought $92,000 \u2014 0.12% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "now owns 6.6% of the company",
+    "now owns 6.3% of the company"
+   ],
+   "insiders": [
+    "Cumming John D.",
+    "STEINBERG JOSEPH S"
+   ],
+   "totalValue": 92000.0,
+   "ticker": "CWGL",
+   "side": "buy"
+  },
+  {
    "key": "TISI:buy",
    "headline": "TISI: Roeder Clinton William (Chief Financial Officer) bought $840,697 \u2014 0.68% of the company",
    "reasons": [
@@ -49,74 +125,6 @@
    ],
    "totalValue": 840697.4,
    "ticker": "TISI",
-   "side": "buy"
-  },
-  {
-   "key": "BHVN:buy",
-   "headline": "BHVN: Yetimoglu John (director) bought $18.3M \u2014 0.80% of the whole company",
-   "reasons": [
-    "0.80% of the whole company"
-   ],
-   "insiders": [
-    "Yetimoglu John"
-   ],
-   "totalValue": 18287711.2387,
-   "ticker": "BHVN",
-   "side": "buy"
-  },
-  {
-   "key": "GLXY:buy",
-   "headline": "GLXY: Novogratz Michael (Chief Executive Officer) bought $10.0M \u2014 0.26% of the whole company",
-   "reasons": [
-    "0.26% of the whole company",
-    "grew their own stake 119%",
-    "$10.0M from the Chief Executive Officer"
-   ],
-   "insiders": [
-    "Novogratz Michael"
-   ],
-   "totalValue": 10037865.208,
-   "ticker": "GLXY",
-   "side": "buy"
-  },
-  {
-   "key": "WHD:buy",
-   "headline": "WHD: Rosenthal Gary L (director) bought $821,612 \u2014 grew their own stake 527%",
-   "reasons": [
-    "grew their own stake 527%"
-   ],
-   "insiders": [
-    "Rosenthal Gary L"
-   ],
-   "totalValue": 821612.22,
-   "ticker": "WHD",
-   "side": "buy"
-  },
-  {
-   "key": "ABTC:buy",
-   "headline": "ABTC: Mateen Justin (director) bought $2.1M \u2014 0.64% of the whole company",
-   "reasons": [
-    "0.64% of the whole company",
-    "grew their own stake 36%"
-   ],
-   "insiders": [
-    "Mateen Justin"
-   ],
-   "totalValue": 2119018.5,
-   "ticker": "ABTC",
-   "side": "buy"
-  },
-  {
-   "key": "FRME:buy",
-   "headline": "FRME: Stewart Michael J (President) bought $400,550 \u2014 grew their own stake 123%",
-   "reasons": [
-    "grew their own stake 123%"
-   ],
-   "insiders": [
-    "Stewart Michael J"
-   ],
-   "totalValue": 400550.3733,
-   "ticker": "FRME",
    "side": "buy"
   }
  ]
