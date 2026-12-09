@@ -1,22 +1,54 @@
 {
- "generatedAt": "2026-12-08T22:16:49.689017+00:00",
+ "generatedAt": "2026-12-09T02:46:42.405985+00:00",
  "count": 8,
  "alerts": [
   {
-   "key": "FRST:buy",
-   "headline": "FRST: 3 insiders bought $54,113 \u2014 0.02% of the company",
+   "key": "BWFG:buy",
+   "headline": "BWFG: 5 insiders bought $107,502 \u2014 0.02% of the company",
    "reasons": [
-    "3 insiders bought within days",
-    "3 insiders buying",
-    "grew their own stake 100%"
+    "5 insiders bought within days",
+    "5 insiders buying"
    ],
    "insiders": [
-    "Diaz Deborah",
-    "Saunders Jason Brock",
-    "Weichert Margaret M"
+    "Dale Eric J",
+    "Drexler Blake S",
+    "Dunne Jeffrey R",
+    "Porto Carl M",
+    "SEIDMAN LAWRENCE B"
    ],
-   "totalValue": 54112.5505,
-   "ticker": "FRST",
+   "totalValue": 107501.79,
+   "ticker": "BWFG",
+   "side": "buy"
+  },
+  {
+   "key": "CTRN:buy",
+   "headline": "CTRN: 2 insiders bought $112,384 \u2014 0.04% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "grew their own stake 29%",
+    "grew their own stake 25%"
+   ],
+   "insiders": [
+    "Edwards Pamela J",
+    "Kvitko Michael S"
+   ],
+   "totalValue": 112384.4,
+   "ticker": "CTRN",
+   "side": "buy"
+  },
+  {
+   "key": "TMS:buy",
+   "headline": "TMS: 2 insiders bought $327,631 \u2014 0.10% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "grew their own stake 33%"
+   ],
+   "insiders": [
+    "Brown Michael Ashby Sutherland",
+    "Shiiba Kevin Rikio"
+   ],
+   "totalValue": 327631.14,
+   "ticker": "TMS",
    "side": "buy"
   },
   {
@@ -62,19 +94,6 @@
    "side": "buy"
   },
   {
-   "key": "GAM:buy",
-   "headline": "GAM: Stark Eugene S (VP Administration) bought $649,500 \u2014 grew their own stake 150%",
-   "reasons": [
-    "grew their own stake 150%"
-   ],
-   "insiders": [
-    "Stark Eugene S"
-   ],
-   "totalValue": 649500.0,
-   "ticker": "GAM",
-   "side": "buy"
-  },
-  {
    "key": "BHVN:buy",
    "headline": "BHVN: Yetimoglu John (director) bought $7.3M \u2014 0.32% of the whole company",
    "reasons": [
@@ -100,19 +119,6 @@
    ],
    "totalValue": 6020852.604,
    "ticker": "GLXY",
-   "side": "buy"
-  },
-  {
-   "key": "LAB:buy",
-   "headline": "LAB: Casdin Partners Master Fund, L.P. (director) bought $3.2M \u2014 1.40% of the whole company (institution)",
-   "reasons": [
-    "1.40% of the whole company (institution)"
-   ],
-   "insiders": [
-    "Casdin Partners Master Fund, L.P."
-   ],
-   "totalValue": 3195841.7328,
-   "ticker": "LAB",
    "side": "buy"
   }
  ]
