@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-10T15:15:56.207884+00:00",
+ "generatedAt": "2026-12-10T22:16:54.704546+00:00",
  "count": 8,
  "alerts": [
   {
    "key": "CTRN:buy",
-   "headline": "CTRN: 5 insiders bought $371,524 \u2014 0.13% of the company",
+   "headline": "CTRN: 5 insiders bought $630,663 \u2014 0.22% of the company",
    "reasons": [
     "5 insiders bought within days",
-    "5 insiders buying",
-    "grew their own stake 231%"
+    "0.13% of the whole company",
+    "5 insiders buying"
    ],
    "insiders": [
     "Edwards Pamela J",
@@ -17,7 +17,7 @@
     "Kvitko Michael S",
     "Liu Chaoyang (Charles)"
    ],
-   "totalValue": 371523.5,
+   "totalValue": 630662.6,
    "ticker": "CTRN",
    "side": "buy"
   },
@@ -40,35 +40,37 @@
    "side": "buy"
   },
   {
-   "key": "REI:buy",
-   "headline": "REI: 4 insiders bought $351,853 \u2014 0.13% of the company",
+   "key": "CLF:buy",
+   "headline": "CLF: 3 insiders bought $2.3M \u2014 0.04% of the company",
    "reasons": [
-    "4 insiders bought within days",
-    "4 insiders buying"
+    "3 insiders bought within days",
+    "3 insiders buying",
+    "$1.1M from the Chairman and CEO"
    ],
    "insiders": [
-    "Dyes Alexander",
-    "Johl Sundip Singh",
-    "McKinney Paul D.",
-    "Petrelli Anthony Benedict"
+    "GONCALVES LOURENCO",
+    "Goncalves Celso L Jr",
+    "Koci Keith"
    ],
-   "totalValue": 351853.4639,
-   "ticker": "REI",
+   "totalValue": 2316501.0,
+   "ticker": "CLF",
    "side": "buy"
   },
   {
-   "key": "AVTR:buy",
-   "headline": "AVTR: 2 insiders bought $3.0M \u2014 0.03% of the company",
+   "key": "MTDR:buy",
+   "headline": "MTDR: 3 insiders bought $358,700 \u2014 0.01% of the company",
    "reasons": [
-    "2 insiders bought within days",
-    "grew their own stake 42%"
+    "3 insiders bought within days",
+    "3 insiders buying",
+    "grew their own stake 27%"
    ],
    "insiders": [
-    "LUCIER GREGORY T",
-    "MEHRA SANJEEV K"
+    "Erman Bryan A",
+    "Foran Joseph Wm",
+    "Ward Susan M"
    ],
-   "totalValue": 2964093.63,
-   "ticker": "AVTR",
+   "totalValue": 358700.4,
+   "ticker": "MTDR",
    "side": "buy"
   },
   {
@@ -87,33 +89,33 @@
    "side": "buy"
   },
   {
-   "key": "TMC:buy",
-   "headline": "TMC: 2 insiders bought $124,799 \u2014 0.01% of the company",
+   "key": "TRBG:buy",
+   "headline": "TRBG: 2 insiders bought $118,785 \u2014 0.16% of the company",
    "reasons": [
     "2 insiders bought within days",
-    "grew their own stake 48%"
+    "now owns 29.7% of the company"
    ],
    "insiders": [
-    "Khama Sheila",
-    "Mallon Liam M"
+    "Ari Izhak Natan Even",
+    "Friedman Dov"
    ],
-   "totalValue": 124799.0,
-   "ticker": "TMC",
+   "totalValue": 118785.1972,
+   "ticker": "TRBG",
    "side": "buy"
   },
   {
    "key": "CWGL:buy",
-   "headline": "CWGL: 2 insiders bought $184,000 \u2014 0.24% of the company",
+   "headline": "CWGL: 2 insiders bought $92,000 \u2014 0.12% of the company",
    "reasons": [
     "2 insiders bought within days",
-    "0.12% of the whole company",
-    "now owns 6.6% of the company"
+    "now owns 6.6% of the company",
+    "now owns 6.3% of the company"
    ],
    "insiders": [
     "Cumming John D.",
     "STEINBERG JOSEPH S"
    ],
-   "totalValue": 184000.0,
+   "totalValue": 92000.0,
    "ticker": "CWGL",
    "side": "buy"
   },
