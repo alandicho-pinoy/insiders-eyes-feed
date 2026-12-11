@@ -1,59 +1,22 @@
 {
- "generatedAt": "2026-12-11T02:46:17.916587+00:00",
+ "generatedAt": "2026-12-11T16:40:25.473173+00:00",
  "count": 8,
  "alerts": [
   {
    "key": "CTRN:buy",
-   "headline": "CTRN: 5 insiders bought $371,524 \u2014 0.13% of the company",
+   "headline": "CTRN: 3 insiders bought $259,139 \u2014 0.09% of the company",
    "reasons": [
-    "5 insiders bought within days",
-    "5 insiders buying",
+    "3 insiders bought within days",
+    "3 insiders buying",
     "grew their own stake 231%"
    ],
    "insiders": [
-    "Edwards Pamela J",
     "Faw Benjamin Taylor",
     "Heath David A",
-    "Kvitko Michael S",
     "Liu Chaoyang (Charles)"
    ],
-   "totalValue": 371523.5,
+   "totalValue": 259139.1,
    "ticker": "CTRN",
-   "side": "buy"
-  },
-  {
-   "key": "BWFG:buy",
-   "headline": "BWFG: 5 insiders bought $107,502 \u2014 0.02% of the company",
-   "reasons": [
-    "5 insiders bought within days",
-    "5 insiders buying"
-   ],
-   "insiders": [
-    "Dale Eric J",
-    "Drexler Blake S",
-    "Dunne Jeffrey R",
-    "Porto Carl M",
-    "SEIDMAN LAWRENCE B"
-   ],
-   "totalValue": 107501.79,
-   "ticker": "BWFG",
-   "side": "buy"
-  },
-  {
-   "key": "REI:buy",
-   "headline": "REI: 4 insiders bought $351,853 \u2014 0.13% of the company",
-   "reasons": [
-    "4 insiders bought within days",
-    "4 insiders buying"
-   ],
-   "insiders": [
-    "Dyes Alexander",
-    "Johl Sundip Singh",
-    "McKinney Paul D.",
-    "Petrelli Anthony Benedict"
-   ],
-   "totalValue": 351853.4639,
-   "ticker": "REI",
    "side": "buy"
   },
   {
@@ -74,6 +37,23 @@
    "side": "buy"
   },
   {
+   "key": "MTDR:buy",
+   "headline": "MTDR: 3 insiders bought $358,700 \u2014 0.01% of the company",
+   "reasons": [
+    "3 insiders bought within days",
+    "3 insiders buying",
+    "grew their own stake 27%"
+   ],
+   "insiders": [
+    "Erman Bryan A",
+    "Foran Joseph Wm",
+    "Ward Susan M"
+   ],
+   "totalValue": 358700.4,
+   "ticker": "MTDR",
+   "side": "buy"
+  },
+  {
    "key": "BKV:buy",
    "headline": "BKV: 2 insiders bought $1.1M \u2014 0.09% of the company",
    "reasons": [
@@ -86,22 +66,6 @@
    ],
    "totalValue": 1083323.36,
    "ticker": "BKV",
-   "side": "buy"
-  },
-  {
-   "key": "DEI:buy",
-   "headline": "DEI: 2 insiders bought $4.0M \u2014 0.26% of the company",
-   "reasons": [
-    "2 insiders bought within days",
-    "0.13% of the whole company",
-    "$2.0M from the Chairman and CEO"
-   ],
-   "insiders": [
-    "Kaplan Jordan L",
-    "Panzer Kenneth M"
-   ],
-   "totalValue": 3998940.0,
-   "ticker": "DEI",
    "side": "buy"
   },
   {
@@ -120,18 +84,47 @@
    "side": "buy"
   },
   {
-   "key": "TMS:buy",
-   "headline": "TMS: 2 insiders bought $327,631 \u2014 0.10% of the company",
+   "key": "NTHI:buy",
+   "headline": "NTHI: 2 insiders bought $238,258 \u2014 0.25% of the company",
    "reasons": [
     "2 insiders bought within days",
-    "grew their own stake 33%"
+    "0.24% of the whole company",
+    "now owns 12.2% of the company"
    ],
    "insiders": [
-    "Brown Michael Ashby Sutherland",
-    "Shiiba Kevin Rikio"
+    "CHEN THOMAS C",
+    "Heshmatpour Amir F"
    ],
-   "totalValue": 327631.14,
-   "ticker": "TMS",
+   "totalValue": 238258.28,
+   "ticker": "NTHI",
+   "side": "buy"
+  },
+  {
+   "key": "TRBG:buy",
+   "headline": "TRBG: 2 insiders bought $118,785 \u2014 0.16% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "now owns 29.7% of the company"
+   ],
+   "insiders": [
+    "Ari Izhak Natan Even",
+    "Friedman Dov"
+   ],
+   "totalValue": 118785.1972,
+   "ticker": "TRBG",
+   "side": "buy"
+  },
+  {
+   "key": "UTI:buy",
+   "headline": "UTI: Coliseum Capital Management, LLC (director) bought $32.5M \u2014 2.80% of the whole company (institution)",
+   "reasons": [
+    "2.80% of the whole company (institution)"
+   ],
+   "insiders": [
+    "Coliseum Capital Management, LLC"
+   ],
+   "totalValue": 32518081.7008,
+   "ticker": "UTI",
    "side": "buy"
   }
  ]
