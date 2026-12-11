@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-10T22:16:54.704546+00:00",
+ "generatedAt": "2026-12-11T02:46:17.916587+00:00",
  "count": 8,
  "alerts": [
   {
    "key": "CTRN:buy",
-   "headline": "CTRN: 5 insiders bought $630,663 \u2014 0.22% of the company",
+   "headline": "CTRN: 5 insiders bought $371,524 \u2014 0.13% of the company",
    "reasons": [
     "5 insiders bought within days",
-    "0.13% of the whole company",
-    "5 insiders buying"
+    "5 insiders buying",
+    "grew their own stake 231%"
    ],
    "insiders": [
     "Edwards Pamela J",
@@ -17,7 +17,7 @@
     "Kvitko Michael S",
     "Liu Chaoyang (Charles)"
    ],
-   "totalValue": 630662.6,
+   "totalValue": 371523.5,
    "ticker": "CTRN",
    "side": "buy"
   },
@@ -40,6 +40,23 @@
    "side": "buy"
   },
   {
+   "key": "REI:buy",
+   "headline": "REI: 4 insiders bought $351,853 \u2014 0.13% of the company",
+   "reasons": [
+    "4 insiders bought within days",
+    "4 insiders buying"
+   ],
+   "insiders": [
+    "Dyes Alexander",
+    "Johl Sundip Singh",
+    "McKinney Paul D.",
+    "Petrelli Anthony Benedict"
+   ],
+   "totalValue": 351853.4639,
+   "ticker": "REI",
+   "side": "buy"
+  },
+  {
    "key": "CLF:buy",
    "headline": "CLF: 3 insiders bought $2.3M \u2014 0.04% of the company",
    "reasons": [
@@ -57,20 +74,49 @@
    "side": "buy"
   },
   {
-   "key": "MTDR:buy",
-   "headline": "MTDR: 3 insiders bought $358,700 \u2014 0.01% of the company",
+   "key": "BKV:buy",
+   "headline": "BKV: 2 insiders bought $1.1M \u2014 0.09% of the company",
    "reasons": [
-    "3 insiders bought within days",
-    "3 insiders buying",
-    "grew their own stake 27%"
+    "2 insiders bought within days",
+    "grew their own stake 388%"
    ],
    "insiders": [
-    "Erman Bryan A",
-    "Foran Joseph Wm",
-    "Ward Susan M"
+    "Kalnin Christopher P",
+    "MILLER CHARLES C III"
    ],
-   "totalValue": 358700.4,
-   "ticker": "MTDR",
+   "totalValue": 1083323.36,
+   "ticker": "BKV",
+   "side": "buy"
+  },
+  {
+   "key": "DEI:buy",
+   "headline": "DEI: 2 insiders bought $4.0M \u2014 0.26% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "0.13% of the whole company",
+    "$2.0M from the Chairman and CEO"
+   ],
+   "insiders": [
+    "Kaplan Jordan L",
+    "Panzer Kenneth M"
+   ],
+   "totalValue": 3998940.0,
+   "ticker": "DEI",
+   "side": "buy"
+  },
+  {
+   "key": "AVTR:buy",
+   "headline": "AVTR: 2 insiders bought $3.0M \u2014 0.03% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "grew their own stake 42%"
+   ],
+   "insiders": [
+    "LUCIER GREGORY T",
+    "MEHRA SANJEEV K"
+   ],
+   "totalValue": 2964093.63,
+   "ticker": "AVTR",
    "side": "buy"
   },
   {
@@ -86,51 +132,6 @@
    ],
    "totalValue": 327631.14,
    "ticker": "TMS",
-   "side": "buy"
-  },
-  {
-   "key": "TRBG:buy",
-   "headline": "TRBG: 2 insiders bought $118,785 \u2014 0.16% of the company",
-   "reasons": [
-    "2 insiders bought within days",
-    "now owns 29.7% of the company"
-   ],
-   "insiders": [
-    "Ari Izhak Natan Even",
-    "Friedman Dov"
-   ],
-   "totalValue": 118785.1972,
-   "ticker": "TRBG",
-   "side": "buy"
-  },
-  {
-   "key": "CWGL:buy",
-   "headline": "CWGL: 2 insiders bought $92,000 \u2014 0.12% of the company",
-   "reasons": [
-    "2 insiders bought within days",
-    "now owns 6.6% of the company",
-    "now owns 6.3% of the company"
-   ],
-   "insiders": [
-    "Cumming John D.",
-    "STEINBERG JOSEPH S"
-   ],
-   "totalValue": 92000.0,
-   "ticker": "CWGL",
-   "side": "buy"
-  },
-  {
-   "key": "BHVN:buy",
-   "headline": "BHVN: Yetimoglu John (director) bought $22.8M \u2014 0.99% of the whole company",
-   "reasons": [
-    "0.99% of the whole company",
-    "grew their own stake 26%"
-   ],
-   "insiders": [
-    "Yetimoglu John"
-   ],
-   "totalValue": 22762900.4438,
-   "ticker": "BHVN",
    "side": "buy"
   }
  ]
