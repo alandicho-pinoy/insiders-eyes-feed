@@ -1,22 +1,40 @@
 {
- "generatedAt": "2026-12-11T16:40:25.473173+00:00",
+ "generatedAt": "2026-12-11T22:16:36.195586+00:00",
  "count": 8,
  "alerts": [
   {
    "key": "CTRN:buy",
-   "headline": "CTRN: 3 insiders bought $259,139 \u2014 0.09% of the company",
+   "headline": "CTRN: 5 insiders bought $630,663 \u2014 0.22% of the company",
    "reasons": [
-    "3 insiders bought within days",
-    "3 insiders buying",
-    "grew their own stake 231%"
+    "5 insiders bought within days",
+    "0.13% of the whole company",
+    "5 insiders buying"
    ],
    "insiders": [
+    "Edwards Pamela J",
     "Faw Benjamin Taylor",
     "Heath David A",
+    "Kvitko Michael S",
     "Liu Chaoyang (Charles)"
    ],
-   "totalValue": 259139.1,
+   "totalValue": 630662.6,
    "ticker": "CTRN",
+   "side": "buy"
+  },
+  {
+   "key": "FRST:buy",
+   "headline": "FRST: 3 insiders bought $88,447 \u2014 0.03% of the company",
+   "reasons": [
+    "3 insiders bought within days",
+    "3 insiders buying"
+   ],
+   "insiders": [
+    "Diaz Deborah",
+    "Saunders Jason Brock",
+    "Weichert Margaret M"
+   ],
+   "totalValue": 88446.8217,
+   "ticker": "FRST",
    "side": "buy"
   },
   {
@@ -37,50 +55,48 @@
    "side": "buy"
   },
   {
-   "key": "MTDR:buy",
-   "headline": "MTDR: 3 insiders bought $358,700 \u2014 0.01% of the company",
+   "key": "UEC:buy",
+   "headline": "UEC: 3 insiders bought $252,255 \u2014 0.01% of the company",
    "reasons": [
     "3 insiders bought within days",
-    "3 insiders buying",
-    "grew their own stake 27%"
+    "3 insiders buying"
    ],
    "insiders": [
-    "Erman Bryan A",
-    "Foran Joseph Wm",
-    "Ward Susan M"
+    "Adnani Amir",
+    "MELBYE SCOTT",
+    "Man Josephine"
    ],
-   "totalValue": 358700.4,
-   "ticker": "MTDR",
+   "totalValue": 252255.0,
+   "ticker": "UEC",
+   "side": "buy"
+  },
+  {
+   "key": "PLBY:buy",
+   "headline": "PLBY: Docler Holding S.a r.l. (director) bought $3.4M \u2014 2.14% of the whole company",
+   "reasons": [
+    "2.14% of the whole company",
+    "now owns 21.5% of the company"
+   ],
+   "insiders": [
+    "Docler Holding S.a r.l."
+   ],
+   "totalValue": 3411857.6944,
+   "ticker": "PLBY",
    "side": "buy"
   },
   {
    "key": "BKV:buy",
-   "headline": "BKV: 2 insiders bought $1.1M \u2014 0.09% of the company",
+   "headline": "BKV: 2 insiders bought $2.2M \u2014 0.19% of the company",
    "reasons": [
     "2 insiders bought within days",
-    "grew their own stake 388%"
+    "$1.0M from the Chief Executive Officer"
    ],
    "insiders": [
     "Kalnin Christopher P",
     "MILLER CHARLES C III"
    ],
-   "totalValue": 1083323.36,
+   "totalValue": 2166646.72,
    "ticker": "BKV",
-   "side": "buy"
-  },
-  {
-   "key": "AVTR:buy",
-   "headline": "AVTR: 2 insiders bought $3.0M \u2014 0.03% of the company",
-   "reasons": [
-    "2 insiders bought within days",
-    "grew their own stake 42%"
-   ],
-   "insiders": [
-    "LUCIER GREGORY T",
-    "MEHRA SANJEEV K"
-   ],
-   "totalValue": 2964093.63,
-   "ticker": "AVTR",
    "side": "buy"
   },
   {
@@ -100,31 +116,18 @@
    "side": "buy"
   },
   {
-   "key": "TRBG:buy",
-   "headline": "TRBG: 2 insiders bought $118,785 \u2014 0.16% of the company",
+   "key": "MTDR:buy",
+   "headline": "MTDR: 2 insiders bought $334,980 \u2014 0.01% of the company",
    "reasons": [
     "2 insiders bought within days",
-    "now owns 29.7% of the company"
+    "grew their own stake 27%"
    ],
    "insiders": [
-    "Ari Izhak Natan Even",
-    "Friedman Dov"
+    "Foran Joseph Wm",
+    "Ward Susan M"
    ],
-   "totalValue": 118785.1972,
-   "ticker": "TRBG",
-   "side": "buy"
-  },
-  {
-   "key": "UTI:buy",
-   "headline": "UTI: Coliseum Capital Management, LLC (director) bought $32.5M \u2014 2.80% of the whole company (institution)",
-   "reasons": [
-    "2.80% of the whole company (institution)"
-   ],
-   "insiders": [
-    "Coliseum Capital Management, LLC"
-   ],
-   "totalValue": 32518081.7008,
-   "ticker": "UTI",
+   "totalValue": 334980.0,
+   "ticker": "MTDR",
    "side": "buy"
   }
  ]
