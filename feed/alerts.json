@@ -1,40 +1,22 @@
 {
- "generatedAt": "2026-12-12T02:47:31.584282+00:00",
+ "generatedAt": "2026-12-12T15:15:16.324089+00:00",
  "count": 8,
  "alerts": [
   {
    "key": "CTRN:buy",
-   "headline": "CTRN: 5 insiders bought $371,524 \u2014 0.13% of the company",
+   "headline": "CTRN: 3 insiders bought $259,139 \u2014 0.09% of the company",
    "reasons": [
-    "5 insiders bought within days",
-    "5 insiders buying",
+    "3 insiders bought within days",
+    "3 insiders buying",
     "grew their own stake 231%"
    ],
    "insiders": [
-    "Edwards Pamela J",
     "Faw Benjamin Taylor",
     "Heath David A",
-    "Kvitko Michael S",
     "Liu Chaoyang (Charles)"
    ],
-   "totalValue": 371523.5,
+   "totalValue": 259139.1,
    "ticker": "CTRN",
-   "side": "buy"
-  },
-  {
-   "key": "FRST:buy",
-   "headline": "FRST: 3 insiders bought $88,447 \u2014 0.03% of the company",
-   "reasons": [
-    "3 insiders bought within days",
-    "3 insiders buying"
-   ],
-   "insiders": [
-    "Diaz Deborah",
-    "Saunders Jason Brock",
-    "Weichert Margaret M"
-   ],
-   "totalValue": 88446.8217,
-   "ticker": "FRST",
    "side": "buy"
   },
   {
@@ -69,22 +51,6 @@
    ],
    "totalValue": 358700.4,
    "ticker": "MTDR",
-   "side": "buy"
-  },
-  {
-   "key": "ETD:buy",
-   "headline": "ETD: 3 insiders bought $192,910 \u2014 0.05% of the company",
-   "reasons": [
-    "3 insiders bought within days",
-    "3 insiders buying"
-   ],
-   "insiders": [
-    "OReilly Lindsay",
-    "Oblak Steve",
-    "Treanor Adam"
-   ],
-   "totalValue": 192910.325,
-   "ticker": "ETD",
    "side": "buy"
   },
   {
@@ -132,6 +98,37 @@
    ],
    "totalValue": 487662.08,
    "ticker": "CWGL",
+   "side": "buy"
+  },
+  {
+   "key": "AVTR:buy",
+   "headline": "AVTR: 2 insiders bought $3.0M \u2014 0.03% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "grew their own stake 42%"
+   ],
+   "insiders": [
+    "LUCIER GREGORY T",
+    "MEHRA SANJEEV K"
+   ],
+   "totalValue": 2964093.63,
+   "ticker": "AVTR",
+   "side": "buy"
+  },
+  {
+   "key": "NTHI:buy",
+   "headline": "NTHI: 2 insiders bought $159,380 \u2014 0.17% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "0.15% of the whole company",
+    "now owns 12.2% of the company"
+   ],
+   "insiders": [
+    "CHEN THOMAS C",
+    "Heshmatpour Amir F"
+   ],
+   "totalValue": 159380.0,
+   "ticker": "NTHI",
    "side": "buy"
   }
  ]
