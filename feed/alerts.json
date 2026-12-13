@@ -1,24 +1,7 @@
 {
- "generatedAt": "2026-12-13T02:45:17.867093+00:00",
+ "generatedAt": "2026-12-13T15:15:07.461177+00:00",
  "count": 8,
  "alerts": [
-  {
-   "key": "CTRN:buy",
-   "headline": "CTRN: 3 insiders bought $259,139 \u2014 0.09% of the company",
-   "reasons": [
-    "3 insiders bought within days",
-    "3 insiders buying",
-    "grew their own stake 231%"
-   ],
-   "insiders": [
-    "Faw Benjamin Taylor",
-    "Heath David A",
-    "Liu Chaoyang (Charles)"
-   ],
-   "totalValue": 259139.1,
-   "ticker": "CTRN",
-   "side": "buy"
-  },
   {
    "key": "CLF:buy",
    "headline": "CLF: 3 insiders bought $2.3M \u2014 0.04% of the company",
@@ -34,23 +17,6 @@
    ],
    "totalValue": 2316501.0,
    "ticker": "CLF",
-   "side": "buy"
-  },
-  {
-   "key": "MTDR:buy",
-   "headline": "MTDR: 3 insiders bought $358,700 \u2014 0.01% of the company",
-   "reasons": [
-    "3 insiders bought within days",
-    "3 insiders buying",
-    "grew their own stake 27%"
-   ],
-   "insiders": [
-    "Erman Bryan A",
-    "Foran Joseph Wm",
-    "Ward Susan M"
-   ],
-   "totalValue": 358700.4,
-   "ticker": "MTDR",
    "side": "buy"
   },
   {
@@ -86,49 +52,74 @@
   },
   {
    "key": "CWGL:buy",
-   "headline": "CWGL: 2 insiders bought $487,662 \u2014 0.63% of the company",
+   "headline": "CWGL: 2 insiders bought $395,662 \u2014 0.51% of the company",
    "reasons": [
     "2 insiders bought within days",
-    "0.32% of the whole company",
+    "0.26% of the whole company",
     "now owns 6.9% of the company"
    ],
    "insiders": [
     "Cumming John D.",
     "STEINBERG JOSEPH S"
    ],
-   "totalValue": 487662.08,
+   "totalValue": 395662.08,
    "ticker": "CWGL",
    "side": "buy"
   },
   {
-   "key": "AVTR:buy",
-   "headline": "AVTR: 2 insiders bought $3.0M \u2014 0.03% of the company",
+   "key": "MTDR:buy",
+   "headline": "MTDR: 2 insiders bought $334,980 \u2014 0.01% of the company",
    "reasons": [
     "2 insiders bought within days",
-    "grew their own stake 42%"
+    "grew their own stake 27%"
    ],
    "insiders": [
-    "LUCIER GREGORY T",
-    "MEHRA SANJEEV K"
+    "Foran Joseph Wm",
+    "Ward Susan M"
    ],
-   "totalValue": 2964093.63,
-   "ticker": "AVTR",
+   "totalValue": 334980.0,
+   "ticker": "MTDR",
    "side": "buy"
   },
   {
-   "key": "NTHI:buy",
-   "headline": "NTHI: 2 insiders bought $159,380 \u2014 0.17% of the company",
+   "key": "TRBG:buy",
+   "headline": "TRBG: 2 insiders bought $118,785 \u2014 0.16% of the company",
    "reasons": [
     "2 insiders bought within days",
-    "0.15% of the whole company",
-    "now owns 12.2% of the company"
+    "now owns 29.7% of the company"
    ],
    "insiders": [
-    "CHEN THOMAS C",
-    "Heshmatpour Amir F"
+    "Ari Izhak Natan Even",
+    "Friedman Dov"
    ],
-   "totalValue": 159380.0,
-   "ticker": "NTHI",
+   "totalValue": 118785.1972,
+   "ticker": "TRBG",
+   "side": "buy"
+  },
+  {
+   "key": "UTI:buy",
+   "headline": "UTI: Coliseum Capital Management, LLC (director) bought $32.5M \u2014 2.80% of the whole company (institution)",
+   "reasons": [
+    "2.80% of the whole company (institution)"
+   ],
+   "insiders": [
+    "Coliseum Capital Management, LLC"
+   ],
+   "totalValue": 32518081.7008,
+   "ticker": "UTI",
+   "side": "buy"
+  },
+  {
+   "key": "MELI:buy",
+   "headline": "MELI: Sanders Richard A (director) bought $5.0M \u2014 grew their own stake 689%",
+   "reasons": [
+    "grew their own stake 689%"
+   ],
+   "insiders": [
+    "Sanders Richard A"
+   ],
+   "totalValue": 5027851.48,
+   "ticker": "MELI",
    "side": "buy"
   }
  ]
