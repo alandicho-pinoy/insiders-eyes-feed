@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-14T15:15:24.885912+00:00",
+ "generatedAt": "2026-12-14T22:16:31.679475+00:00",
  "count": 8,
  "alerts": [
   {
    "key": "UEC:buy",
-   "headline": "UEC: 3 insiders bought $252,255 \u2014 0.01% of the company",
+   "headline": "UEC: 3 insiders bought $504,510 \u2014 0.02% of the company",
    "reasons": [
     "3 insiders bought within days",
     "3 insiders buying"
@@ -14,105 +14,108 @@
     "MELBYE SCOTT",
     "Man Josephine"
    ],
-   "totalValue": 252255.0,
+   "totalValue": 504510.0,
    "ticker": "UEC",
    "side": "buy"
   },
   {
-   "key": "CWGL:buy",
-   "headline": "CWGL: 2 insiders bought $395,662 \u2014 0.51% of the company",
+   "key": "LENZ:buy",
+   "headline": "LENZ: Leonard Braden Michael (10% owner) bought $2.9M \u2014 3.42% of the company",
+   "reasons": [
+    "$3M accumulated since Nov 25",
+    "2.96% of the whole company",
+    "grew their own stake 29%",
+    "now owns 13.7% of the company"
+   ],
+   "insiders": [
+    "Leonard Braden Michael"
+   ],
+   "totalValue": 2912749.4248,
+   "ticker": "LENZ",
+   "side": "buy"
+  },
+  {
+   "key": "USCB:buy",
+   "headline": "USCB: 2 insiders bought $127,010 \u2014 0.04% of the company",
    "reasons": [
     "2 insiders bought within days",
-    "0.26% of the whole company",
-    "now owns 6.9% of the company"
+    "grew their own stake 67%"
    ],
    "insiders": [
-    "Cumming John D.",
-    "STEINBERG JOSEPH S"
+    "Feinglass Howard",
+    "RODRIGUEZ RAMON A"
    ],
-   "totalValue": 395662.08,
-   "ticker": "CWGL",
+   "totalValue": 127010.0,
+   "ticker": "USCB",
    "side": "buy"
   },
   {
-   "key": "BORR:buy",
-   "headline": "BORR: Vaaler Magnus (Chief Financial Officer) bought $913,000 \u2014 grew their own stake 223%",
+   "key": "MTDR:buy",
+   "headline": "MTDR: 2 insiders bought $681,060 \u2014 0.01% of the company",
    "reasons": [
-    "grew their own stake 223%"
+    "2 insiders bought within days",
+    "grew their own stake 55%"
    ],
    "insiders": [
-    "Vaaler Magnus"
+    "Elsener William Thomas",
+    "Foran Joseph Wm"
    ],
-   "totalValue": 913000.0,
-   "ticker": "BORR",
+   "totalValue": 681060.0,
+   "ticker": "MTDR",
    "side": "buy"
   },
   {
-   "key": "SKYD:buy",
-   "headline": "SKYD: Cardinale Gerald J. (director) bought $11.0M \u2014 grew their own stake 113%",
+   "key": "NKLR:buy",
+   "headline": "NKLR: Petruzzi Alessandro (Chief Executive Officer) bought $1.5M \u2014 1.12% of the whole company",
    "reasons": [
-    "grew their own stake 113%"
+    "1.12% of the whole company",
+    "now owns 43.6% of the company",
+    "$1.5M from the Chief Executive Officer"
    ],
    "insiders": [
-    "Cardinale Gerald J."
+    "Petruzzi Alessandro"
    ],
-   "totalValue": 11000055.9747,
-   "ticker": "SKYD",
+   "totalValue": 1481166.7456,
+   "ticker": "NKLR",
    "side": "buy"
   },
   {
-   "key": "BBDC:buy",
-   "headline": "BBDC: Mulhern Mark F (director) bought $248,107 \u2014 grew their own stake 213%",
+   "key": "SSII:buy",
+   "headline": "SSII: Adams Timothy P. (director) bought $71,815 \u2014 grew their own stake 168%",
    "reasons": [
-    "grew their own stake 213%"
+    "grew their own stake 168%"
    ],
    "insiders": [
-    "Mulhern Mark F"
+    "Adams Timothy P."
    ],
-   "totalValue": 248107.1,
-   "ticker": "BBDC",
+   "totalValue": 71815.2,
+   "ticker": "SSII",
    "side": "buy"
   },
   {
-   "key": "QSI:buy",
-   "headline": "QSI: Kummeth Charles R. (director) bought $981,546 \u2014 0.40% of the whole company",
+   "key": "METC:buy",
+   "headline": "METC: Jenkins Evan H (Director, CAO, and Secretary) bought $99,946 \u2014 grew their own stake 125%",
    "reasons": [
-    "0.40% of the whole company",
-    "grew their own stake 117%"
+    "grew their own stake 125%"
    ],
    "insiders": [
-    "Kummeth Charles R."
+    "Jenkins Evan H"
    ],
-   "totalValue": 981545.896,
-   "ticker": "QSI",
+   "totalValue": 99945.70718,
+   "ticker": "METC",
    "side": "buy"
   },
   {
-   "key": "VYLR:buy",
-   "headline": "VYLR: Kalathur Rajesh (director) bought $502,343 \u2014 grew their own stake 277%",
+   "key": "SUPA:buy",
+   "headline": "SUPA: Metaplanet Holdings, Inc. (10% owner) bought $2.5M \u2014 1.52% of the whole company (institution)",
    "reasons": [
-    "grew their own stake 277%"
+    "1.52% of the whole company (institution)"
    ],
    "insiders": [
-    "Kalathur Rajesh"
+    "Metaplanet Holdings, Inc."
    ],
-   "totalValue": 502342.7784,
-   "ticker": "VYLR",
-   "side": "buy"
-  },
-  {
-   "key": "ECX:buy",
-   "headline": "ECX: Shen Ziyu (Chief Executive Officer) bought $2.4M \u2014 0.68% of the whole company",
-   "reasons": [
-    "0.68% of the whole company",
-    "new position from senior management",
-    "$2.4M from the Chief Executive Officer"
-   ],
-   "insiders": [
-    "Shen Ziyu"
-   ],
-   "totalValue": 2414993.24,
-   "ticker": "ECX",
+   "totalValue": 2500000.0,
+   "ticker": "SUPA",
    "side": "buy"
   }
  ]
