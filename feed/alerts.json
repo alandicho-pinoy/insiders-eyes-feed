@@ -1,24 +1,7 @@
 {
- "generatedAt": "2026-12-14T02:45:09.831837+00:00",
+ "generatedAt": "2026-12-14T15:15:24.885912+00:00",
  "count": 8,
  "alerts": [
-  {
-   "key": "CLF:buy",
-   "headline": "CLF: 3 insiders bought $2.3M \u2014 0.04% of the company",
-   "reasons": [
-    "3 insiders bought within days",
-    "3 insiders buying",
-    "$1.1M from the Chairman and CEO"
-   ],
-   "insiders": [
-    "GONCALVES LOURENCO",
-    "Goncalves Celso L Jr",
-    "Koci Keith"
-   ],
-   "totalValue": 2316501.0,
-   "ticker": "CLF",
-   "side": "buy"
-  },
   {
    "key": "UEC:buy",
    "headline": "UEC: 3 insiders bought $252,255 \u2014 0.01% of the company",
@@ -33,21 +16,6 @@
    ],
    "totalValue": 252255.0,
    "ticker": "UEC",
-   "side": "buy"
-  },
-  {
-   "key": "BKV:buy",
-   "headline": "BKV: 2 insiders bought $1.1M \u2014 0.09% of the company",
-   "reasons": [
-    "2 insiders bought within days",
-    "grew their own stake 388%"
-   ],
-   "insiders": [
-    "Kalnin Christopher P",
-    "MILLER CHARLES C III"
-   ],
-   "totalValue": 1083323.36,
-   "ticker": "BKV",
    "side": "buy"
   },
   {
@@ -67,59 +35,84 @@
    "side": "buy"
   },
   {
-   "key": "MTDR:buy",
-   "headline": "MTDR: 2 insiders bought $334,980 \u2014 0.01% of the company",
+   "key": "BORR:buy",
+   "headline": "BORR: Vaaler Magnus (Chief Financial Officer) bought $913,000 \u2014 grew their own stake 223%",
    "reasons": [
-    "2 insiders bought within days",
-    "grew their own stake 27%"
+    "grew their own stake 223%"
    ],
    "insiders": [
-    "Foran Joseph Wm",
-    "Ward Susan M"
+    "Vaaler Magnus"
    ],
-   "totalValue": 334980.0,
-   "ticker": "MTDR",
+   "totalValue": 913000.0,
+   "ticker": "BORR",
    "side": "buy"
   },
   {
-   "key": "TRBG:buy",
-   "headline": "TRBG: 2 insiders bought $118,785 \u2014 0.16% of the company",
+   "key": "SKYD:buy",
+   "headline": "SKYD: Cardinale Gerald J. (director) bought $11.0M \u2014 grew their own stake 113%",
    "reasons": [
-    "2 insiders bought within days",
-    "now owns 29.7% of the company"
+    "grew their own stake 113%"
    ],
    "insiders": [
-    "Ari Izhak Natan Even",
-    "Friedman Dov"
+    "Cardinale Gerald J."
    ],
-   "totalValue": 118785.1972,
-   "ticker": "TRBG",
+   "totalValue": 11000055.9747,
+   "ticker": "SKYD",
    "side": "buy"
   },
   {
-   "key": "UTI:buy",
-   "headline": "UTI: Coliseum Capital Management, LLC (director) bought $32.5M \u2014 2.80% of the whole company (institution)",
+   "key": "BBDC:buy",
+   "headline": "BBDC: Mulhern Mark F (director) bought $248,107 \u2014 grew their own stake 213%",
    "reasons": [
-    "2.80% of the whole company (institution)"
+    "grew their own stake 213%"
    ],
    "insiders": [
-    "Coliseum Capital Management, LLC"
+    "Mulhern Mark F"
    ],
-   "totalValue": 32518081.7008,
-   "ticker": "UTI",
+   "totalValue": 248107.1,
+   "ticker": "BBDC",
    "side": "buy"
   },
   {
-   "key": "MELI:buy",
-   "headline": "MELI: Sanders Richard A (director) bought $5.0M \u2014 grew their own stake 689%",
+   "key": "QSI:buy",
+   "headline": "QSI: Kummeth Charles R. (director) bought $981,546 \u2014 0.40% of the whole company",
    "reasons": [
-    "grew their own stake 689%"
+    "0.40% of the whole company",
+    "grew their own stake 117%"
    ],
    "insiders": [
-    "Sanders Richard A"
+    "Kummeth Charles R."
    ],
-   "totalValue": 5027851.48,
-   "ticker": "MELI",
+   "totalValue": 981545.896,
+   "ticker": "QSI",
+   "side": "buy"
+  },
+  {
+   "key": "VYLR:buy",
+   "headline": "VYLR: Kalathur Rajesh (director) bought $502,343 \u2014 grew their own stake 277%",
+   "reasons": [
+    "grew their own stake 277%"
+   ],
+   "insiders": [
+    "Kalathur Rajesh"
+   ],
+   "totalValue": 502342.7784,
+   "ticker": "VYLR",
+   "side": "buy"
+  },
+  {
+   "key": "ECX:buy",
+   "headline": "ECX: Shen Ziyu (Chief Executive Officer) bought $2.4M \u2014 0.68% of the whole company",
+   "reasons": [
+    "0.68% of the whole company",
+    "new position from senior management",
+    "$2.4M from the Chief Executive Officer"
+   ],
+   "insiders": [
+    "Shen Ziyu"
+   ],
+   "totalValue": 2414993.24,
+   "ticker": "ECX",
    "side": "buy"
   }
  ]
