@@ -1,7 +1,109 @@
 {
- "generatedAt": "2026-12-15T15:15:13.868423+00:00",
+ "generatedAt": "2026-12-15T22:18:01.518242+00:00",
  "count": 8,
  "alerts": [
+  {
+   "key": "MTDR:buy",
+   "headline": "MTDR: 5 insiders bought $776,680 \u2014 0.01% of the company",
+   "reasons": [
+    "5 insiders bought within days",
+    "5 insiders buying"
+   ],
+   "insiders": [
+    "Appel Shelley F",
+    "Colodney Benjamin T",
+    "Elsener William Thomas",
+    "Foran Joseph Wm",
+    "Stetson Glenn W"
+   ],
+   "totalValue": 776679.6,
+   "ticker": "MTDR",
+   "side": "buy"
+  },
+  {
+   "key": "EMYB:buy",
+   "headline": "EMYB: 5 insiders bought $59,564 \u2014 0.04% of the company",
+   "reasons": [
+    "5 insiders bought within days",
+    "5 insiders buying",
+    "now owns 5.2% of the company"
+   ],
+   "insiders": [
+    "Lesavoy Bernard M",
+    "Lobach David M Jr",
+    "Skumin Jeffrey C.",
+    "Stefanov Brandi",
+    "Yurconic John T"
+   ],
+   "totalValue": 59564.4,
+   "ticker": "EMYB",
+   "side": "buy"
+  },
+  {
+   "key": "CAPL:buy",
+   "headline": "CAPL: 4 insiders bought $387,716 \u2014 0.06% of the company",
+   "reasons": [
+    "4 insiders bought within days",
+    "4 insiders buying"
+   ],
+   "insiders": [
+    "Kelso Thomas E",
+    "Kim Mickey",
+    "Topper Joseph V. Jr.",
+    "Valosky Kenneth G"
+   ],
+   "totalValue": 387716.07,
+   "ticker": "CAPL",
+   "side": "buy"
+  },
+  {
+   "key": "PROK:buy",
+   "headline": "PROK: Legorreta Pablo G. (director) bought $28.7M \u2014 8.67% of the whole company",
+   "reasons": [
+    "8.67% of the whole company",
+    "grew their own stake 108%",
+    "now owns 15.7% of the company"
+   ],
+   "insiders": [
+    "Legorreta Pablo G."
+   ],
+   "totalValue": 28749997.9,
+   "ticker": "PROK",
+   "side": "buy"
+  },
+  {
+   "key": "LFMD:buy",
+   "headline": "LFMD: 3 insiders bought $150,070 \u2014 0.23% of the company",
+   "reasons": [
+    "3 insiders bought within days",
+    "3 insiders buying",
+    "0.16% of the whole company"
+   ],
+   "insiders": [
+    "DiTrolio Joseph",
+    "FEBBO WILLIAM J",
+    "MACRAE CALUM ARCHIBALD"
+   ],
+   "totalValue": 150070.1324,
+   "ticker": "LFMD",
+   "side": "buy"
+  },
+  {
+   "key": "COFS:buy",
+   "headline": "COFS: 3 insiders bought $197,669 \u2014 0.04% of the company",
+   "reasons": [
+    "3 insiders bought within days",
+    "3 insiders buying"
+   ],
+   "insiders": [
+    "Burke Michael J. Jr.",
+    "Burrough Eric E",
+    "McConnell Gregory A"
+   ],
+   "totalValue": 197668.7,
+   "ticker": "COFS",
+   "side": "buy"
+  },
   {
    "key": "LENZ:buy",
    "headline": "LENZ: Leonard Braden Michael (10% owner) bought $2.9M \u2014 3.42% of the company",
@@ -32,87 +134,6 @@
    ],
    "totalValue": 2287368.2123,
    "ticker": "LOGC",
-   "side": "buy"
-  },
-  {
-   "key": "MTDR:buy",
-   "headline": "MTDR: 2 insiders bought $681,060 \u2014 0.01% of the company",
-   "reasons": [
-    "2 insiders bought within days",
-    "grew their own stake 55%"
-   ],
-   "insiders": [
-    "Elsener William Thomas",
-    "Foran Joseph Wm"
-   ],
-   "totalValue": 681060.0,
-   "ticker": "MTDR",
-   "side": "buy"
-  },
-  {
-   "key": "BBDC:buy",
-   "headline": "BBDC: Mulhern Mark F (director) bought $248,107 \u2014 grew their own stake 213%",
-   "reasons": [
-    "grew their own stake 213%"
-   ],
-   "insiders": [
-    "Mulhern Mark F"
-   ],
-   "totalValue": 248107.1,
-   "ticker": "BBDC",
-   "side": "buy"
-  },
-  {
-   "key": "QSI:buy",
-   "headline": "QSI: Kummeth Charles R. (director) bought $981,546 \u2014 0.40% of the whole company",
-   "reasons": [
-    "0.40% of the whole company",
-    "grew their own stake 117%"
-   ],
-   "insiders": [
-    "Kummeth Charles R."
-   ],
-   "totalValue": 981545.896,
-   "ticker": "QSI",
-   "side": "buy"
-  },
-  {
-   "key": "GF:buy",
-   "headline": "GF: Saba Capital Management, L.P. (10% owner) bought $3.8M \u2014 2.33% of the whole company (institution)",
-   "reasons": [
-    "2.33% of the whole company (institution)"
-   ],
-   "insiders": [
-    "Saba Capital Management, L.P."
-   ],
-   "totalValue": 3775986.72,
-   "ticker": "GF",
-   "side": "buy"
-  },
-  {
-   "key": "CELC:buy",
-   "headline": "CELC: Gryska David W (director) bought $85,000 \u2014 grew their own stake 142%",
-   "reasons": [
-    "grew their own stake 142%"
-   ],
-   "insiders": [
-    "GRYSKA DAVID W"
-   ],
-   "totalValue": 84999.96854486,
-   "ticker": "CELC",
-   "side": "buy"
-  },
-  {
-   "key": "GEVO:buy",
-   "headline": "GEVO: Werpy Todd Allen (director) bought $112,470 \u2014 grew their own stake 120%",
-   "reasons": [
-    "grew their own stake 120%"
-   ],
-   "insiders": [
-    "Werpy Todd Allen"
-   ],
-   "totalValue": 112470.0,
-   "ticker": "GEVO",
    "side": "buy"
   }
  ]
