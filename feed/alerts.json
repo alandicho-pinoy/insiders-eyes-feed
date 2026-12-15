@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-14T22:16:31.679475+00:00",
+ "generatedAt": "2026-12-15T02:47:32.388554+00:00",
  "count": 8,
  "alerts": [
   {
    "key": "UEC:buy",
-   "headline": "UEC: 3 insiders bought $504,510 \u2014 0.02% of the company",
+   "headline": "UEC: 3 insiders bought $252,255 \u2014 0.01% of the company",
    "reasons": [
     "3 insiders bought within days",
     "3 insiders buying"
@@ -14,7 +14,7 @@
     "MELBYE SCOTT",
     "Man Josephine"
    ],
-   "totalValue": 504510.0,
+   "totalValue": 252255.0,
    "ticker": "UEC",
    "side": "buy"
   },
@@ -35,18 +35,35 @@
    "side": "buy"
   },
   {
-   "key": "USCB:buy",
-   "headline": "USCB: 2 insiders bought $127,010 \u2014 0.04% of the company",
+   "key": "CWGL:buy",
+   "headline": "CWGL: 2 insiders bought $395,662 \u2014 0.51% of the company",
    "reasons": [
     "2 insiders bought within days",
-    "grew their own stake 67%"
+    "0.26% of the whole company",
+    "now owns 6.9% of the company"
    ],
    "insiders": [
-    "Feinglass Howard",
-    "RODRIGUEZ RAMON A"
+    "Cumming John D.",
+    "STEINBERG JOSEPH S"
    ],
-   "totalValue": 127010.0,
-   "ticker": "USCB",
+   "totalValue": 395662.08,
+   "ticker": "CWGL",
+   "side": "buy"
+  },
+  {
+   "key": "LOGC:buy",
+   "headline": "LOGC: 2 insiders bought $2.3M \u2014 0.35% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "0.31% of the whole company",
+    "new position from senior management"
+   ],
+   "insiders": [
+    "LEVY PAUL S",
+    "Ward Mark Joseph"
+   ],
+   "totalValue": 2287368.2123,
+   "ticker": "LOGC",
    "side": "buy"
   },
   {
@@ -65,57 +82,44 @@
    "side": "buy"
   },
   {
-   "key": "NKLR:buy",
-   "headline": "NKLR: Petruzzi Alessandro (Chief Executive Officer) bought $1.5M \u2014 1.12% of the whole company",
+   "key": "USCB:buy",
+   "headline": "USCB: 2 insiders bought $72,440 \u2014 0.02% of the company",
    "reasons": [
-    "1.12% of the whole company",
-    "now owns 43.6% of the company",
-    "$1.5M from the Chief Executive Officer"
+    "2 insiders bought within days",
+    "grew their own stake 25%"
    ],
    "insiders": [
-    "Petruzzi Alessandro"
+    "Feinglass Howard",
+    "RODRIGUEZ RAMON A"
    ],
-   "totalValue": 1481166.7456,
-   "ticker": "NKLR",
+   "totalValue": 72440.0,
+   "ticker": "USCB",
    "side": "buy"
   },
   {
-   "key": "SSII:buy",
-   "headline": "SSII: Adams Timothy P. (director) bought $71,815 \u2014 grew their own stake 168%",
+   "key": "SKYD:buy",
+   "headline": "SKYD: Cardinale Gerald J. (director) bought $15.2M \u2014 grew their own stake 152%",
    "reasons": [
-    "grew their own stake 168%"
+    "grew their own stake 152%"
    ],
    "insiders": [
-    "Adams Timothy P."
+    "Cardinale Gerald J."
    ],
-   "totalValue": 71815.2,
-   "ticker": "SSII",
+   "totalValue": 15161648.4382,
+   "ticker": "SKYD",
    "side": "buy"
   },
   {
-   "key": "METC:buy",
-   "headline": "METC: Jenkins Evan H (Director, CAO, and Secretary) bought $99,946 \u2014 grew their own stake 125%",
+   "key": "BORR:buy",
+   "headline": "BORR: Vaaler Magnus (Chief Financial Officer) bought $913,000 \u2014 grew their own stake 223%",
    "reasons": [
-    "grew their own stake 125%"
+    "grew their own stake 223%"
    ],
    "insiders": [
-    "Jenkins Evan H"
+    "Vaaler Magnus"
    ],
-   "totalValue": 99945.70718,
-   "ticker": "METC",
-   "side": "buy"
-  },
-  {
-   "key": "SUPA:buy",
-   "headline": "SUPA: Metaplanet Holdings, Inc. (10% owner) bought $2.5M \u2014 1.52% of the whole company (institution)",
-   "reasons": [
-    "1.52% of the whole company (institution)"
-   ],
-   "insiders": [
-    "Metaplanet Holdings, Inc."
-   ],
-   "totalValue": 2500000.0,
-   "ticker": "SUPA",
+   "totalValue": 913000.0,
+   "ticker": "BORR",
    "side": "buy"
   }
  ]
