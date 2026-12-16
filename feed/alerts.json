@@ -1,32 +1,52 @@
 {
- "generatedAt": "2026-12-16T02:46:02.350896+00:00",
+ "generatedAt": "2026-12-16T15:16:21.094829+00:00",
  "count": 8,
  "alerts": [
   {
    "key": "MTDR:buy",
-   "headline": "MTDR: 5 insiders bought $776,680 \u2014 0.01% of the company",
+   "headline": "MTDR: 6 insiders bought $985,400 \u2014 0.02% of the company",
    "reasons": [
-    "5 insiders bought within days",
-    "5 insiders buying"
+    "6 insiders bought within days",
+    "6 insiders buying"
    ],
    "insiders": [
     "Appel Shelley F",
     "Colodney Benjamin T",
+    "Ehrman Monika U",
     "Elsener William Thomas",
     "Foran Joseph Wm",
     "Stetson Glenn W"
    ],
-   "totalValue": 776679.6,
+   "totalValue": 985399.85,
    "ticker": "MTDR",
    "side": "buy"
   },
   {
+   "key": "EMYB:buy",
+   "headline": "EMYB: 5 insiders bought $113,051 \u2014 0.08% of the company",
+   "reasons": [
+    "5 insiders bought within days",
+    "5 insiders buying",
+    "now owns 5.2% of the company"
+   ],
+   "insiders": [
+    "Lesavoy Bernard M",
+    "Lobach David M Jr",
+    "Skumin Jeffrey C.",
+    "Stefanov Brandi",
+    "Yurconic John T"
+   ],
+   "totalValue": 113050.8,
+   "ticker": "EMYB",
+   "side": "buy"
+  },
+  {
    "key": "LFMD:buy",
-   "headline": "LFMD: 4 insiders bought $287,540 \u2014 0.44% of the company",
+   "headline": "LFMD: 4 insiders bought $273,670 \u2014 0.42% of the company",
    "reasons": [
     "4 insiders bought within days",
-    "4 insiders buying",
-    "0.31% of the whole company"
+    "0.11% of the whole company",
+    "4 insiders buying"
    ],
    "insiders": [
     "DiTrolio Joseph",
@@ -34,26 +54,24 @@
     "MACRAE CALUM ARCHIBALD",
     "Simon Roberto"
    ],
-   "totalValue": 287540.2648,
+   "totalValue": 273670.1324,
    "ticker": "LFMD",
    "side": "buy"
   },
   {
-   "key": "EMYB:buy",
-   "headline": "EMYB: 4 insiders bought $54,499 \u2014 0.04% of the company",
+   "key": "CAPL:buy",
+   "headline": "CAPL: 3 insiders bought $197,643 \u2014 0.03% of the company",
    "reasons": [
-    "4 insiders bought within days",
-    "4 insiders buying",
-    "now owns 5.2% of the company"
+    "3 insiders bought within days",
+    "3 insiders buying"
    ],
    "insiders": [
-    "Lesavoy Bernard M",
-    "Lobach David M Jr",
-    "Stefanov Brandi",
-    "Yurconic John T"
+    "Kelso Thomas E",
+    "Kim Mickey",
+    "Valosky Kenneth G"
    ],
-   "totalValue": 54499.4,
-   "ticker": "EMYB",
+   "totalValue": 197643.11,
+   "ticker": "CAPL",
    "side": "buy"
   },
   {
@@ -70,6 +88,23 @@
    ],
    "totalValue": 197668.7,
    "ticker": "COFS",
+   "side": "buy"
+  },
+  {
+   "key": "LOVE:buy",
+   "headline": "LOVE: 3 insiders bought $61,503 \u2014 0.07% of the company",
+   "reasons": [
+    "3 insiders bought within days",
+    "3 insiders buying",
+    "new position from senior management"
+   ],
+   "insiders": [
+    "Farag Andrew",
+    "Fox Mary",
+    "Nelson Shawn David"
+   ],
+   "totalValue": 61502.86,
+   "ticker": "LOVE",
    "side": "buy"
   },
   {
@@ -100,38 +135,6 @@
    ],
    "totalValue": 9999999.68,
    "ticker": "PROK",
-   "side": "buy"
-  },
-  {
-   "key": "LOGC:buy",
-   "headline": "LOGC: 2 insiders bought $6.9M \u2014 1.04% of the company",
-   "reasons": [
-    "2 insiders bought within days",
-    "0.92% of the whole company",
-    "grew their own stake 115%",
-    "0.12% of the whole company"
-   ],
-   "insiders": [
-    "LEVY PAUL S",
-    "Ward Mark Joseph"
-   ],
-   "totalValue": 6862104.6369,
-   "ticker": "LOGC",
-   "side": "buy"
-  },
-  {
-   "key": "DAKT:buy",
-   "headline": "DAKT: 2 insiders bought $71,570 \u2014 0.01% of the company",
-   "reasons": [
-    "2 insiders bought within days",
-    "grew their own stake 65%"
-   ],
-   "insiders": [
-    "Jayaraman Ramesh",
-    "Sriram Vandana"
-   ],
-   "totalValue": 71570.0,
-   "ticker": "DAKT",
    "side": "buy"
   }
  ]
