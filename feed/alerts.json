@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T22:18:01.518242+00:00",
+ "generatedAt": "2026-12-16T02:46:02.350896+00:00",
  "count": 8,
  "alerts": [
   {
@@ -21,71 +21,39 @@
    "side": "buy"
   },
   {
-   "key": "EMYB:buy",
-   "headline": "EMYB: 5 insiders bought $59,564 \u2014 0.04% of the company",
+   "key": "LFMD:buy",
+   "headline": "LFMD: 4 insiders bought $287,540 \u2014 0.44% of the company",
    "reasons": [
-    "5 insiders bought within days",
-    "5 insiders buying",
+    "4 insiders bought within days",
+    "4 insiders buying",
+    "0.31% of the whole company"
+   ],
+   "insiders": [
+    "DiTrolio Joseph",
+    "FEBBO WILLIAM J",
+    "MACRAE CALUM ARCHIBALD",
+    "Simon Roberto"
+   ],
+   "totalValue": 287540.2648,
+   "ticker": "LFMD",
+   "side": "buy"
+  },
+  {
+   "key": "EMYB:buy",
+   "headline": "EMYB: 4 insiders bought $54,499 \u2014 0.04% of the company",
+   "reasons": [
+    "4 insiders bought within days",
+    "4 insiders buying",
     "now owns 5.2% of the company"
    ],
    "insiders": [
     "Lesavoy Bernard M",
     "Lobach David M Jr",
-    "Skumin Jeffrey C.",
     "Stefanov Brandi",
     "Yurconic John T"
    ],
-   "totalValue": 59564.4,
+   "totalValue": 54499.4,
    "ticker": "EMYB",
-   "side": "buy"
-  },
-  {
-   "key": "CAPL:buy",
-   "headline": "CAPL: 4 insiders bought $387,716 \u2014 0.06% of the company",
-   "reasons": [
-    "4 insiders bought within days",
-    "4 insiders buying"
-   ],
-   "insiders": [
-    "Kelso Thomas E",
-    "Kim Mickey",
-    "Topper Joseph V. Jr.",
-    "Valosky Kenneth G"
-   ],
-   "totalValue": 387716.07,
-   "ticker": "CAPL",
-   "side": "buy"
-  },
-  {
-   "key": "PROK:buy",
-   "headline": "PROK: Legorreta Pablo G. (director) bought $28.7M \u2014 8.67% of the whole company",
-   "reasons": [
-    "8.67% of the whole company",
-    "grew their own stake 108%",
-    "now owns 15.7% of the company"
-   ],
-   "insiders": [
-    "Legorreta Pablo G."
-   ],
-   "totalValue": 28749997.9,
-   "ticker": "PROK",
-   "side": "buy"
-  },
-  {
-   "key": "LFMD:buy",
-   "headline": "LFMD: 3 insiders bought $150,070 \u2014 0.23% of the company",
-   "reasons": [
-    "3 insiders bought within days",
-    "3 insiders buying",
-    "0.16% of the whole company"
-   ],
-   "insiders": [
-    "DiTrolio Joseph",
-    "FEBBO WILLIAM J",
-    "MACRAE CALUM ARCHIBALD"
-   ],
-   "totalValue": 150070.1324,
-   "ticker": "LFMD",
    "side": "buy"
   },
   {
@@ -121,19 +89,49 @@
    "side": "buy"
   },
   {
+   "key": "PROK:buy",
+   "headline": "PROK: Control Empresarial de Capitales S.A. de C.V. (10% owner) bought $10.0M \u2014 3.02% of the whole company",
+   "reasons": [
+    "3.02% of the whole company",
+    "now owns 27.6% of the company"
+   ],
+   "insiders": [
+    "Control Empresarial de Capitales S.A. de C.V."
+   ],
+   "totalValue": 9999999.68,
+   "ticker": "PROK",
+   "side": "buy"
+  },
+  {
    "key": "LOGC:buy",
-   "headline": "LOGC: 2 insiders bought $2.3M \u2014 0.35% of the company",
+   "headline": "LOGC: 2 insiders bought $6.9M \u2014 1.04% of the company",
    "reasons": [
     "2 insiders bought within days",
-    "0.31% of the whole company",
-    "new position from senior management"
+    "0.92% of the whole company",
+    "grew their own stake 115%",
+    "0.12% of the whole company"
    ],
    "insiders": [
     "LEVY PAUL S",
     "Ward Mark Joseph"
    ],
-   "totalValue": 2287368.2123,
+   "totalValue": 6862104.6369,
    "ticker": "LOGC",
+   "side": "buy"
+  },
+  {
+   "key": "DAKT:buy",
+   "headline": "DAKT: 2 insiders bought $71,570 \u2014 0.01% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "grew their own stake 65%"
+   ],
+   "insiders": [
+    "Jayaraman Ramesh",
+    "Sriram Vandana"
+   ],
+   "totalValue": 71570.0,
+   "ticker": "DAKT",
    "side": "buy"
   }
  ]
