@@ -1,33 +1,29 @@
 {
- "generatedAt": "2026-12-17T02:48:27.747657+00:00",
+ "generatedAt": "2026-12-17T15:15:35.670571+00:00",
  "count": 8,
  "alerts": [
   {
-   "key": "LFMD:buy",
-   "headline": "LFMD: 8 insiders bought $334,574 \u2014 0.52% of the company",
+   "key": "MTDR:buy",
+   "headline": "MTDR: 6 insiders bought $552,480 \u2014 0.01% of the company",
    "reasons": [
-    "8 insiders bought within days",
-    "0.18% of the whole company",
-    "8 insiders buying",
-    "now owns 5.3% of the company"
+    "6 insiders bought within days",
+    "6 insiders buying"
    ],
    "insiders": [
-    "DiTrolio Joseph",
-    "FEBBO WILLIAM J",
-    "Kavthekar Atul",
-    "LAROVERE JOAN",
-    "MACRAE CALUM ARCHIBALD",
-    "Schreiber Justin",
-    "Simon Roberto",
-    "Strawn John R Jr"
+    "Appel Shelley F",
+    "Colodney Benjamin T",
+    "Ehrman Monika U",
+    "Elsener William Thomas",
+    "Foran Joseph Wm",
+    "Stetson Glenn W"
    ],
-   "totalValue": 334573.9993,
-   "ticker": "LFMD",
+   "totalValue": 552480.1,
+   "ticker": "MTDR",
    "side": "buy"
   },
   {
    "key": "CAPL:buy",
-   "headline": "CAPL: 5 insiders bought $698,287 \u2014 0.11% of the company",
+   "headline": "CAPL: 5 insiders bought $693,294 \u2014 0.11% of the company",
    "reasons": [
     "5 insiders bought within days",
     "5 insiders buying"
@@ -39,31 +35,13 @@
     "Topper Joseph V. Jr.",
     "Valosky Kenneth G"
    ],
-   "totalValue": 698287.11,
+   "totalValue": 693294.15,
    "ticker": "CAPL",
    "side": "buy"
   },
   {
-   "key": "MTDR:buy",
-   "headline": "MTDR: 5 insiders bought $1.0M \u2014 0.02% of the company",
-   "reasons": [
-    "5 insiders bought within days",
-    "5 insiders buying"
-   ],
-   "insiders": [
-    "Appel Shelley F",
-    "Colodney Benjamin T",
-    "Ehrman Monika U",
-    "Foran Joseph Wm",
-    "Stetson Glenn W"
-   ],
-   "totalValue": 1041599.45,
-   "ticker": "MTDR",
-   "side": "buy"
-  },
-  {
    "key": "EMYB:buy",
-   "headline": "EMYB: 5 insiders bought $60,577 \u2014 0.04% of the company",
+   "headline": "EMYB: 5 insiders bought $59,564 \u2014 0.04% of the company",
    "reasons": [
     "5 insiders bought within days",
     "5 insiders buying",
@@ -76,74 +54,87 @@
     "Stefanov Brandi",
     "Yurconic John T"
    ],
-   "totalValue": 60577.4,
+   "totalValue": 59564.4,
    "ticker": "EMYB",
    "side": "buy"
   },
   {
-   "key": "PROK:buy",
-   "headline": "PROK: 2 insiders bought $38.7M \u2014 11.69% of the company",
+   "key": "LFMD:buy",
+   "headline": "LFMD: 4 insiders bought $147,504 \u2014 0.23% of the company",
    "reasons": [
-    "2 insiders bought within days",
-    "8.67% of the whole company",
-    "grew their own stake 108%",
-    "now owns 15.7% of the company"
+    "4 insiders bought within days",
+    "0.18% of the whole company",
+    "4 insiders buying",
+    "now owns 5.3% of the company"
    ],
    "insiders": [
-    "Control Empresarial de Capitales S.A. de C.V.",
-    "Legorreta Pablo G."
+    "Kavthekar Atul",
+    "LAROVERE JOAN",
+    "Schreiber Justin",
+    "Strawn John R Jr"
    ],
-   "totalValue": 38749997.58,
-   "ticker": "PROK",
+   "totalValue": 147503.8669,
+   "ticker": "LFMD",
    "side": "buy"
   },
   {
-   "key": "LENZ:buy",
-   "headline": "LENZ: Leonard Braden Michael (10% owner) bought $5.8M \u2014 6.84% of the company",
-   "reasons": [
-    "$6M accumulated since Nov 25",
-    "5.91% of the whole company",
-    "grew their own stake 83%",
-    "now owns 13.7% of the company"
-   ],
-   "insiders": [
-    "Leonard Braden Michael"
-   ],
-   "totalValue": 5825498.8496,
-   "ticker": "LENZ",
-   "side": "buy"
-  },
-  {
-   "key": "COFS:buy",
-   "headline": "COFS: 3 insiders bought $197,669 \u2014 0.04% of the company",
+   "key": "CBAN:buy",
+   "headline": "CBAN: 3 insiders bought $46,401 \u2014 0.01% of the company",
    "reasons": [
     "3 insiders bought within days",
     "3 insiders buying"
    ],
    "insiders": [
-    "Burke Michael J. Jr.",
-    "Burrough Eric E",
-    "McConnell Gregory A"
+    "Bagwell Lee",
+    "Canup Edward G",
+    "Shelnutt Derek"
    ],
-   "totalValue": 197668.7,
-   "ticker": "COFS",
+   "totalValue": 46401.2,
+   "ticker": "CBAN",
    "side": "buy"
   },
   {
-   "key": "LOVE:buy",
-   "headline": "LOVE: 3 insiders bought $61,503 \u2014 0.07% of the company",
+   "key": "RBCAA:buy",
+   "headline": "RBCAA: Trager Steve (EXECUTIVE CHAIR & CEO) bought $46.3M \u2014 3.09% of the whole company",
    "reasons": [
-    "3 insiders bought within days",
-    "3 insiders buying",
-    "new position from senior management"
+    "3.09% of the whole company",
+    "grew their own stake 142%",
+    "now owns 5.2% of the company",
+    "$46.3M from the EXECUTIVE CHAIR & CEO"
    ],
    "insiders": [
-    "Farag Andrew",
-    "Fox Mary",
-    "Nelson Shawn David"
+    "TRAGER STEVE"
    ],
-   "totalValue": 61502.86,
-   "ticker": "LOVE",
+   "totalValue": 46345350.98172,
+   "ticker": "RBCAA",
+   "side": "buy"
+  },
+  {
+   "key": "SIF:buy",
+   "headline": "SIF: 2 insiders bought $8.4M \u2014 7.43% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "3.72% of the whole company (institution)"
+   ],
+   "insiders": [
+    "Topline Capital Management, LLC",
+    "Topline Capital Partners, LP"
+   ],
+   "totalValue": 8425484.6,
+   "ticker": "SIF",
+   "side": "buy"
+  },
+  {
+   "key": "GF:buy",
+   "headline": "GF: Saba Capital Management, L.P. (10% owner) bought $6.6M \u2014 4.19% of the whole company (institution)",
+   "reasons": [
+    "4.19% of the whole company (institution)"
+   ],
+   "insiders": [
+    "Saba Capital Management, L.P."
+   ],
+   "totalValue": 6647776.88,
+   "ticker": "GF",
    "side": "buy"
   }
  ]
