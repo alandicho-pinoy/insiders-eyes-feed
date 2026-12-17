@@ -1,26 +1,7 @@
 {
- "generatedAt": "2026-12-17T15:15:35.670571+00:00",
+ "generatedAt": "2026-12-17T22:18:05.081568+00:00",
  "count": 8,
  "alerts": [
-  {
-   "key": "MTDR:buy",
-   "headline": "MTDR: 6 insiders bought $552,480 \u2014 0.01% of the company",
-   "reasons": [
-    "6 insiders bought within days",
-    "6 insiders buying"
-   ],
-   "insiders": [
-    "Appel Shelley F",
-    "Colodney Benjamin T",
-    "Ehrman Monika U",
-    "Elsener William Thomas",
-    "Foran Joseph Wm",
-    "Stetson Glenn W"
-   ],
-   "totalValue": 552480.1,
-   "ticker": "MTDR",
-   "side": "buy"
-  },
   {
    "key": "CAPL:buy",
    "headline": "CAPL: 5 insiders bought $693,294 \u2014 0.11% of the company",
@@ -59,6 +40,59 @@
    "side": "buy"
   },
   {
+   "key": "MTDR:buy",
+   "headline": "MTDR: 5 insiders bought $304,340 \u2014 0.01% of the company",
+   "reasons": [
+    "5 insiders bought within days",
+    "5 insiders buying"
+   ],
+   "insiders": [
+    "Appel Shelley F",
+    "Colodney Benjamin T",
+    "Ehrman Monika U",
+    "Foran Joseph Wm",
+    "Stetson Glenn W"
+   ],
+   "totalValue": 304339.85,
+   "ticker": "MTDR",
+   "side": "buy"
+  },
+  {
+   "key": "PROK:buy",
+   "headline": "PROK: 2 insiders bought $38.7M \u2014 11.69% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "8.67% of the whole company",
+    "grew their own stake 108%",
+    "now owns 15.7% of the company"
+   ],
+   "insiders": [
+    "Control Empresarial de Capitales S.A. de C.V.",
+    "Legorreta Pablo G."
+   ],
+   "totalValue": 38749997.58,
+   "ticker": "PROK",
+   "side": "buy"
+  },
+  {
+   "key": "FISI:buy",
+   "headline": "FISI: 4 insiders bought $134,556 \u2014 0.02% of the company",
+   "reasons": [
+    "4 insiders bought within days",
+    "4 insiders buying",
+    "grew their own stake 57%"
+   ],
+   "insiders": [
+    "BIRMINGHAM MARTIN KEARNEY",
+    "Bovenzi David",
+    "DORN ANDREW W JR",
+    "Schrader Robert L."
+   ],
+   "totalValue": 134556.2,
+   "ticker": "FISI",
+   "side": "buy"
+  },
+  {
    "key": "LFMD:buy",
    "headline": "LFMD: 4 insiders bought $147,504 \u2014 0.23% of the company",
    "reasons": [
@@ -78,8 +112,24 @@
    "side": "buy"
   },
   {
+   "key": "COFS:buy",
+   "headline": "COFS: 3 insiders bought $197,669 \u2014 0.04% of the company",
+   "reasons": [
+    "3 insiders bought within days",
+    "3 insiders buying"
+   ],
+   "insiders": [
+    "Burke Michael J. Jr.",
+    "Burrough Eric E",
+    "McConnell Gregory A"
+   ],
+   "totalValue": 197668.7,
+   "ticker": "COFS",
+   "side": "buy"
+  },
+  {
    "key": "CBAN:buy",
-   "headline": "CBAN: 3 insiders bought $46,401 \u2014 0.01% of the company",
+   "headline": "CBAN: 3 insiders bought $40,163 \u2014 0.01% of the company",
    "reasons": [
     "3 insiders bought within days",
     "3 insiders buying"
@@ -89,52 +139,8 @@
     "Canup Edward G",
     "Shelnutt Derek"
    ],
-   "totalValue": 46401.2,
+   "totalValue": 40163.1,
    "ticker": "CBAN",
-   "side": "buy"
-  },
-  {
-   "key": "RBCAA:buy",
-   "headline": "RBCAA: Trager Steve (EXECUTIVE CHAIR & CEO) bought $46.3M \u2014 3.09% of the whole company",
-   "reasons": [
-    "3.09% of the whole company",
-    "grew their own stake 142%",
-    "now owns 5.2% of the company",
-    "$46.3M from the EXECUTIVE CHAIR & CEO"
-   ],
-   "insiders": [
-    "TRAGER STEVE"
-   ],
-   "totalValue": 46345350.98172,
-   "ticker": "RBCAA",
-   "side": "buy"
-  },
-  {
-   "key": "SIF:buy",
-   "headline": "SIF: 2 insiders bought $8.4M \u2014 7.43% of the company",
-   "reasons": [
-    "2 insiders bought within days",
-    "3.72% of the whole company (institution)"
-   ],
-   "insiders": [
-    "Topline Capital Management, LLC",
-    "Topline Capital Partners, LP"
-   ],
-   "totalValue": 8425484.6,
-   "ticker": "SIF",
-   "side": "buy"
-  },
-  {
-   "key": "GF:buy",
-   "headline": "GF: Saba Capital Management, L.P. (10% owner) bought $6.6M \u2014 4.19% of the whole company (institution)",
-   "reasons": [
-    "4.19% of the whole company (institution)"
-   ],
-   "insiders": [
-    "Saba Capital Management, L.P."
-   ],
-   "totalValue": 6647776.88,
-   "ticker": "GF",
    "side": "buy"
   }
  ]
