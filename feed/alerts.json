@@ -1,7 +1,49 @@
 {
- "generatedAt": "2026-12-17T22:18:05.081568+00:00",
+ "generatedAt": "2026-12-18T02:47:38.074483+00:00",
  "count": 8,
  "alerts": [
+  {
+   "key": "LFMD:buy",
+   "headline": "LFMD: 8 insiders bought $334,574 \u2014 0.52% of the company",
+   "reasons": [
+    "8 insiders bought within days",
+    "0.18% of the whole company",
+    "8 insiders buying",
+    "now owns 5.3% of the company"
+   ],
+   "insiders": [
+    "DiTrolio Joseph",
+    "FEBBO WILLIAM J",
+    "Kavthekar Atul",
+    "LAROVERE JOAN",
+    "MACRAE CALUM ARCHIBALD",
+    "Schreiber Justin",
+    "Simon Roberto",
+    "Strawn John R Jr"
+   ],
+   "totalValue": 334573.9993,
+   "ticker": "LFMD",
+   "side": "buy"
+  },
+  {
+   "key": "MTDR:buy",
+   "headline": "MTDR: 6 insiders bought $985,400 \u2014 0.02% of the company",
+   "reasons": [
+    "6 insiders bought within days",
+    "6 insiders buying"
+   ],
+   "insiders": [
+    "Appel Shelley F",
+    "Colodney Benjamin T",
+    "Ehrman Monika U",
+    "Elsener William Thomas",
+    "Foran Joseph Wm",
+    "Stetson Glenn W"
+   ],
+   "totalValue": 985399.85,
+   "ticker": "MTDR",
+   "side": "buy"
+  },
   {
    "key": "CAPL:buy",
    "headline": "CAPL: 5 insiders bought $693,294 \u2014 0.11% of the company",
@@ -40,24 +82,6 @@
    "side": "buy"
   },
   {
-   "key": "MTDR:buy",
-   "headline": "MTDR: 5 insiders bought $304,340 \u2014 0.01% of the company",
-   "reasons": [
-    "5 insiders bought within days",
-    "5 insiders buying"
-   ],
-   "insiders": [
-    "Appel Shelley F",
-    "Colodney Benjamin T",
-    "Ehrman Monika U",
-    "Foran Joseph Wm",
-    "Stetson Glenn W"
-   ],
-   "totalValue": 304339.85,
-   "ticker": "MTDR",
-   "side": "buy"
-  },
-  {
    "key": "PROK:buy",
    "headline": "PROK: 2 insiders bought $38.7M \u2014 11.69% of the company",
    "reasons": [
@@ -93,54 +117,36 @@
    "side": "buy"
   },
   {
-   "key": "LFMD:buy",
-   "headline": "LFMD: 4 insiders bought $147,504 \u2014 0.23% of the company",
+   "key": "EML:buy",
+   "headline": "EML: 4 insiders bought $119,604 \u2014 0.06% of the company",
    "reasons": [
     "4 insiders bought within days",
-    "0.18% of the whole company",
-    "4 insiders buying",
-    "now owns 5.3% of the company"
+    "4 insiders buying"
    ],
    "insiders": [
-    "Kavthekar Atul",
-    "LAROVERE JOAN",
-    "Schreiber Justin",
-    "Strawn John R Jr"
+    "EVERETS JOHN",
+    "Galbato Chan",
+    "MITAROTONDA JAMES A",
+    "Scott Peggy"
    ],
-   "totalValue": 147503.8669,
-   "ticker": "LFMD",
+   "totalValue": 119604.29,
+   "ticker": "EML",
    "side": "buy"
   },
   {
-   "key": "COFS:buy",
-   "headline": "COFS: 3 insiders bought $197,669 \u2014 0.04% of the company",
+   "key": "JUSH:buy",
+   "headline": "JUSH: Cacioppo James (Chief Executive Officer) bought $10.0M \u2014 13.07% of the whole company",
    "reasons": [
-    "3 insiders bought within days",
-    "3 insiders buying"
+    "13.07% of the whole company",
+    "grew their own stake 317%",
+    "now owns 15.7% of the company",
+    "$10.0M from the Chief Executive Officer"
    ],
    "insiders": [
-    "Burke Michael J. Jr.",
-    "Burrough Eric E",
-    "McConnell Gregory A"
+    "Cacioppo James"
    ],
-   "totalValue": 197668.7,
-   "ticker": "COFS",
-   "side": "buy"
-  },
-  {
-   "key": "CBAN:buy",
-   "headline": "CBAN: 3 insiders bought $40,163 \u2014 0.01% of the company",
-   "reasons": [
-    "3 insiders bought within days",
-    "3 insiders buying"
-   ],
-   "insiders": [
-    "Bagwell Lee",
-    "Canup Edward G",
-    "Shelnutt Derek"
-   ],
-   "totalValue": 40163.1,
-   "ticker": "CBAN",
+   "totalValue": 10000000.08,
+   "ticker": "JUSH",
    "side": "buy"
   }
  ]
