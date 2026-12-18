@@ -1,145 +1,31 @@
 {
- "generatedAt": "2026-12-18T02:47:38.074483+00:00",
+ "generatedAt": "2026-12-18T15:15:43.234576+00:00",
  "count": 8,
  "alerts": [
   {
-   "key": "LFMD:buy",
-   "headline": "LFMD: 8 insiders bought $334,574 \u2014 0.52% of the company",
-   "reasons": [
-    "8 insiders bought within days",
-    "0.18% of the whole company",
-    "8 insiders buying",
-    "now owns 5.3% of the company"
-   ],
-   "insiders": [
-    "DiTrolio Joseph",
-    "FEBBO WILLIAM J",
-    "Kavthekar Atul",
-    "LAROVERE JOAN",
-    "MACRAE CALUM ARCHIBALD",
-    "Schreiber Justin",
-    "Simon Roberto",
-    "Strawn John R Jr"
-   ],
-   "totalValue": 334573.9993,
-   "ticker": "LFMD",
-   "side": "buy"
-  },
-  {
-   "key": "MTDR:buy",
-   "headline": "MTDR: 6 insiders bought $985,400 \u2014 0.02% of the company",
-   "reasons": [
-    "6 insiders bought within days",
-    "6 insiders buying"
-   ],
-   "insiders": [
-    "Appel Shelley F",
-    "Colodney Benjamin T",
-    "Ehrman Monika U",
-    "Elsener William Thomas",
-    "Foran Joseph Wm",
-    "Stetson Glenn W"
-   ],
-   "totalValue": 985399.85,
-   "ticker": "MTDR",
-   "side": "buy"
-  },
-  {
-   "key": "CAPL:buy",
-   "headline": "CAPL: 5 insiders bought $693,294 \u2014 0.11% of the company",
-   "reasons": [
-    "5 insiders bought within days",
-    "5 insiders buying"
-   ],
-   "insiders": [
-    "Gannon Justin A.",
-    "Kelso Thomas E",
-    "Kim Mickey",
-    "Topper Joseph V. Jr.",
-    "Valosky Kenneth G"
-   ],
-   "totalValue": 693294.15,
-   "ticker": "CAPL",
-   "side": "buy"
-  },
-  {
-   "key": "EMYB:buy",
-   "headline": "EMYB: 5 insiders bought $59,564 \u2014 0.04% of the company",
-   "reasons": [
-    "5 insiders bought within days",
-    "5 insiders buying",
-    "now owns 5.2% of the company"
-   ],
-   "insiders": [
-    "Lesavoy Bernard M",
-    "Lobach David M Jr",
-    "Skumin Jeffrey C.",
-    "Stefanov Brandi",
-    "Yurconic John T"
-   ],
-   "totalValue": 59564.4,
-   "ticker": "EMYB",
-   "side": "buy"
-  },
-  {
-   "key": "PROK:buy",
-   "headline": "PROK: 2 insiders bought $38.7M \u2014 11.69% of the company",
-   "reasons": [
-    "2 insiders bought within days",
-    "8.67% of the whole company",
-    "grew their own stake 108%",
-    "now owns 15.7% of the company"
-   ],
-   "insiders": [
-    "Control Empresarial de Capitales S.A. de C.V.",
-    "Legorreta Pablo G."
-   ],
-   "totalValue": 38749997.58,
-   "ticker": "PROK",
-   "side": "buy"
-  },
-  {
-   "key": "FISI:buy",
-   "headline": "FISI: 4 insiders bought $134,556 \u2014 0.02% of the company",
-   "reasons": [
-    "4 insiders bought within days",
-    "4 insiders buying",
-    "grew their own stake 57%"
-   ],
-   "insiders": [
-    "BIRMINGHAM MARTIN KEARNEY",
-    "Bovenzi David",
-    "DORN ANDREW W JR",
-    "Schrader Robert L."
-   ],
-   "totalValue": 134556.2,
-   "ticker": "FISI",
-   "side": "buy"
-  },
-  {
-   "key": "EML:buy",
-   "headline": "EML: 4 insiders bought $119,604 \u2014 0.06% of the company",
+   "key": "SPTX:buy",
+   "headline": "SPTX: 4 insiders bought $799,956 \u2014 0.07% of the company",
    "reasons": [
     "4 insiders bought within days",
     "4 insiders buying"
    ],
    "insiders": [
-    "EVERETS JOHN",
-    "Galbato Chan",
-    "MITAROTONDA JAMES A",
-    "Scott Peggy"
+    "Gladstein Lana",
+    "HOMBACH ROBERT J.",
+    "PETERSON SANDRA E",
+    "Torres Denice"
    ],
-   "totalValue": 119604.29,
-   "ticker": "EML",
+   "totalValue": 799956.0,
+   "ticker": "SPTX",
    "side": "buy"
   },
   {
    "key": "JUSH:buy",
-   "headline": "JUSH: Cacioppo James (Chief Executive Officer) bought $10.0M \u2014 13.07% of the whole company",
+   "headline": "JUSH: Cacioppo James (Chief Executive Officer) bought $10.0M \u2014 10.72% of the whole company",
    "reasons": [
-    "13.07% of the whole company",
+    "10.72% of the whole company",
     "grew their own stake 317%",
-    "now owns 15.7% of the company",
+    "now owns 13.4% of the company",
     "$10.0M from the Chief Executive Officer"
    ],
    "insiders": [
@@ -147,6 +33,97 @@
    ],
    "totalValue": 10000000.08,
    "ticker": "JUSH",
+   "side": "buy"
+  },
+  {
+   "key": "PACK:buy",
+   "headline": "PACK: JS Capital Management LLC (10% owner) bought $17.4M \u2014 7.03% of the whole company (institution)",
+   "reasons": [
+    "7.03% of the whole company (institution)"
+   ],
+   "insiders": [
+    "JS Capital Management LLC"
+   ],
+   "totalValue": 17363595.0,
+   "ticker": "PACK",
+   "side": "buy"
+  },
+  {
+   "key": "ASYS:buy",
+   "headline": "ASYS: 2 insiders bought $61,926 \u2014 0.02% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "grew their own stake 72%",
+    "grew their own stake 43%"
+   ],
+   "insiders": [
+    "SABOL THOMAS B",
+    "Shechter Guy"
+   ],
+   "totalValue": 61925.55,
+   "ticker": "ASYS",
+   "side": "buy"
+  },
+  {
+   "key": "USAR:buy",
+   "headline": "USAR: 2 insiders bought $2.8M \u2014 0.15% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "0.15% of the whole company",
+    "grew their own stake 32%"
+   ],
+   "insiders": [
+    "BLITZER MICHAEL",
+    "Steele William Robert Jr"
+   ],
+   "totalValue": 2818000.0,
+   "ticker": "USAR",
+   "side": "buy"
+  },
+  {
+   "key": "TMCR:buy",
+   "headline": "TMCR: 2 insiders bought $265,365 \u2014 0.15% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "0.12% of the whole company",
+    "new position from senior management"
+   ],
+   "insiders": [
+    "O'Neill Brian Thomas",
+    "Paes-Braga Brian"
+   ],
+   "totalValue": 265364.7789,
+   "ticker": "TMCR",
+   "side": "buy"
+  },
+  {
+   "key": "CMCL:buy",
+   "headline": "CMCL: 2 insiders bought $281,284 \u2014 0.08% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "now owns 12.8% of the company"
+   ],
+   "insiders": [
+    "Chester Adam David Mark",
+    "Gapare Victor"
+   ],
+   "totalValue": 281284.1096,
+   "ticker": "CMCL",
+   "side": "buy"
+  },
+  {
+   "key": "LIS:buy",
+   "headline": "LIS: 2 insiders bought $492,000 \u2014 0.06% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "now owns 10.5% of the company"
+   ],
+   "insiders": [
+    "Liebenberg Christo Johannes",
+    "Yu Jiang"
+   ],
+   "totalValue": 492000.0,
+   "ticker": "LIS",
    "side": "buy"
   }
  ]
