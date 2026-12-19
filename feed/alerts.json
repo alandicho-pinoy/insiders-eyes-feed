@@ -1,5 +1,135 @@
 {
- "generatedAt": "2026-12-18T22:15:00.859722+00:00",
- "count": 0,
- "alerts": []
+ "generatedAt": "2026-12-19T02:48:58.455107+00:00",
+ "count": 8,
+ "alerts": [
+  {
+   "key": "SPTX:buy",
+   "headline": "SPTX: 4 insiders bought $799,956 \u2014 0.07% of the company",
+   "reasons": [
+    "4 insiders bought within days",
+    "4 insiders buying"
+   ],
+   "insiders": [
+    "Gladstein Lana",
+    "HOMBACH ROBERT J.",
+    "PETERSON SANDRA E",
+    "Torres Denice"
+   ],
+   "totalValue": 799956.0,
+   "ticker": "SPTX",
+   "side": "buy"
+  },
+  {
+   "key": "FISI:buy",
+   "headline": "FISI: 4 insiders bought $134,556 \u2014 0.02% of the company",
+   "reasons": [
+    "4 insiders bought within days",
+    "4 insiders buying",
+    "grew their own stake 57%"
+   ],
+   "insiders": [
+    "BIRMINGHAM MARTIN KEARNEY",
+    "Bovenzi David",
+    "DORN ANDREW W JR",
+    "Schrader Robert L."
+   ],
+   "totalValue": 134556.2,
+   "ticker": "FISI",
+   "side": "buy"
+  },
+  {
+   "key": "EML:buy",
+   "headline": "EML: 4 insiders bought $119,604 \u2014 0.06% of the company",
+   "reasons": [
+    "4 insiders bought within days",
+    "4 insiders buying"
+   ],
+   "insiders": [
+    "EVERETS JOHN",
+    "Galbato Chan",
+    "MITAROTONDA JAMES A",
+    "Scott Peggy"
+   ],
+   "totalValue": 119604.29,
+   "ticker": "EML",
+   "side": "buy"
+  },
+  {
+   "key": "JUSH:buy",
+   "headline": "JUSH: Cacioppo James (Chief Executive Officer) bought $10.0M \u2014 10.72% of the whole company",
+   "reasons": [
+    "10.72% of the whole company",
+    "grew their own stake 317%",
+    "now owns 13.4% of the company",
+    "$10.0M from the Chief Executive Officer"
+   ],
+   "insiders": [
+    "Cacioppo James"
+   ],
+   "totalValue": 10000000.08,
+   "ticker": "JUSH",
+   "side": "buy"
+  },
+  {
+   "key": "FMFG:buy",
+   "headline": "FMFG: Renbaum Barry J. (10% owner) bought $13.2M \u2014 23.10% of the whole company",
+   "reasons": [
+    "23.10% of the whole company",
+    "now owns 10.5% of the company"
+   ],
+   "insiders": [
+    "RENBAUM BARRY J."
+   ],
+   "totalValue": 13195918.66,
+   "ticker": "FMFG",
+   "side": "buy"
+  },
+  {
+   "key": "CLNE:buy",
+   "headline": "CLNE: 3 insiders bought $85,526 \u2014 0.03% of the company",
+   "reasons": [
+    "3 insiders bought within days",
+    "3 insiders buying"
+   ],
+   "insiders": [
+    "Armstrong Jason J.",
+    "Corbus Barclay",
+    "Frabotta Bartolomeo A."
+   ],
+   "totalValue": 85525.5,
+   "ticker": "CLNE",
+   "side": "buy"
+  },
+  {
+   "key": "BORR:buy",
+   "headline": "BORR: 2 insiders bought $415,000 \u2014 0.03% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "grew their own stake 103%",
+    "grew their own stake 173%"
+   ],
+   "insiders": [
+    "Mawjee Jehan",
+    "Snowling Harvey Edward"
+   ],
+   "totalValue": 415000.0,
+   "ticker": "BORR",
+   "side": "buy"
+  },
+  {
+   "key": "FMAO:buy",
+   "headline": "FMAO: 2 insiders bought $55,838 \u2014 0.01% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "grew their own stake 231%"
+   ],
+   "insiders": [
+    "ALLEN GREGORY R",
+    "Vernon David P"
+   ],
+   "totalValue": 55837.78,
+   "ticker": "FMAO",
+   "side": "buy"
+  }
+ ]
 }
