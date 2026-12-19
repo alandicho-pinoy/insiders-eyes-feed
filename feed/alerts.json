@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T02:48:58.455107+00:00",
+ "generatedAt": "2026-12-19T15:15:21.069527+00:00",
  "count": 8,
  "alerts": [
   {
@@ -35,6 +35,25 @@
    ],
    "totalValue": 134556.2,
    "ticker": "FISI",
+   "side": "buy"
+  },
+  {
+   "key": "LFMD:buy",
+   "headline": "LFMD: 4 insiders bought $147,504 \u2014 0.23% of the company",
+   "reasons": [
+    "4 insiders bought within days",
+    "0.18% of the whole company",
+    "4 insiders buying",
+    "now owns 5.3% of the company"
+   ],
+   "insiders": [
+    "Kavthekar Atul",
+    "LAROVERE JOAN",
+    "Schreiber Justin",
+    "Strawn John R Jr"
+   ],
+   "totalValue": 147503.8669,
+   "ticker": "LFMD",
    "side": "buy"
   },
   {
@@ -101,34 +120,19 @@
    "side": "buy"
   },
   {
-   "key": "BORR:buy",
-   "headline": "BORR: 2 insiders bought $415,000 \u2014 0.03% of the company",
+   "key": "RBCAA:buy",
+   "headline": "RBCAA: Trager Steve (EXECUTIVE CHAIR & CEO) bought $46.3M \u2014 3.09% of the whole company",
    "reasons": [
-    "2 insiders bought within days",
-    "grew their own stake 103%",
-    "grew their own stake 173%"
+    "3.09% of the whole company",
+    "grew their own stake 142%",
+    "now owns 5.2% of the company",
+    "$46.3M from the EXECUTIVE CHAIR & CEO"
    ],
    "insiders": [
-    "Mawjee Jehan",
-    "Snowling Harvey Edward"
+    "TRAGER STEVE"
    ],
-   "totalValue": 415000.0,
-   "ticker": "BORR",
-   "side": "buy"
-  },
-  {
-   "key": "FMAO:buy",
-   "headline": "FMAO: 2 insiders bought $55,838 \u2014 0.01% of the company",
-   "reasons": [
-    "2 insiders bought within days",
-    "grew their own stake 231%"
-   ],
-   "insiders": [
-    "ALLEN GREGORY R",
-    "Vernon David P"
-   ],
-   "totalValue": 55837.78,
-   "ticker": "FMAO",
+   "totalValue": 46345350.98172,
+   "ticker": "RBCAA",
    "side": "buy"
   }
  ]
