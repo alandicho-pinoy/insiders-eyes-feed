@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T02:45:16.395903+00:00",
+ "generatedAt": "2026-12-20T15:15:14.028989+00:00",
  "count": 8,
  "alerts": [
   {
@@ -17,43 +17,6 @@
    ],
    "totalValue": 799956.0,
    "ticker": "SPTX",
-   "side": "buy"
-  },
-  {
-   "key": "FISI:buy",
-   "headline": "FISI: 4 insiders bought $134,556 \u2014 0.02% of the company",
-   "reasons": [
-    "4 insiders bought within days",
-    "4 insiders buying",
-    "grew their own stake 57%"
-   ],
-   "insiders": [
-    "BIRMINGHAM MARTIN KEARNEY",
-    "Bovenzi David",
-    "DORN ANDREW W JR",
-    "Schrader Robert L."
-   ],
-   "totalValue": 134556.2,
-   "ticker": "FISI",
-   "side": "buy"
-  },
-  {
-   "key": "LFMD:buy",
-   "headline": "LFMD: 4 insiders bought $147,504 \u2014 0.23% of the company",
-   "reasons": [
-    "4 insiders bought within days",
-    "0.18% of the whole company",
-    "4 insiders buying",
-    "now owns 5.3% of the company"
-   ],
-   "insiders": [
-    "Kavthekar Atul",
-    "LAROVERE JOAN",
-    "Schreiber Justin",
-    "Strawn John R Jr"
-   ],
-   "totalValue": 147503.8669,
-   "ticker": "LFMD",
    "side": "buy"
   },
   {
@@ -120,19 +83,47 @@
    "side": "buy"
   },
   {
-   "key": "RBCAA:buy",
-   "headline": "RBCAA: Trager Steve (EXECUTIVE CHAIR & CEO) bought $46.3M \u2014 3.09% of the whole company",
+   "key": "BORR:buy",
+   "headline": "BORR: 2 insiders bought $415,000 \u2014 0.03% of the company",
    "reasons": [
-    "3.09% of the whole company",
-    "grew their own stake 142%",
-    "now owns 5.2% of the company",
-    "$46.3M from the EXECUTIVE CHAIR & CEO"
+    "2 insiders bought within days",
+    "grew their own stake 103%",
+    "grew their own stake 173%"
    ],
    "insiders": [
-    "TRAGER STEVE"
+    "Mawjee Jehan",
+    "Snowling Harvey Edward"
    ],
-   "totalValue": 46345350.98172,
-   "ticker": "RBCAA",
+   "totalValue": 415000.0,
+   "ticker": "BORR",
+   "side": "buy"
+  },
+  {
+   "key": "FMAO:buy",
+   "headline": "FMAO: 2 insiders bought $55,838 \u2014 0.01% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "grew their own stake 231%"
+   ],
+   "insiders": [
+    "ALLEN GREGORY R",
+    "Vernon David P"
+   ],
+   "totalValue": 55837.78,
+   "ticker": "FMAO",
+   "side": "buy"
+  },
+  {
+   "key": "PYYX:buy",
+   "headline": "PYYX: Owl Creek Asset Management, L.P. (10% owner) bought $14.8M \u2014 11.84% of the whole company (institution)",
+   "reasons": [
+    "11.84% of the whole company (institution)"
+   ],
+   "insiders": [
+    "Owl Creek Asset Management, L.P."
+   ],
+   "totalValue": 14750507.5,
+   "ticker": "PYYX",
    "side": "buy"
   }
  ]
