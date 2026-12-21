@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T15:15:33.878084+00:00",
+ "generatedAt": "2026-12-21T22:16:44.309741+00:00",
  "count": 8,
  "alerts": [
   {
@@ -21,48 +21,31 @@
   },
   {
    "key": "FMFG:buy",
-   "headline": "FMFG: Renbaum Barry J. (10% owner) bought $13.2M \u2014 23.10% of the whole company",
+   "headline": "FMFG: Renbaum Barry J. (10% owner) bought $26.4M \u2014 46.20% of the whole company",
    "reasons": [
-    "23.10% of the whole company",
+    "46.20% of the whole company",
     "now owns 10.5% of the company"
    ],
    "insiders": [
     "RENBAUM BARRY J."
    ],
-   "totalValue": 13195918.66,
+   "totalValue": 26391837.32,
    "ticker": "FMFG",
    "side": "buy"
   },
   {
-   "key": "CLNE:buy",
-   "headline": "CLNE: 3 insiders bought $85,526 \u2014 0.03% of the company",
-   "reasons": [
-    "3 insiders bought within days",
-    "3 insiders buying"
-   ],
-   "insiders": [
-    "Armstrong Jason J.",
-    "Corbus Barclay",
-    "Frabotta Bartolomeo A."
-   ],
-   "totalValue": 85525.5,
-   "ticker": "CLNE",
-   "side": "buy"
-  },
-  {
-   "key": "BORR:buy",
-   "headline": "BORR: 2 insiders bought $415,000 \u2014 0.03% of the company",
+   "key": "BBT:buy",
+   "headline": "BBT: 2 insiders bought $54,055 \u2014 0.00% of the company",
    "reasons": [
     "2 insiders bought within days",
-    "grew their own stake 103%",
-    "grew their own stake 173%"
+    "grew their own stake 326%"
    ],
    "insiders": [
-    "Mawjee Jehan",
-    "Snowling Harvey Edward"
+    "Hill Willard I JR",
+    "Rosengren Eric S"
    ],
-   "totalValue": 415000.0,
-   "ticker": "BORR",
+   "totalValue": 54055.0,
+   "ticker": "BBT",
    "side": "buy"
   },
   {
@@ -82,14 +65,14 @@
   },
   {
    "key": "BWG:buy",
-   "headline": "BWG: Thrivent Financial For Lutherans (10% owner) bought $7.0M \u2014 6.50% of the whole company (institution)",
+   "headline": "BWG: Thrivent Financial For Lutherans (10% owner) bought $14.0M \u2014 13.01% of the whole company (institution)",
    "reasons": [
-    "6.50% of the whole company (institution)"
+    "13.01% of the whole company (institution)"
    ],
    "insiders": [
     "THRIVENT FINANCIAL FOR LUTHERANS"
    ],
-   "totalValue": 7000000.0,
+   "totalValue": 14000000.0,
    "ticker": "BWG",
    "side": "buy"
   },
@@ -121,6 +104,20 @@
    ],
    "totalValue": 492000.0,
    "ticker": "LIS",
+   "side": "buy"
+  },
+  {
+   "key": "PRTA:buy",
+   "headline": "PRTA: Scully William P (10% owner) bought $2.1M \u2014 0.51% of the whole company",
+   "reasons": [
+    "0.51% of the whole company",
+    "grew their own stake 29%"
+   ],
+   "insiders": [
+    "SCULLY WILLIAM P"
+   ],
+   "totalValue": 2054839.8,
+   "ticker": "PRTA",
    "side": "buy"
   }
  ]
