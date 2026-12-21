@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T02:45:19.205989+00:00",
+ "generatedAt": "2026-12-21T15:15:33.878084+00:00",
  "count": 8,
  "alerts": [
   {
@@ -17,39 +17,6 @@
    ],
    "totalValue": 799956.0,
    "ticker": "SPTX",
-   "side": "buy"
-  },
-  {
-   "key": "EML:buy",
-   "headline": "EML: 4 insiders bought $119,604 \u2014 0.06% of the company",
-   "reasons": [
-    "4 insiders bought within days",
-    "4 insiders buying"
-   ],
-   "insiders": [
-    "EVERETS JOHN",
-    "Galbato Chan",
-    "MITAROTONDA JAMES A",
-    "Scott Peggy"
-   ],
-   "totalValue": 119604.29,
-   "ticker": "EML",
-   "side": "buy"
-  },
-  {
-   "key": "JUSH:buy",
-   "headline": "JUSH: Cacioppo James (Chief Executive Officer) bought $10.0M \u2014 10.72% of the whole company",
-   "reasons": [
-    "10.72% of the whole company",
-    "grew their own stake 317%",
-    "now owns 13.4% of the company",
-    "$10.0M from the Chief Executive Officer"
-   ],
-   "insiders": [
-    "Cacioppo James"
-   ],
-   "totalValue": 10000000.08,
-   "ticker": "JUSH",
    "side": "buy"
   },
   {
@@ -114,16 +81,46 @@
    "side": "buy"
   },
   {
-   "key": "PYYX:buy",
-   "headline": "PYYX: Owl Creek Asset Management, L.P. (10% owner) bought $14.8M \u2014 11.84% of the whole company (institution)",
+   "key": "BWG:buy",
+   "headline": "BWG: Thrivent Financial For Lutherans (10% owner) bought $7.0M \u2014 6.50% of the whole company (institution)",
    "reasons": [
-    "11.84% of the whole company (institution)"
+    "6.50% of the whole company (institution)"
    ],
    "insiders": [
-    "Owl Creek Asset Management, L.P."
+    "THRIVENT FINANCIAL FOR LUTHERANS"
    ],
-   "totalValue": 14750507.5,
-   "ticker": "PYYX",
+   "totalValue": 7000000.0,
+   "ticker": "BWG",
+   "side": "buy"
+  },
+  {
+   "key": "ZVIA:buy",
+   "headline": "ZVIA: 2 insiders bought $2.3M \u2014 3.83% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "1.91% of the whole company (institution)"
+   ],
+   "insiders": [
+    "Topline Capital Management, LLC",
+    "Topline Capital Partners, LP"
+   ],
+   "totalValue": 2312884.3,
+   "ticker": "ZVIA",
+   "side": "buy"
+  },
+  {
+   "key": "LIS:buy",
+   "headline": "LIS: 2 insiders bought $492,000 \u2014 0.06% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "now owns 10.5% of the company"
+   ],
+   "insiders": [
+    "Liebenberg Christo Johannes",
+    "Yu Jiang"
+   ],
+   "totalValue": 492000.0,
+   "ticker": "LIS",
    "side": "buy"
   }
  ]
