@@ -1,24 +1,7 @@
 {
- "generatedAt": "2026-12-22T02:46:56.451231+00:00",
+ "generatedAt": "2026-12-22T15:15:12.341381+00:00",
  "count": 8,
  "alerts": [
-  {
-   "key": "SPTX:buy",
-   "headline": "SPTX: 4 insiders bought $799,956 \u2014 0.07% of the company",
-   "reasons": [
-    "4 insiders bought within days",
-    "4 insiders buying"
-   ],
-   "insiders": [
-    "Gladstein Lana",
-    "HOMBACH ROBERT J.",
-    "PETERSON SANDRA E",
-    "Torres Denice"
-   ],
-   "totalValue": 799956.0,
-   "ticker": "SPTX",
-   "side": "buy"
-  },
   {
    "key": "KNOP:buy",
    "headline": "KNOP: Seglem Trygve (director) bought $50.5M \u2014 12.31% of the whole company",
@@ -35,64 +18,18 @@
    "side": "buy"
   },
   {
-   "key": "FMFG:buy",
-   "headline": "FMFG: Renbaum Barry J. (10% owner) bought $13.2M \u2014 23.10% of the whole company",
-   "reasons": [
-    "23.10% of the whole company",
-    "now owns 10.5% of the company"
-   ],
-   "insiders": [
-    "RENBAUM BARRY J."
-   ],
-   "totalValue": 13195918.66,
-   "ticker": "FMFG",
-   "side": "buy"
-  },
-  {
    "key": "NNI:buy",
-   "headline": "NNI: Dunlap Michael S (Executive Chairman of Board) bought $171.2M \u2014 4.42% of the whole company",
+   "headline": "NNI: Dunlap Michael S (Executive Chairman of Board) bought $342.4M \u2014 8.85% of the whole company",
    "reasons": [
-    "4.42% of the whole company",
+    "8.85% of the whole company",
     "new position from senior management",
-    "$171.2M from the Executive Chairman of Board"
+    "$342.4M from the Executive Chairman of Board"
    ],
    "insiders": [
     "DUNLAP MICHAEL S"
    ],
-   "totalValue": 171184263.6525,
+   "totalValue": 342368527.305,
    "ticker": "NNI",
-   "side": "buy"
-  },
-  {
-   "key": "CLNE:buy",
-   "headline": "CLNE: 3 insiders bought $85,526 \u2014 0.03% of the company",
-   "reasons": [
-    "3 insiders bought within days",
-    "3 insiders buying"
-   ],
-   "insiders": [
-    "Armstrong Jason J.",
-    "Corbus Barclay",
-    "Frabotta Bartolomeo A."
-   ],
-   "totalValue": 85525.5,
-   "ticker": "CLNE",
-   "side": "buy"
-  },
-  {
-   "key": "BORR:buy",
-   "headline": "BORR: 2 insiders bought $415,000 \u2014 0.03% of the company",
-   "reasons": [
-    "2 insiders bought within days",
-    "grew their own stake 103%",
-    "grew their own stake 173%"
-   ],
-   "insiders": [
-    "Mawjee Jehan",
-    "Snowling Harvey Edward"
-   ],
-   "totalValue": 415000.0,
-   "ticker": "BORR",
    "side": "buy"
   },
   {
@@ -121,6 +58,60 @@
    ],
    "totalValue": 60000000.0,
    "ticker": "MFM",
+   "side": "buy"
+  },
+  {
+   "key": "OPTU:buy",
+   "headline": "OPTU: Subin Neil S (10% owner) bought $2.5M \u2014 1.47% of the whole company",
+   "reasons": [
+    "1.47% of the whole company",
+    "now owns 7.1% of the company"
+   ],
+   "insiders": [
+    "SUBIN NEIL S"
+   ],
+   "totalValue": 2500000.0,
+   "ticker": "OPTU",
+   "side": "buy"
+  },
+  {
+   "key": "CRH:buy",
+   "headline": "CRH: Buckley Peter J. (See Remarks) bought $5.3M \u2014 grew their own stake 59%",
+   "reasons": [
+    "grew their own stake 59%"
+   ],
+   "insiders": [
+    "Buckley Peter J."
+   ],
+   "totalValue": 5338542.99,
+   "ticker": "CRH",
+   "side": "buy"
+  },
+  {
+   "key": "FSSL:buy",
+   "headline": "FSSL: Chandler Gregory P (director) bought $70,250 \u2014 grew their own stake 104%",
+   "reasons": [
+    "grew their own stake 104%"
+   ],
+   "insiders": [
+    "Chandler Gregory P"
+   ],
+   "totalValue": 70250.0,
+   "ticker": "FSSL",
+   "side": "buy"
+  },
+  {
+   "key": "XTIA:buy",
+   "headline": "XTIA: Evans Allan Thomas (director) bought $99,000 \u2014 0.18% of the whole company",
+   "reasons": [
+    "0.18% of the whole company",
+    "grew their own stake 50%"
+   ],
+   "insiders": [
+    "Evans Allan Thomas"
+   ],
+   "totalValue": 99000.0,
+   "ticker": "XTIA",
    "side": "buy"
   }
  ]
