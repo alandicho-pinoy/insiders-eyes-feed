@@ -1,7 +1,28 @@
 {
- "generatedAt": "2026-12-22T15:15:12.341381+00:00",
+ "generatedAt": "2026-12-22T22:17:04.464446+00:00",
  "count": 8,
  "alerts": [
+  {
+   "key": "UBCP:buy",
+   "headline": "UBCP: 7 insiders bought $310,753 \u2014 0.34% of the company",
+   "reasons": [
+    "7 insiders bought within days",
+    "0.13% of the whole company",
+    "7 insiders buying"
+   ],
+   "insiders": [
+    "Ball Erin S",
+    "Branstetter Matthew Fredrick",
+    "Clark Jonathan CHASE",
+    "EVERSON SCOTT A",
+    "GREENWOOD RANDALL M",
+    "Glessner Gary W",
+    "HOOPINGARNER JOHN M"
+   ],
+   "totalValue": 310753.0,
+   "ticker": "UBCP",
+   "side": "buy"
+  },
   {
    "key": "KNOP:buy",
    "headline": "KNOP: Seglem Trygve (director) bought $50.5M \u2014 12.31% of the whole company",
@@ -18,18 +39,19 @@
    "side": "buy"
   },
   {
-   "key": "NNI:buy",
-   "headline": "NNI: Dunlap Michael S (Executive Chairman of Board) bought $342.4M \u2014 8.85% of the whole company",
+   "key": "XZO:buy",
+   "headline": "XZO: 3 insiders bought $453,747 \u2014 0.04% of the company",
    "reasons": [
-    "8.85% of the whole company",
-    "new position from senior management",
-    "$342.4M from the Executive Chairman of Board"
+    "3 insiders bought within days",
+    "3 insiders buying"
    ],
    "insiders": [
-    "DUNLAP MICHAEL S"
+    "Baker Brook Armstrong",
+    "Bulku Suela",
+    "Mitchell Kevin Andrew"
    ],
-   "totalValue": 342368527.305,
-   "ticker": "NNI",
+   "totalValue": 453747.0,
+   "ticker": "XZO",
    "side": "buy"
   },
   {
@@ -75,43 +97,29 @@
    "side": "buy"
   },
   {
-   "key": "CRH:buy",
-   "headline": "CRH: Buckley Peter J. (See Remarks) bought $5.3M \u2014 grew their own stake 59%",
+   "key": "KOD:buy",
+   "headline": "KOD: Baker Bros. Advisors Lp (director) bought $163.8M \u2014 1.86% of the whole company (institution)",
    "reasons": [
-    "grew their own stake 59%"
+    "1.86% of the whole company (institution)"
    ],
    "insiders": [
-    "Buckley Peter J."
+    "BAKER BROS. ADVISORS LP"
    ],
-   "totalValue": 5338542.99,
-   "ticker": "CRH",
+   "totalValue": 163800000.0,
+   "ticker": "KOD",
    "side": "buy"
   },
   {
-   "key": "FSSL:buy",
-   "headline": "FSSL: Chandler Gregory P (director) bought $70,250 \u2014 grew their own stake 104%",
+   "key": "PYYX:buy",
+   "headline": "PYYX: Owl Creek Asset Management, L.P. (10% owner) bought $1.7M \u2014 1.39% of the whole company (institution)",
    "reasons": [
-    "grew their own stake 104%"
+    "1.39% of the whole company (institution)"
    ],
    "insiders": [
-    "Chandler Gregory P"
+    "Owl Creek Asset Management, L.P."
    ],
-   "totalValue": 70250.0,
-   "ticker": "FSSL",
-   "side": "buy"
-  },
-  {
-   "key": "XTIA:buy",
-   "headline": "XTIA: Evans Allan Thomas (director) bought $99,000 \u2014 0.18% of the whole company",
-   "reasons": [
-    "0.18% of the whole company",
-    "grew their own stake 50%"
-   ],
-   "insiders": [
-    "Evans Allan Thomas"
-   ],
-   "totalValue": 99000.0,
-   "ticker": "XTIA",
+   "totalValue": 1738031.71,
+   "ticker": "PYYX",
    "side": "buy"
   }
  ]
