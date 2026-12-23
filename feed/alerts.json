@@ -1,13 +1,12 @@
 {
- "generatedAt": "2026-12-22T22:17:04.464446+00:00",
+ "generatedAt": "2026-12-23T02:46:22.459165+00:00",
  "count": 8,
  "alerts": [
   {
    "key": "UBCP:buy",
-   "headline": "UBCP: 7 insiders bought $310,753 \u2014 0.34% of the company",
+   "headline": "UBCP: 7 insiders bought $155,376 \u2014 0.17% of the company",
    "reasons": [
     "7 insiders bought within days",
-    "0.13% of the whole company",
     "7 insiders buying"
    ],
    "insiders": [
@@ -19,7 +18,7 @@
     "Glessner Gary W",
     "HOOPINGARNER JOHN M"
    ],
-   "totalValue": 310753.0,
+   "totalValue": 155376.5,
    "ticker": "UBCP",
    "side": "buy"
   },
@@ -39,6 +38,38 @@
    "side": "buy"
   },
   {
+   "key": "JUSH:buy",
+   "headline": "JUSH: 3 insiders bought $217,908 \u2014 0.23% of the company",
+   "reasons": [
+    "3 insiders bought within days",
+    "0.19% of the whole company",
+    "3 insiders buying"
+   ],
+   "insiders": [
+    "Barack Louis Jon",
+    "Cacioppo James",
+    "MOSIER MICHELLE O"
+   ],
+   "totalValue": 217908.0,
+   "ticker": "JUSH",
+   "side": "buy"
+  },
+  {
+   "key": "NNI:buy",
+   "headline": "NNI: Dunlap Michael S (Executive Chairman of Board) bought $171.2M \u2014 4.42% of the whole company",
+   "reasons": [
+    "4.42% of the whole company",
+    "new position from senior management",
+    "$171.2M from the Executive Chairman of Board"
+   ],
+   "insiders": [
+    "DUNLAP MICHAEL S"
+   ],
+   "totalValue": 171184263.6525,
+   "ticker": "NNI",
+   "side": "buy"
+  },
+  {
    "key": "XZO:buy",
    "headline": "XZO: 3 insiders bought $453,747 \u2014 0.04% of the company",
    "reasons": [
@@ -55,21 +86,6 @@
    "side": "buy"
   },
   {
-   "key": "BBT:buy",
-   "headline": "BBT: 2 insiders bought $54,055 \u2014 0.00% of the company",
-   "reasons": [
-    "2 insiders bought within days",
-    "grew their own stake 326%"
-   ],
-   "insiders": [
-    "Hill Willard I JR",
-    "Rosengren Eric S"
-   ],
-   "totalValue": 54055.0,
-   "ticker": "BBT",
-   "side": "buy"
-  },
-  {
    "key": "MFM:buy",
    "headline": "MFM: JPMorgan Chase Bank, N.A. (10% owner) bought $60.0M \u2014 30.10% of the whole company (institution)",
    "reasons": [
@@ -80,6 +96,21 @@
    ],
    "totalValue": 60000000.0,
    "ticker": "MFM",
+   "side": "buy"
+  },
+  {
+   "key": "VRA:buy",
+   "headline": "VRA: 2 insiders bought $131,317 \u2014 0.09% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "grew their own stake 80%"
+   ],
+   "insiders": [
+    "Brockman Ivan",
+    "Meslow Andrew"
+   ],
+   "totalValue": 131317.18,
+   "ticker": "VRA",
    "side": "buy"
   },
   {
@@ -94,32 +125,6 @@
    ],
    "totalValue": 2500000.0,
    "ticker": "OPTU",
-   "side": "buy"
-  },
-  {
-   "key": "KOD:buy",
-   "headline": "KOD: Baker Bros. Advisors Lp (director) bought $163.8M \u2014 1.86% of the whole company (institution)",
-   "reasons": [
-    "1.86% of the whole company (institution)"
-   ],
-   "insiders": [
-    "BAKER BROS. ADVISORS LP"
-   ],
-   "totalValue": 163800000.0,
-   "ticker": "KOD",
-   "side": "buy"
-  },
-  {
-   "key": "PYYX:buy",
-   "headline": "PYYX: Owl Creek Asset Management, L.P. (10% owner) bought $1.7M \u2014 1.39% of the whole company (institution)",
-   "reasons": [
-    "1.39% of the whole company (institution)"
-   ],
-   "insiders": [
-    "Owl Creek Asset Management, L.P."
-   ],
-   "totalValue": 1738031.71,
-   "ticker": "PYYX",
    "side": "buy"
   }
  ]
