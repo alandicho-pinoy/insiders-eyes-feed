@@ -1,12 +1,13 @@
 {
- "generatedAt": "2026-12-23T15:15:37.284891+00:00",
+ "generatedAt": "2026-12-23T22:16:16.047155+00:00",
  "count": 8,
  "alerts": [
   {
    "key": "UBCP:buy",
-   "headline": "UBCP: 7 insiders bought $155,376 \u2014 0.17% of the company",
+   "headline": "UBCP: 7 insiders bought $310,753 \u2014 0.34% of the company",
    "reasons": [
     "7 insiders bought within days",
+    "0.13% of the whole company",
     "7 insiders buying"
    ],
    "insiders": [
@@ -18,22 +19,22 @@
     "Glessner Gary W",
     "HOOPINGARNER JOHN M"
    ],
-   "totalValue": 155376.5,
+   "totalValue": 310753.0,
    "ticker": "UBCP",
    "side": "buy"
   },
   {
    "key": "KNOP:buy",
-   "headline": "KNOP: Seglem Trygve (director) bought $50.5M \u2014 12.31% of the whole company",
+   "headline": "KNOP: Seglem Trygve (director) bought $100.9M \u2014 24.62% of the whole company",
    "reasons": [
-    "12.31% of the whole company",
-    "grew their own stake 32%",
+    "24.62% of the whole company",
+    "grew their own stake 96%",
     "now owns 47.7% of the company"
    ],
    "insiders": [
     "Seglem Trygve"
    ],
-   "totalValue": 50455300.0,
+   "totalValue": 100910600.0,
    "ticker": "KNOP",
    "side": "buy"
   },
@@ -69,31 +70,34 @@
    "side": "buy"
   },
   {
-   "key": "BBT:buy",
-   "headline": "BBT: 2 insiders bought $54,055 \u2014 0.00% of the company",
+   "key": "OPTU:buy",
+   "headline": "OPTU: Subin Neil S (10% owner) bought $5.0M \u2014 2.95% of the whole company",
    "reasons": [
-    "2 insiders bought within days",
-    "grew their own stake 326%"
+    "2.95% of the whole company",
+    "grew their own stake 59%",
+    "now owns 7.1% of the company"
    ],
    "insiders": [
-    "Hill Willard I JR",
-    "Rosengren Eric S"
+    "SUBIN NEIL S"
    ],
-   "totalValue": 54055.0,
-   "ticker": "BBT",
+   "totalValue": 5000000.0,
+   "ticker": "OPTU",
    "side": "buy"
   },
   {
-   "key": "MFM:buy",
-   "headline": "MFM: JPMorgan Chase Bank, N.A. (10% owner) bought $60.0M \u2014 30.10% of the whole company (institution)",
+   "key": "GLNG:buy",
+   "headline": "GLNG: 2 insiders bought $5.2M \u2014 0.12% of the company",
    "reasons": [
-    "30.10% of the whole company (institution)"
+    "2 insiders bought within days",
+    "0.10% of the whole company",
+    "grew their own stake 47%"
    ],
    "insiders": [
-    "JPMorgan Chase Bank, N.A."
+    "Staubo Karl Fredrik",
+    "Troim Tor Olav"
    ],
-   "totalValue": 60000000.0,
-   "ticker": "MFM",
+   "totalValue": 5197000.0,
+   "ticker": "GLNG",
    "side": "buy"
   },
   {
@@ -112,17 +116,17 @@
    "side": "buy"
   },
   {
-   "key": "OPTU:buy",
-   "headline": "OPTU: Subin Neil S (10% owner) bought $2.5M \u2014 1.47% of the whole company",
+   "key": "TROX:buy",
+   "headline": "TROX: Srivisal John (SVP, Chief Financial Officer) bought $593,470 \u2014 0.20% of the whole company",
    "reasons": [
-    "1.47% of the whole company",
-    "now owns 7.1% of the company"
+    "0.20% of the whole company",
+    "grew their own stake 239%"
    ],
    "insiders": [
-    "SUBIN NEIL S"
+    "Srivisal John"
    ],
-   "totalValue": 2500000.0,
-   "ticker": "OPTU",
+   "totalValue": 593470.0,
+   "ticker": "TROX",
    "side": "buy"
   }
  ]
