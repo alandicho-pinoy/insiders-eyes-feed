@@ -1,5 +1,121 @@
 {
- "generatedAt": "2026-12-24T15:15:03.389580+00:00",
- "count": 0,
- "alerts": []
+ "generatedAt": "2026-12-24T22:15:27.580734+00:00",
+ "count": 8,
+ "alerts": [
+  {
+   "key": "PRLD:buy",
+   "headline": "PRLD: 2 insiders bought $16.0M \u2014 4.26% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "2.13% of the whole company",
+    "now owns 14.5% of the company",
+    "2.13% of the whole company (institution)"
+   ],
+   "insiders": [
+    "Bonita David P",
+    "ORBIMED ADVISORS LLC"
+   ],
+   "totalValue": 16000000.0,
+   "ticker": "PRLD",
+   "side": "buy"
+  },
+  {
+   "key": "GLNG:buy",
+   "headline": "GLNG: 2 insiders bought $5.2M \u2014 0.12% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "0.10% of the whole company",
+    "grew their own stake 47%"
+   ],
+   "insiders": [
+    "Staubo Karl Fredrik",
+    "Troim Tor Olav"
+   ],
+   "totalValue": 5197000.0,
+   "ticker": "GLNG",
+   "side": "buy"
+  },
+  {
+   "key": "ESOA:buy",
+   "headline": "ESOA: 2 family members bought $966,001 \u2014 0.61% of the company",
+   "reasons": [
+    "2 family members bought within days",
+    "0.55% of the whole company",
+    "now owns 7.0% of the company"
+   ],
+   "insiders": [
+    "REYNOLDS DOUGLAS V",
+    "REYNOLDS MARSHALL T"
+   ],
+   "totalValue": 966001.0,
+   "ticker": "ESOA",
+   "side": "buy"
+  },
+  {
+   "key": "GLSI:buy",
+   "headline": "GLSI: Hallock Kenneth (CEO and CFO) bought $999,995 \u2014 0.44% of the whole company",
+   "reasons": [
+    "0.44% of the whole company"
+   ],
+   "insiders": [
+    "Hallock Kenneth"
+   ],
+   "totalValue": 999995.25,
+   "ticker": "GLSI",
+   "side": "buy"
+  },
+  {
+   "key": "APEI:buy",
+   "headline": "APEI: 325 Capital Llc (insider) bought $6.5M \u2014 0.75% of the whole company (institution)",
+   "reasons": [
+    "0.75% of the whole company (institution)"
+   ],
+   "insiders": [
+    "325 CAPITAL LLC"
+   ],
+   "totalValue": 6477384.38,
+   "ticker": "APEI",
+   "side": "buy"
+  },
+  {
+   "key": "BPRE:buy",
+   "headline": "BPRE: Kamfar Ramin (director) bought $2.5M \u2014 0.15% of the whole company",
+   "reasons": [
+    "0.15% of the whole company"
+   ],
+   "insiders": [
+    "KAMFAR RAMIN"
+   ],
+   "totalValue": 2482805.5,
+   "ticker": "BPRE",
+   "side": "buy"
+  },
+  {
+   "key": "LENZ:buy",
+   "headline": "LENZ: Leonard Braden Michael (10% owner) bought $171,958 \u2014 0.20% of the whole company",
+   "reasons": [
+    "0.20% of the whole company",
+    "now owns 13.9% of the company"
+   ],
+   "insiders": [
+    "Leonard Braden Michael"
+   ],
+   "totalValue": 171957.5301,
+   "ticker": "LENZ",
+   "side": "buy"
+  },
+  {
+   "key": "MPTI:buy",
+   "headline": "MPTI: LaPenta Robert V Jr (director) bought $33,490 \u2014 grew their own stake 37%",
+   "reasons": [
+    "grew their own stake 37%"
+   ],
+   "insiders": [
+    "LaPenta Robert V Jr"
+   ],
+   "totalValue": 33490.0,
+   "ticker": "MPTI",
+   "side": "buy"
+  }
+ ]
 }
