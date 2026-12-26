@@ -1,78 +1,7 @@
 {
- "generatedAt": "2026-12-26T02:45:11.701493+00:00",
+ "generatedAt": "2026-12-26T15:15:09.516151+00:00",
  "count": 8,
  "alerts": [
-  {
-   "key": "UBCP:buy",
-   "headline": "UBCP: 7 insiders bought $155,376 \u2014 0.17% of the company",
-   "reasons": [
-    "7 insiders bought within days",
-    "7 insiders buying"
-   ],
-   "insiders": [
-    "Ball Erin S",
-    "Branstetter Matthew Fredrick",
-    "Clark Jonathan CHASE",
-    "EVERSON SCOTT A",
-    "GREENWOOD RANDALL M",
-    "Glessner Gary W",
-    "HOOPINGARNER JOHN M"
-   ],
-   "totalValue": 155376.5,
-   "ticker": "UBCP",
-   "side": "buy"
-  },
-  {
-   "key": "JUSH:buy",
-   "headline": "JUSH: 3 insiders bought $340,908 \u2014 0.65% of the company",
-   "reasons": [
-    "3 insiders bought within days",
-    "0.57% of the whole company",
-    "3 insiders buying"
-   ],
-   "insiders": [
-    "Barack Louis Jon",
-    "Cacioppo James",
-    "MOSIER MICHELLE O"
-   ],
-   "totalValue": 340908.0,
-   "ticker": "JUSH",
-   "side": "buy"
-  },
-  {
-   "key": "ESOA:buy",
-   "headline": "ESOA: 3 insiders bought $994,392 \u2014 0.63% of the company",
-   "reasons": [
-    "3 insiders bought within days",
-    "0.55% of the whole company",
-    "3 insiders buying",
-    "now owns 7.0% of the company"
-   ],
-   "insiders": [
-    "Farrell Patrick J",
-    "REYNOLDS DOUGLAS V",
-    "REYNOLDS MARSHALL T"
-   ],
-   "totalValue": 994391.75,
-   "ticker": "ESOA",
-   "side": "buy"
-  },
-  {
-   "key": "XZO:buy",
-   "headline": "XZO: 3 insiders bought $453,747 \u2014 0.04% of the company",
-   "reasons": [
-    "3 insiders bought within days",
-    "3 insiders buying"
-   ],
-   "insiders": [
-    "Baker Brook Armstrong",
-    "Bulku Suela",
-    "Mitchell Kevin Andrew"
-   ],
-   "totalValue": 453747.0,
-   "ticker": "XZO",
-   "side": "buy"
-  },
   {
    "key": "PRLD:buy",
    "headline": "PRLD: 2 insiders bought $16.0M \u2014 4.26% of the company",
@@ -107,16 +36,19 @@
    "side": "buy"
   },
   {
-   "key": "KOD:buy",
-   "headline": "KOD: Baker Bros. Advisors Lp (director) bought $163.8M \u2014 2.07% of the whole company (institution)",
+   "key": "ESOA:buy",
+   "headline": "ESOA: 2 family members bought $966,001 \u2014 0.61% of the company",
    "reasons": [
-    "2.07% of the whole company (institution)"
+    "2 family members bought within days",
+    "0.55% of the whole company",
+    "now owns 7.0% of the company"
    ],
    "insiders": [
-    "BAKER BROS. ADVISORS LP"
+    "REYNOLDS DOUGLAS V",
+    "REYNOLDS MARSHALL T"
    ],
-   "totalValue": 163800000.0,
-   "ticker": "KOD",
+   "totalValue": 966001.0,
+   "ticker": "ESOA",
    "side": "buy"
   },
   {
@@ -130,6 +62,59 @@
    ],
    "totalValue": 999995.25,
    "ticker": "GLSI",
+   "side": "buy"
+  },
+  {
+   "key": "APEI:buy",
+   "headline": "APEI: 325 Capital Llc (insider) bought $6.5M \u2014 0.75% of the whole company (institution)",
+   "reasons": [
+    "0.75% of the whole company (institution)"
+   ],
+   "insiders": [
+    "325 CAPITAL LLC"
+   ],
+   "totalValue": 6477384.38,
+   "ticker": "APEI",
+   "side": "buy"
+  },
+  {
+   "key": "BPRE:buy",
+   "headline": "BPRE: Kamfar Ramin (director) bought $2.5M \u2014 0.15% of the whole company",
+   "reasons": [
+    "0.15% of the whole company"
+   ],
+   "insiders": [
+    "KAMFAR RAMIN"
+   ],
+   "totalValue": 2482805.5,
+   "ticker": "BPRE",
+   "side": "buy"
+  },
+  {
+   "key": "JUSH:buy",
+   "headline": "JUSH: Cacioppo James (Chief Executive Officer) bought $123,000 \u2014 0.23% of the whole company",
+   "reasons": [
+    "0.23% of the whole company"
+   ],
+   "insiders": [
+    "Cacioppo James"
+   ],
+   "totalValue": 123000.0,
+   "ticker": "JUSH",
+   "side": "buy"
+  },
+  {
+   "key": "LENZ:buy",
+   "headline": "LENZ: Leonard Braden Michael (10% owner) bought $171,958 \u2014 0.20% of the whole company",
+   "reasons": [
+    "0.20% of the whole company",
+    "now owns 13.9% of the company"
+   ],
+   "insiders": [
+    "Leonard Braden Michael"
+   ],
+   "totalValue": 171957.5301,
+   "ticker": "LENZ",
    "side": "buy"
   }
  ]
