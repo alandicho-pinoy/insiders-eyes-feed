@@ -1,5 +1,86 @@
 {
- "generatedAt": "2026-12-28T15:15:21.732396+00:00",
- "count": 0,
- "alerts": []
+ "generatedAt": "2026-12-28T22:15:22.188563+00:00",
+ "count": 6,
+ "alerts": [
+  {
+   "key": "DMAC:buy",
+   "headline": "DMAC: Trill Ab (10% owner) bought $12.5M \u2014 2.30% of the whole company",
+   "reasons": [
+    "2.30% of the whole company",
+    "now owns 16.1% of the company"
+   ],
+   "insiders": [
+    "TRILL AB"
+   ],
+   "totalValue": 12461250.0,
+   "ticker": "DMAC",
+   "side": "buy"
+  },
+  {
+   "key": "MITT:buy",
+   "headline": "MITT: Smith Nicholas P (Chief Investment Officer) bought $792,756 \u2014 0.61% of the whole company",
+   "reasons": [
+    "0.61% of the whole company",
+    "grew their own stake 110%"
+   ],
+   "insiders": [
+    "Smith Nicholas P"
+   ],
+   "totalValue": 792756.0,
+   "ticker": "MITT",
+   "side": "buy"
+  },
+  {
+   "key": "XIVYX:buy",
+   "headline": "XIVYX: O'Neil Brian Stephen (director) bought $170,673 \u2014 grew their own stake 136%",
+   "reasons": [
+    "grew their own stake 136%"
+   ],
+   "insiders": [
+    "O'Neil Brian Stephen"
+   ],
+   "totalValue": 170672.70472,
+   "ticker": "XIVYX",
+   "side": "buy"
+  },
+  {
+   "key": "XRN:buy",
+   "headline": "XRN: Hawkins Philip L (director) bought $113,962 \u2014 grew their own stake 98%",
+   "reasons": [
+    "grew their own stake 98%"
+   ],
+   "insiders": [
+    "HAWKINS PHILIP L"
+   ],
+   "totalValue": 113962.2,
+   "ticker": "XRN",
+   "side": "buy"
+  },
+  {
+   "key": "TEAM:buy",
+   "headline": "TEAM: Cannon-Brookes Michael (CEO, Co-Founder) bought $3.4M \u2014 $3.4M from the CEO, Co-Founder",
+   "reasons": [
+    "$3.4M from the CEO, Co-Founder"
+   ],
+   "insiders": [
+    "Cannon-Brookes Michael"
+   ],
+   "totalValue": 3402644.5175,
+   "ticker": "TEAM",
+   "side": "buy"
+  },
+  {
+   "key": "MXF:buy",
+   "headline": "MXF: Saba Capital Management, L.P. (10% owner) bought $139,558 \u2014 now owns 21.6% of the company (institution)",
+   "reasons": [
+    "now owns 21.6% of the company (institution)"
+   ],
+   "insiders": [
+    "Saba Capital Management, L.P."
+   ],
+   "totalValue": 139558.42,
+   "ticker": "MXF",
+   "side": "buy"
+  }
+ ]
 }
