@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T02:46:33.664807+00:00",
+ "generatedAt": "2026-12-29T15:15:22.290739+00:00",
  "count": 8,
  "alerts": [
   {
@@ -17,18 +17,16 @@
    "side": "buy"
   },
   {
-   "key": "UA:buy",
-   "headline": "UA: Watsa V Prem Et Al (10% owner) bought $29.4M \u2014 1.69% of the company",
+   "key": "UTI:buy",
+   "headline": "UTI: Coliseum Capital Management, LLC (director) bought $50.5M \u2014 3.39% of the whole company (institution)",
    "reasons": [
-    "1.34% of the whole company",
-    "now owns 11.5% of the company",
-    "0.35% of the whole company"
+    "3.39% of the whole company (institution)"
    ],
    "insiders": [
-    "WATSA V PREM ET AL"
+    "Coliseum Capital Management, LLC"
    ],
-   "totalValue": 29356432.47,
-   "ticker": "UA",
+   "totalValue": 50487776.757,
+   "ticker": "UTI",
    "side": "buy"
   },
   {
@@ -43,32 +41,6 @@
    ],
    "totalValue": 792756.0,
    "ticker": "MITT",
-   "side": "buy"
-  },
-  {
-   "key": "UTI:buy",
-   "headline": "UTI: Coliseum Capital Management, LLC (director) bought $25.2M \u2014 1.70% of the whole company (institution)",
-   "reasons": [
-    "1.70% of the whole company (institution)"
-   ],
-   "insiders": [
-    "Coliseum Capital Management, LLC"
-   ],
-   "totalValue": 25243888.3785,
-   "ticker": "UTI",
-   "side": "buy"
-  },
-  {
-   "key": "BNC:buy",
-   "headline": "BNC: YZILabs Management Ltd. (10% owner) bought $2.8M \u2014 1.98% of the whole company (institution)",
-   "reasons": [
-    "1.98% of the whole company (institution)"
-   ],
-   "insiders": [
-    "YZILabs Management Ltd."
-   ],
-   "totalValue": 2797453.077,
-   "ticker": "BNC",
    "side": "buy"
   },
   {
@@ -108,6 +80,33 @@
    ],
    "totalValue": 435871.61,
    "ticker": "BBCI",
+   "side": "buy"
+  },
+  {
+   "key": "GEMI:buy",
+   "headline": "GEMI: Winklevoss Capital Fund, LLC (director) bought $1.5M \u2014 0.85% of the whole company (institution)",
+   "reasons": [
+    "0.85% of the whole company (institution)"
+   ],
+   "insiders": [
+    "Winklevoss Capital Fund, LLC"
+   ],
+   "totalValue": 1479327.5,
+   "ticker": "GEMI",
+   "side": "buy"
+  },
+  {
+   "key": "MDXG:buy",
+   "headline": "MDXG: Capper Joseph H (Chief Executive Officer) bought $958,371 \u2014 0.19% of the whole company",
+   "reasons": [
+    "0.19% of the whole company",
+    "grew their own stake 32%"
+   ],
+   "insiders": [
+    "Capper Joseph H"
+   ],
+   "totalValue": 958371.15,
+   "ticker": "MDXG",
    "side": "buy"
   }
  ]
