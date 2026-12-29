@@ -1,19 +1,22 @@
 {
- "generatedAt": "2026-12-29T15:15:22.290739+00:00",
+ "generatedAt": "2026-12-29T22:15:29.683788+00:00",
  "count": 8,
  "alerts": [
   {
-   "key": "DMAC:buy",
-   "headline": "DMAC: Trill Ab (10% owner) bought $12.5M \u2014 2.30% of the whole company",
+   "key": "MITT:buy",
+   "headline": "MITT: 2 insiders bought $1.2M \u2014 0.95% of the company",
    "reasons": [
-    "2.30% of the whole company",
-    "now owns 16.1% of the company"
+    "2 insiders bought within days",
+    "0.34% of the whole company",
+    "grew their own stake 27%",
+    "0.61% of the whole company"
    ],
    "insiders": [
-    "TRILL AB"
+    "Durkin Thomas",
+    "Smith Nicholas P"
    ],
-   "totalValue": 12461250.0,
-   "ticker": "DMAC",
+   "totalValue": 1240756.0,
+   "ticker": "MITT",
    "side": "buy"
   },
   {
@@ -27,33 +30,6 @@
    ],
    "totalValue": 50487776.757,
    "ticker": "UTI",
-   "side": "buy"
-  },
-  {
-   "key": "MITT:buy",
-   "headline": "MITT: Smith Nicholas P (Chief Investment Officer) bought $792,756 \u2014 0.61% of the whole company",
-   "reasons": [
-    "0.61% of the whole company",
-    "grew their own stake 110%"
-   ],
-   "insiders": [
-    "Smith Nicholas P"
-   ],
-   "totalValue": 792756.0,
-   "ticker": "MITT",
-   "side": "buy"
-  },
-  {
-   "key": "XIVYX:buy",
-   "headline": "XIVYX: O'Neil Brian Stephen (director) bought $170,673 \u2014 grew their own stake 136%",
-   "reasons": [
-    "grew their own stake 136%"
-   ],
-   "insiders": [
-    "O'Neil Brian Stephen"
-   ],
-   "totalValue": 170672.70472,
-   "ticker": "XIVYX",
    "side": "buy"
   },
   {
@@ -107,6 +83,33 @@
    ],
    "totalValue": 958371.15,
    "ticker": "MDXG",
+   "side": "buy"
+  },
+  {
+   "key": "LX:buy",
+   "headline": "LX: Xiao Wenjie (Chief Executive Officer) bought $176,133 \u2014 0.11% of the whole company",
+   "reasons": [
+    "0.11% of the whole company",
+    "now owns 5.0% of the company"
+   ],
+   "insiders": [
+    "Xiao Wenjie"
+   ],
+   "totalValue": 176132.859,
+   "ticker": "LX",
+   "side": "buy"
+  },
+  {
+   "key": "TEAM:buy",
+   "headline": "TEAM: Cannon-Brookes Michael (CEO, Co-Founder) bought $1.7M \u2014 $1.7M from the CEO, Co-Founder",
+   "reasons": [
+    "$1.7M from the CEO, Co-Founder"
+   ],
+   "insiders": [
+    "Cannon-Brookes Michael"
+   ],
+   "totalValue": 1681884.4063,
+   "ticker": "TEAM",
    "side": "buy"
   }
  ]
