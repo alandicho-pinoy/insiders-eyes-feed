@@ -1,74 +1,75 @@
 {
- "generatedAt": "2026-12-29T22:15:29.683788+00:00",
+ "generatedAt": "2026-12-30T02:45:45.376586+00:00",
  "count": 8,
  "alerts": [
   {
    "key": "MITT:buy",
-   "headline": "MITT: 2 insiders bought $1.2M \u2014 0.95% of the company",
+   "headline": "MITT: 2 insiders bought $2.0M \u2014 1.55% of the company",
    "reasons": [
     "2 insiders bought within days",
     "0.34% of the whole company",
     "grew their own stake 27%",
-    "0.61% of the whole company"
+    "1.21% of the whole company"
    ],
    "insiders": [
     "Durkin Thomas",
     "Smith Nicholas P"
    ],
-   "totalValue": 1240756.0,
+   "totalValue": 2033512.0,
    "ticker": "MITT",
    "side": "buy"
   },
   {
-   "key": "UTI:buy",
-   "headline": "UTI: Coliseum Capital Management, LLC (director) bought $50.5M \u2014 3.39% of the whole company (institution)",
+   "key": "DMAC:buy",
+   "headline": "DMAC: Trill Ab (10% owner) bought $12.5M \u2014 2.30% of the whole company",
    "reasons": [
-    "3.39% of the whole company (institution)"
+    "2.30% of the whole company",
+    "now owns 16.1% of the company"
    ],
    "insiders": [
-    "Coliseum Capital Management, LLC"
+    "TRILL AB"
    ],
-   "totalValue": 50487776.757,
-   "ticker": "UTI",
-   "side": "buy"
-  },
-  {
-   "key": "XRN:buy",
-   "headline": "XRN: Hawkins Philip L (director) bought $113,962 \u2014 grew their own stake 98%",
-   "reasons": [
-    "grew their own stake 98%"
-   ],
-   "insiders": [
-    "HAWKINS PHILIP L"
-   ],
-   "totalValue": 113962.2,
-   "ticker": "XRN",
+   "totalValue": 12461250.0,
+   "ticker": "DMAC",
    "side": "buy"
   },
   {
    "key": "BBCI:buy",
-   "headline": "BBCI: Loo See Yuen (Chief Executive Officer) bought $435,872 \u2014 0.43% of the whole company",
+   "headline": "BBCI: Loo See Yuen (Chief Executive Officer) bought $871,743 \u2014 0.85% of the whole company",
    "reasons": [
-    "0.43% of the whole company"
+    "0.85% of the whole company"
    ],
    "insiders": [
     "LOO SEE YUEN"
    ],
-   "totalValue": 435871.61,
+   "totalValue": 871743.22,
    "ticker": "BBCI",
    "side": "buy"
   },
   {
-   "key": "GEMI:buy",
-   "headline": "GEMI: Winklevoss Capital Fund, LLC (director) bought $1.5M \u2014 0.85% of the whole company (institution)",
+   "key": "XIVYX:buy",
+   "headline": "XIVYX: O'Neil Brian Stephen (director) bought $170,673 \u2014 grew their own stake 136%",
    "reasons": [
-    "0.85% of the whole company (institution)"
+    "grew their own stake 136%"
    ],
    "insiders": [
-    "Winklevoss Capital Fund, LLC"
+    "O'Neil Brian Stephen"
    ],
-   "totalValue": 1479327.5,
-   "ticker": "GEMI",
+   "totalValue": 170672.70472,
+   "ticker": "XIVYX",
+   "side": "buy"
+  },
+  {
+   "key": "XRPN:buy",
+   "headline": "XRPN: SBI Holdings USA, Inc. (10% owner) bought $4.3M \u2014 1.01% of the whole company (institution)",
+   "reasons": [
+    "1.01% of the whole company (institution)"
+   ],
+   "insiders": [
+    "SBI Holdings USA, Inc."
+   ],
+   "totalValue": 4306954.644,
+   "ticker": "XRPN",
    "side": "buy"
   },
   {
@@ -86,30 +87,29 @@
    "side": "buy"
   },
   {
-   "key": "LX:buy",
-   "headline": "LX: Xiao Wenjie (Chief Executive Officer) bought $176,133 \u2014 0.11% of the whole company",
-   "reasons": [
-    "0.11% of the whole company",
-    "now owns 5.0% of the company"
-   ],
-   "insiders": [
-    "Xiao Wenjie"
-   ],
-   "totalValue": 176132.859,
-   "ticker": "LX",
-   "side": "buy"
-  },
-  {
    "key": "TEAM:buy",
-   "headline": "TEAM: Cannon-Brookes Michael (CEO, Co-Founder) bought $1.7M \u2014 $1.7M from the CEO, Co-Founder",
+   "headline": "TEAM: Cannon-Brookes Michael (CEO, Co-Founder) bought $5.1M \u2014 $5.1M from the CEO, Co-Founder",
    "reasons": [
-    "$1.7M from the CEO, Co-Founder"
+    "$5.1M from the CEO, Co-Founder"
    ],
    "insiders": [
     "Cannon-Brookes Michael"
    ],
-   "totalValue": 1681884.4063,
+   "totalValue": 5084528.9238,
    "ticker": "TEAM",
+   "side": "buy"
+  },
+  {
+   "key": "ABEO:buy",
+   "headline": "ABEO: Funicular Funds, LP (10% owner) bought $463,231 \u2014 0.26% of the whole company (institution)",
+   "reasons": [
+    "0.26% of the whole company (institution)"
+   ],
+   "insiders": [
+    "Funicular Funds, LP"
+   ],
+   "totalValue": 463230.7943,
+   "ticker": "ABEO",
    "side": "buy"
   }
  ]
