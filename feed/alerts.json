@@ -1,5 +1,116 @@
 {
- "generatedAt": "2026-12-30T15:15:02.255973+00:00",
- "count": 0,
- "alerts": []
+ "generatedAt": "2026-12-30T22:16:38.087267+00:00",
+ "count": 8,
+ "alerts": [
+  {
+   "key": "DMAC:buy",
+   "headline": "DMAC: Trill Ab (10% owner) bought $12.5M \u2014 2.30% of the whole company",
+   "reasons": [
+    "2.30% of the whole company",
+    "now owns 16.1% of the company"
+   ],
+   "insiders": [
+    "TRILL AB"
+   ],
+   "totalValue": 12461250.0,
+   "ticker": "DMAC",
+   "side": "buy"
+  },
+  {
+   "key": "FUND:buy",
+   "headline": "FUND: George W Whitney (director) bought $4.8M \u2014 1.88% of the whole company",
+   "reasons": [
+    "1.88% of the whole company",
+    "now owns 27.9% of the company"
+   ],
+   "insiders": [
+    "GEORGE W WHITNEY"
+   ],
+   "totalValue": 4808173.72,
+   "ticker": "FUND",
+   "side": "buy"
+  },
+  {
+   "key": "BORR:buy",
+   "headline": "BORR: Troim Tor Olav (director) bought $18.2M \u2014 1.22% of the whole company",
+   "reasons": [
+    "1.22% of the whole company",
+    "now owns 17.7% of the company"
+   ],
+   "insiders": [
+    "Troim Tor Olav"
+   ],
+   "totalValue": 18200000.0,
+   "ticker": "BORR",
+   "side": "buy"
+  },
+  {
+   "key": "VRNO:buy",
+   "headline": "VRNO: Archos George Peter (CEO, President) bought $1.3M \u2014 0.96% of the whole company",
+   "reasons": [
+    "0.96% of the whole company",
+    "now owns 5.5% of the company",
+    "$1.3M from the CEO, President"
+   ],
+   "insiders": [
+    "Archos George Peter"
+   ],
+   "totalValue": 1285000.0,
+   "ticker": "VRNO",
+   "side": "buy"
+  },
+  {
+   "key": "OFG:buy",
+   "headline": "OFG: Garcia Rodriguez Roberto (director) bought $79,574 \u2014 grew their own stake 585%",
+   "reasons": [
+    "grew their own stake 585%"
+   ],
+   "insiders": [
+    "Garcia Rodriguez Roberto"
+   ],
+   "totalValue": 79574.4,
+   "ticker": "OFG",
+   "side": "buy"
+  },
+  {
+   "key": "SDHY:buy",
+   "headline": "SDHY: Cignarella Robert (insider) bought $668,331 \u2014 0.18% of the whole company",
+   "reasons": [
+    "0.18% of the whole company",
+    "grew their own stake 129%"
+   ],
+   "insiders": [
+    "Cignarella Robert"
+   ],
+   "totalValue": 668331.0,
+   "ticker": "SDHY",
+   "side": "buy"
+  },
+  {
+   "key": "STRL:buy",
+   "headline": "STRL: Rose B Andrew (director) bought $296,607 \u2014 grew their own stake 153%",
+   "reasons": [
+    "grew their own stake 153%"
+   ],
+   "insiders": [
+    "ROSE B ANDREW"
+   ],
+   "totalValue": 296606.8,
+   "ticker": "STRL",
+   "side": "buy"
+  },
+  {
+   "key": "XIVYX:buy",
+   "headline": "XIVYX: O'Neil Brian Stephen (director) bought $170,673 \u2014 grew their own stake 136%",
+   "reasons": [
+    "grew their own stake 136%"
+   ],
+   "insiders": [
+    "O'Neil Brian Stephen"
+   ],
+   "totalValue": 170672.70472,
+   "ticker": "XIVYX",
+   "side": "buy"
+  }
+ ]
 }
