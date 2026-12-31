@@ -1,19 +1,52 @@
 {
- "generatedAt": "2026-12-30T22:16:38.087267+00:00",
+ "generatedAt": "2026-12-31T02:45:37.582955+00:00",
  "count": 8,
  "alerts": [
   {
    "key": "DMAC:buy",
-   "headline": "DMAC: Trill Ab (10% owner) bought $12.5M \u2014 2.30% of the whole company",
+   "headline": "DMAC: Trill Ab (10% owner) bought $24.9M \u2014 4.59% of the whole company",
    "reasons": [
-    "2.30% of the whole company",
+    "4.59% of the whole company",
+    "grew their own stake 43%",
     "now owns 16.1% of the company"
    ],
    "insiders": [
     "TRILL AB"
    ],
-   "totalValue": 12461250.0,
+   "totalValue": 24922500.0,
    "ticker": "DMAC",
+   "side": "buy"
+  },
+  {
+   "key": "UA:buy",
+   "headline": "UA: Watsa V Prem Et Al (10% owner) bought $58.7M \u2014 3.37% of the company",
+   "reasons": [
+    "2.68% of the whole company",
+    "grew their own stake 29%",
+    "now owns 11.5% of the company"
+   ],
+   "insiders": [
+    "WATSA V PREM ET AL"
+   ],
+   "totalValue": 58712864.94,
+   "ticker": "UA",
+   "side": "buy"
+  },
+  {
+   "key": "MITT:buy",
+   "headline": "MITT: 2 insiders bought $1.2M \u2014 0.95% of the company",
+   "reasons": [
+    "2 insiders bought within days",
+    "0.34% of the whole company",
+    "grew their own stake 27%",
+    "0.61% of the whole company"
+   ],
+   "insiders": [
+    "Durkin Thomas",
+    "Smith Nicholas P"
+   ],
+   "totalValue": 1240756.0,
+   "ticker": "MITT",
    "side": "buy"
   },
   {
@@ -31,6 +64,19 @@
    "side": "buy"
   },
   {
+   "key": "BNC:buy",
+   "headline": "BNC: YZILabs Management Ltd. (10% owner) bought $5.6M \u2014 4.28% of the whole company (institution)",
+   "reasons": [
+    "4.28% of the whole company (institution)"
+   ],
+   "insiders": [
+    "YZILabs Management Ltd."
+   ],
+   "totalValue": 5594906.154,
+   "ticker": "BNC",
+   "side": "buy"
+  },
+  {
    "key": "BORR:buy",
    "headline": "BORR: Troim Tor Olav (director) bought $18.2M \u2014 1.22% of the whole company",
    "reasons": [
@@ -45,71 +91,31 @@
    "side": "buy"
   },
   {
-   "key": "VRNO:buy",
-   "headline": "VRNO: Archos George Peter (CEO, President) bought $1.3M \u2014 0.96% of the whole company",
+   "key": "TPYTX:buy",
+   "headline": "TPYTX: 2 insiders bought $38,250",
    "reasons": [
-    "0.96% of the whole company",
-    "now owns 5.5% of the company",
-    "$1.3M from the CEO, President"
+    "2 insiders bought within days",
+    "grew their own stake 43%"
    ],
    "insiders": [
-    "Archos George Peter"
+    "Swell Michael",
+    "Tarica Andrew"
    ],
-   "totalValue": 1285000.0,
-   "ticker": "VRNO",
+   "totalValue": 38250.036,
+   "ticker": "TPYTX",
    "side": "buy"
   },
   {
-   "key": "OFG:buy",
-   "headline": "OFG: Garcia Rodriguez Roberto (director) bought $79,574 \u2014 grew their own stake 585%",
+   "key": "UTI:buy",
+   "headline": "UTI: Coliseum Capital Management, LLC (director) bought $25.2M \u2014 1.70% of the whole company (institution)",
    "reasons": [
-    "grew their own stake 585%"
+    "1.70% of the whole company (institution)"
    ],
    "insiders": [
-    "Garcia Rodriguez Roberto"
+    "Coliseum Capital Management, LLC"
    ],
-   "totalValue": 79574.4,
-   "ticker": "OFG",
-   "side": "buy"
-  },
-  {
-   "key": "SDHY:buy",
-   "headline": "SDHY: Cignarella Robert (insider) bought $668,331 \u2014 0.18% of the whole company",
-   "reasons": [
-    "0.18% of the whole company",
-    "grew their own stake 129%"
-   ],
-   "insiders": [
-    "Cignarella Robert"
-   ],
-   "totalValue": 668331.0,
-   "ticker": "SDHY",
-   "side": "buy"
-  },
-  {
-   "key": "STRL:buy",
-   "headline": "STRL: Rose B Andrew (director) bought $296,607 \u2014 grew their own stake 153%",
-   "reasons": [
-    "grew their own stake 153%"
-   ],
-   "insiders": [
-    "ROSE B ANDREW"
-   ],
-   "totalValue": 296606.8,
-   "ticker": "STRL",
-   "side": "buy"
-  },
-  {
-   "key": "XIVYX:buy",
-   "headline": "XIVYX: O'Neil Brian Stephen (director) bought $170,673 \u2014 grew their own stake 136%",
-   "reasons": [
-    "grew their own stake 136%"
-   ],
-   "insiders": [
-    "O'Neil Brian Stephen"
-   ],
-   "totalValue": 170672.70472,
-   "ticker": "XIVYX",
+   "totalValue": 25243888.3785,
+   "ticker": "UTI",
    "side": "buy"
   }
  ]
