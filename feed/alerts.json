@@ -1,52 +1,33 @@
 {
- "generatedAt": "2026-12-31T02:45:37.582955+00:00",
+ "generatedAt": "2026-12-31T15:15:44.809437+00:00",
  "count": 8,
  "alerts": [
   {
-   "key": "DMAC:buy",
-   "headline": "DMAC: Trill Ab (10% owner) bought $24.9M \u2014 4.59% of the whole company",
+   "key": "BORR:buy",
+   "headline": "BORR: Troim Tor Olav (director) bought $36.4M \u2014 2.43% of the whole company",
    "reasons": [
-    "4.59% of the whole company",
-    "grew their own stake 43%",
+    "2.43% of the whole company",
+    "now owns 17.7% of the company"
+   ],
+   "insiders": [
+    "Troim Tor Olav"
+   ],
+   "totalValue": 36400000.0,
+   "ticker": "BORR",
+   "side": "buy"
+  },
+  {
+   "key": "DMAC:buy",
+   "headline": "DMAC: Trill Ab (10% owner) bought $12.5M \u2014 2.30% of the whole company",
+   "reasons": [
+    "2.30% of the whole company",
     "now owns 16.1% of the company"
    ],
    "insiders": [
     "TRILL AB"
    ],
-   "totalValue": 24922500.0,
+   "totalValue": 12461250.0,
    "ticker": "DMAC",
-   "side": "buy"
-  },
-  {
-   "key": "UA:buy",
-   "headline": "UA: Watsa V Prem Et Al (10% owner) bought $58.7M \u2014 3.37% of the company",
-   "reasons": [
-    "2.68% of the whole company",
-    "grew their own stake 29%",
-    "now owns 11.5% of the company"
-   ],
-   "insiders": [
-    "WATSA V PREM ET AL"
-   ],
-   "totalValue": 58712864.94,
-   "ticker": "UA",
-   "side": "buy"
-  },
-  {
-   "key": "MITT:buy",
-   "headline": "MITT: 2 insiders bought $1.2M \u2014 0.95% of the company",
-   "reasons": [
-    "2 insiders bought within days",
-    "0.34% of the whole company",
-    "grew their own stake 27%",
-    "0.61% of the whole company"
-   ],
-   "insiders": [
-    "Durkin Thomas",
-    "Smith Nicholas P"
-   ],
-   "totalValue": 1240756.0,
-   "ticker": "MITT",
    "side": "buy"
   },
   {
@@ -64,58 +45,70 @@
    "side": "buy"
   },
   {
-   "key": "BNC:buy",
-   "headline": "BNC: YZILabs Management Ltd. (10% owner) bought $5.6M \u2014 4.28% of the whole company (institution)",
+   "key": "VRNO:buy",
+   "headline": "VRNO: Archos George Peter (CEO, President) bought $1.3M \u2014 0.96% of the whole company",
    "reasons": [
-    "4.28% of the whole company (institution)"
+    "0.96% of the whole company",
+    "now owns 5.5% of the company",
+    "$1.3M from the CEO, President"
    ],
    "insiders": [
-    "YZILabs Management Ltd."
+    "Archos George Peter"
    ],
-   "totalValue": 5594906.154,
-   "ticker": "BNC",
+   "totalValue": 1285000.0,
+   "ticker": "VRNO",
    "side": "buy"
   },
   {
-   "key": "BORR:buy",
-   "headline": "BORR: Troim Tor Olav (director) bought $18.2M \u2014 1.22% of the whole company",
+   "key": "OFG:buy",
+   "headline": "OFG: Garcia Rodriguez Roberto (director) bought $79,574 \u2014 grew their own stake 585%",
    "reasons": [
-    "1.22% of the whole company",
-    "now owns 17.7% of the company"
+    "grew their own stake 585%"
    ],
    "insiders": [
-    "Troim Tor Olav"
+    "Garcia Rodriguez Roberto"
    ],
-   "totalValue": 18200000.0,
-   "ticker": "BORR",
+   "totalValue": 79574.4,
+   "ticker": "OFG",
    "side": "buy"
   },
   {
-   "key": "TPYTX:buy",
-   "headline": "TPYTX: 2 insiders bought $38,250",
+   "key": "STRL:buy",
+   "headline": "STRL: Rose B Andrew (director) bought $296,607 \u2014 grew their own stake 153%",
    "reasons": [
-    "2 insiders bought within days",
-    "grew their own stake 43%"
+    "grew their own stake 153%"
    ],
    "insiders": [
-    "Swell Michael",
-    "Tarica Andrew"
+    "ROSE B ANDREW"
    ],
-   "totalValue": 38250.036,
-   "ticker": "TPYTX",
+   "totalValue": 296606.8,
+   "ticker": "STRL",
    "side": "buy"
   },
   {
-   "key": "UTI:buy",
-   "headline": "UTI: Coliseum Capital Management, LLC (director) bought $25.2M \u2014 1.70% of the whole company (institution)",
+   "key": "XIVYX:buy",
+   "headline": "XIVYX: O'Neil Brian Stephen (director) bought $170,673 \u2014 grew their own stake 136%",
    "reasons": [
-    "1.70% of the whole company (institution)"
+    "grew their own stake 136%"
    ],
    "insiders": [
-    "Coliseum Capital Management, LLC"
+    "O'Neil Brian Stephen"
    ],
-   "totalValue": 25243888.3785,
-   "ticker": "UTI",
+   "totalValue": 170672.70472,
+   "ticker": "XIVYX",
+   "side": "buy"
+  },
+  {
+   "key": "PML:buy",
+   "headline": "PML: Hammer David S (insider) bought $318,800 \u2014 grew their own stake 100%",
+   "reasons": [
+    "grew their own stake 100%"
+   ],
+   "insiders": [
+    "HAMMER DAVID S"
+   ],
+   "totalValue": 318800.0,
+   "ticker": "PML",
    "side": "buy"
   }
  ]
