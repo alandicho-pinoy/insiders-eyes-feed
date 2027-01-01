@@ -1,80 +1,61 @@
 {
- "generatedAt": "2026-12-31T22:15:25.417511+00:00",
+ "generatedAt": "2027-01-01T02:46:11.298427+00:00",
  "count": 8,
  "alerts": [
   {
-   "key": "DMAC:buy",
-   "headline": "DMAC: Trill Ab (10% owner) bought $24.9M \u2014 4.59% of the whole company",
-   "reasons": [
-    "4.59% of the whole company",
-    "grew their own stake 43%",
-    "now owns 16.1% of the company"
-   ],
-   "insiders": [
-    "TRILL AB"
-   ],
-   "totalValue": 24922500.0,
-   "ticker": "DMAC",
-   "side": "buy"
-  },
-  {
-   "key": "FUND:buy",
-   "headline": "FUND: George W Whitney (director) bought $9.6M \u2014 3.76% of the whole company",
-   "reasons": [
-    "3.76% of the whole company",
-    "now owns 27.9% of the company"
-   ],
-   "insiders": [
-    "GEORGE W WHITNEY"
-   ],
-   "totalValue": 9616347.44,
-   "ticker": "FUND",
-   "side": "buy"
-  },
-  {
-   "key": "MITT:buy",
-   "headline": "MITT: 2 insiders bought $2.5M \u2014 1.89% of the company",
-   "reasons": [
-    "2 insiders bought within days",
-    "0.68% of the whole company",
-    "grew their own stake 73%",
-    "1.21% of the whole company"
-   ],
-   "insiders": [
-    "Durkin Thomas",
-    "Smith Nicholas P"
-   ],
-   "totalValue": 2481512.0,
-   "ticker": "MITT",
-   "side": "buy"
-  },
-  {
    "key": "BORR:buy",
-   "headline": "BORR: Troim Tor Olav (director) bought $18.2M \u2014 1.22% of the whole company",
+   "headline": "BORR: Troim Tor Olav (director) bought $36.4M \u2014 2.43% of the whole company",
    "reasons": [
-    "1.22% of the whole company",
+    "2.43% of the whole company",
     "now owns 17.7% of the company"
    ],
    "insiders": [
     "Troim Tor Olav"
    ],
-   "totalValue": 18200000.0,
+   "totalValue": 36400000.0,
    "ticker": "BORR",
    "side": "buy"
   },
   {
-   "key": "TPYTX:buy",
-   "headline": "TPYTX: 2 insiders bought $49,838",
+   "key": "DMAC:buy",
+   "headline": "DMAC: Trill Ab (10% owner) bought $12.5M \u2014 2.30% of the whole company",
    "reasons": [
-    "2 insiders bought within days",
-    "grew their own stake 43%"
+    "2.30% of the whole company",
+    "now owns 16.1% of the company"
    ],
    "insiders": [
-    "Swell Michael",
-    "Tarica Andrew"
+    "TRILL AB"
    ],
-   "totalValue": 49837.59,
-   "ticker": "TPYTX",
+   "totalValue": 12461250.0,
+   "ticker": "DMAC",
+   "side": "buy"
+  },
+  {
+   "key": "FUND:buy",
+   "headline": "FUND: George W Whitney (director) bought $4.8M \u2014 1.88% of the whole company",
+   "reasons": [
+    "1.88% of the whole company",
+    "now owns 27.9% of the company"
+   ],
+   "insiders": [
+    "GEORGE W WHITNEY"
+   ],
+   "totalValue": 4808173.72,
+   "ticker": "FUND",
+   "side": "buy"
+  },
+  {
+   "key": "NESR:buy",
+   "headline": "NESR: Al-Nowais Yousif Mohammed Ali Nasser (director) bought $10.1M \u2014 0.47% of the whole company",
+   "reasons": [
+    "0.47% of the whole company",
+    "grew their own stake 204%"
+   ],
+   "insiders": [
+    "Al-Nowais Yousif Mohammed Ali Nasser"
+   ],
+   "totalValue": 10126325.4008,
+   "ticker": "NESR",
    "side": "buy"
   },
   {
@@ -93,6 +74,19 @@
    "side": "buy"
   },
   {
+   "key": "OFG:buy",
+   "headline": "OFG: Garcia Rodriguez Roberto (director) bought $79,574 \u2014 grew their own stake 585%",
+   "reasons": [
+    "grew their own stake 585%"
+   ],
+   "insiders": [
+    "Garcia Rodriguez Roberto"
+   ],
+   "totalValue": 79574.4,
+   "ticker": "OFG",
+   "side": "buy"
+  },
+  {
    "key": "BBCI:buy",
    "headline": "BBCI: Loo See Yuen (Chief Executive Officer) bought $871,743 \u2014 0.85% of the whole company",
    "reasons": [
@@ -106,16 +100,17 @@
    "side": "buy"
   },
   {
-   "key": "UTI:buy",
-   "headline": "UTI: Coliseum Capital Management, LLC (director) bought $25.2M \u2014 1.70% of the whole company (institution)",
+   "key": "SDHY:buy",
+   "headline": "SDHY: Cignarella Robert (insider) bought $668,331 \u2014 0.18% of the whole company",
    "reasons": [
-    "1.70% of the whole company (institution)"
+    "0.18% of the whole company",
+    "grew their own stake 129%"
    ],
    "insiders": [
-    "Coliseum Capital Management, LLC"
+    "Cignarella Robert"
    ],
-   "totalValue": 25243888.3785,
-   "ticker": "UTI",
+   "totalValue": 668331.0,
+   "ticker": "SDHY",
    "side": "buy"
   }
  ]
